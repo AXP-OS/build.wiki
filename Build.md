@@ -6,7 +6,7 @@ AXP.OS is build the classical way, no docker, no other container based performan
 
 - Ansible 2.9 or later - see [here](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html)
 - Semaphore UI (it will work without but this is not covered here) - see [here](https://docs.ansible-semaphore.com/administration-guide/installation)
-- a system with at least 8 CPUs and 24 GB RAM
+- System requirements are equal to divestOS: [here](https://divestos.org/pages/build#intro)
 
 Ansible + Semaphore must un on the same machine while your build system can be independent so a complete different system.
 
