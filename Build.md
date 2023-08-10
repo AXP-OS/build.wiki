@@ -32,7 +32,6 @@ Note: This guide does not cover the configuration of Ansible nor Semaphore. Use 
   "target_model": "hotdog",
   "android_shortversion": "a13",
   "git_repo_main_branch": "lineage-20.0",
-  "git_repo_local_manifests": "git@github.com:sfX-android/android_local_manifests_hotdog.git",
   "post_cleanup": "true",
   "clean_basic": "true",
   "clean_out": "true",
