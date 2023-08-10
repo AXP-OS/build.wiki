@@ -74,7 +74,8 @@ Dirty or clean build (overrides `clean_out` from your `Environment`)
 
 ## Build instructions
 
-**Task Templates** -> Click **Build**
+1. **Task Templates**
+1. Click **Build**
 
 ## Debugging
 
@@ -84,7 +85,7 @@ check your Ansible log (https://github.com/sfX-android/automation_scripts/blob/a
 
 ### Build
 
-Every build once started(!) will generate a build log in the home directory of the user in the format:
+Every build once started(!) will generate a build log on the `[buildserver]` (see your _inventory_) in the home directory of the user in the format:
 
 `~/build_<model>_a<androidversionnumber>_axp.log`
 
