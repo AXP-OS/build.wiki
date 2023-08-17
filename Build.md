@@ -44,13 +44,26 @@ Note: This guide does not cover the configuration of Ansible nor Semaphore. Use 
 ```
 5. **Inventory**
    - name: `default`
-   - type: `Static` <br/>
+   - type: `Static YAML` <br/>
      use `localhost` here if you build on the same machine where Ansbile + Semaphore are running.
      otherwise Ansible will try to connect to this machine to actually start building. 
      So if you use a different system ensure you can reach that one from your Automation server.
+     
+     This is how it should look like when using the same system as build server where Ansible+Semaphore are running:
 ```
-[buildserver]
-<yourbuildserver> 
+---
+# never use TABs here!!!!!
+
+buildserver:
+  hosts:
+     localhost:
+
+all:
+  vars:
+    CCACHE_DIR: "/home/ccache/somedir"
+    BUILDHOME: /home/mybuilddir
+    <etc ..>
+
 ```
 6. **Task Templates**:
    - name: `AXP - A13 - hotdog`
