@@ -1,2 +1,4 @@
-[Build Guide](build)
-[Setup](Setup)
+
+
+- [Build Guide](build)
+- [Setup](Setup)
