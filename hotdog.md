@@ -38,3 +38,7 @@ AXP.OS comes with a restricted and limited recovery which ensures no one can tam
 - Usage: `fastboot boot twrp.img`
 
 **Note: AXP.OS comes with its own recovery so if you _flash_ a custom recovery it gets overwritten on next update.**
+
+## Setup AXP.OS
+
+Follow [Setup](Setup)
