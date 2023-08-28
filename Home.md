@@ -2,6 +2,7 @@
 # Developers
 
 - [Build Guide](build)
+- [Port a new device](port-guide)
 
 # Users
 
