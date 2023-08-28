@@ -6,7 +6,7 @@ This guide describes roughly how to bring-up a new device for AXP.OS.
 
 There must be an official LineageOS build or/and an official DivestOS build. You can still proceed but there is no guarantee that your build becomes official without. If unsure ask first.
 
-# General
+# Device
 
 ## update AXP.OS manifest
 
