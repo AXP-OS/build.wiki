@@ -29,7 +29,7 @@ Check that you have no [extendrom](https://github.com/sfX-android/android_vendor
 
 AXP.OS includes extendrom by default so this would conflict with any manual inclusions.
 
-# Automation
+# Build-Process automation
 
 ## axp / device
 
