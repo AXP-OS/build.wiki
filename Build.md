@@ -8,9 +8,20 @@ AXP.OS is build the classical way, no docker, no other container based performan
 - Semaphore UI (it will work without but this is not covered here) - see [here](https://docs.ansible-semaphore.com/administration-guide/installation)
 - System requirements are equal to divestOS: [here](https://divestos.org/pages/build#intro)
 
-Ansible + Semaphore must un on the same machine while your build system can be independent so a complete different system.
+Ansible + Semaphore must run on the same machine while your build system can be the same system or a complete different one. Ansible will connect by SSH to the remote system or keeps local depending on your config.
 
 Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so.
+
+### Build server requirements
+
+Only **Ubuntu (22.04 LTS)** is supported while [others](https://divestos.org/pages/build#deps) might work, too.
+
+```
+sudo apt update && sudo apt upgrade && sudo apt full-upgrade && sudo apt -f install && sudo apt autoremove
+sudo ln -s /usr/include/asm-generic /usr/include/asm
+
+sudo apt install aapt autoconf automake bc bison build-essential ccache curl expat flex g++ gawk gcc gcc-multilib git-core git-lfs g++-multilib gnupg gperf lib32ncurses5-dev lib32z1-dev lib32z-dev libc6-dev libc6-dev-i386 libcap-dev libcloog-isl-dev libesd0-dev libexpat1-dev libgcc1:i386 libgl1-mesa-dev libgmp-dev libmpc-dev libmpfr-dev libncurses5-dev libsdl1.2-dev libtool libx11-dev libxml2 libxml2-utils lzop maven ncurses-dev openjdk-8-jdk patch pkg-config pngcrush python-all-dev schedtool squashfs-tools subversion texinfo unzip x11proto-core-dev xsltproc zip zlib1g-dev imagemagick repo firejail optipng jpegoptim openssl vim wget
+```
 
 ## Setup Semaphore
 
