@@ -8,7 +8,7 @@ AXP.OS is build the classical way, no docker, no other container based performan
 - Semaphore UI (it will work without but this is not covered here) - see [here](https://docs.ansible-semaphore.com/administration-guide/installation)
 - System requirements are equal to divestOS: [here](https://divestos.org/pages/build#intro)
 
-Ansible + Semaphore must run on the same machine while your build system can be the same system or a complete different one. Ansible will connect by SSH to the remote system or keeps local depending on your config.
+Ansible + Semaphore must run on the same machine while your build system can be the same system or a complete different one. Ansible will connect by SSH to the remote system or keeps everything local - depending on your config.
 
 Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so.
 
