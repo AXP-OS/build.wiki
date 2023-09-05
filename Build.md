@@ -1,6 +1,6 @@
 # About
 
-AXP.OS is build the classical way, no docker, no other container based performance killers.
+AXP.OS is build the "traditional" way, no docker, no other container based performance killers.... but to make life easier everything is fully automated. While it is possible to build the traditional way without automation it is not supported or covered here. Instead you should setup the automation as described because several very important tasks are available within the automated process only (e.g patching etc)!
 
 ## Requirements
 
