@@ -10,7 +10,7 @@ AXP.OS is build the "traditional" way, no docker, no other container based perfo
 
 Ansible + Semaphore must run on the **same** machine while your build system can be the same system **or** a complete different one. Ansible will connect by SSH to the remote system or keeps everything local - depending on your config.
 
-Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so.
+Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so. Usually that is a 5-10 min task so don't worry ;)
 
 ### Build server requirements
 
