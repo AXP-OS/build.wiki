@@ -11,19 +11,19 @@ The control node holds the automation software:
 - **Ansible** 2.9 or later - see [here](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html)
 - **Semaphore** UI (it would work without but this is not covered here and is not supported) - see [here](https://docs.ansible-semaphore.com/administration-guide/installation)
 
-Recommended specs (standalone, i.e. when using a separate build server):
+Recommended specs (standalone, i.e. when using a separate build system):
 - 8 CPU cores
 - 2 GB RAM
 - 20 GB free disk space
 - can run in LXC, docker, full VM, or even on your laptop/PC
 
-Ansible + Semaphore must run on the **same** machine while your build system can be the same system **or** a complete different one. Ansible will connect by SSH to the remote system or keeps everything local - depending on your config.
+Ansible + Semaphore must run on the **same** machine while your build system can be the same system **or** a complete different one. Ansible will connect by SSH to the build system or keeps everything local - depending on your config.
 
 Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so. Usually that is a 5-10 min task so don't worry ;)
 
-### Build server
+### Build system
 
-Generally the build server requirements are equal to divestOS: [here](https://divestos.org/pages/build#intro).
+Generally the build system requirements are equal to divestOS: [here](https://divestos.org/pages/build#intro).
 
 Besides that AXP.OS supports **Ubuntu (22.04 LTS)** only while [others](https://divestos.org/pages/build#deps) **might** work, too.
 
