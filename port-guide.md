@@ -52,7 +52,9 @@ Adjust the main device variables file: `roles/axp/<device-codename>/vars/main.ym
 - `cdtree_cl` (must match the [manifest](https://github.com/AXP-OS/manifest))
 - `kernel_cl` (must match the [manifest](https://github.com/AXP-OS/manifest))
 
-## axp / common
+## OPTIONAL: axp / common
+
+the following is needed only when you want to overwrite the [global common variables](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/divested.vars.j2) and can be skipped otherwise.
 
 1. create a new template in [https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/templates](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/templates) 
 1. name it `divested.vars.<device-codename>.j2` (e.g. `divested.vars.hotdog.j2`)
