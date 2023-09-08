@@ -29,6 +29,20 @@ Check that you have no [extendrom](https://github.com/sfX-android/android_vendor
 
 AXP.OS includes extendrom by default so this would conflict with any manual inclusions.
 
+## extract and push vendor/firmware
+
+1. extract the latest vendor OTA (e.g. by [ROME](https://code.binbash.rocks:8443/mAid/android_rome))
+1. ensure you have access to the [vendor_firmware repo](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware). it is **not public** but you will be able to access it once you setup or linked your (e.g. github/gitlab) account and so logged in.
+1. add all required (which highly depends on the device) firmware files (bootloader + firmware / modem) to LFS:
+    - `cd vendor/firmware/<model>`
+    - `git lfs install` (this is a one-time thing per user)
+    - `git lfs track "*.img"`
+    - `git add .gitattributes`
+    - `git add *.img`
+1. copy `Android.mk`, `AndroidBoardVendor.mk` and `0SOURCE` from any of the existing ones (e.g. hotdog)
+1. adjust all files according to the device and img files you extracted and add the exact OTA identifier to `0SOURCE`
+
+
 ## boot permissive
 
 1. set `axp_allow_permissive: true` in your semaphore/ansible environment. This will remove the restriction where selinux cannot be set to permissive. You can also do this step without semaphore/ansible by implementing [this step](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/tasks/selinux_permissive.yml) manually.
