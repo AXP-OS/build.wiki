@@ -51,6 +51,14 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
 
 keep in mind that official devices must be **enforcing**, so you need to solve all _needed_ denials **correctly** (i.e. not opening too much or the wrong way).
 
+## find permission denials
+
+To find missing permissions when bringing up a new device, enable transitional log mode:
+
+`ro.control_privapp_permissions=log`
+
+source and details: [here](https://source.android.com/docs/core/permissions/perms-allowlist#finding-missing-permissions)
+
 # Build-Process automation
 
 ## axp / device
