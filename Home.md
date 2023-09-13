@@ -14,3 +14,12 @@
 ## General usage guides
 
 - [Setup](Setup)
+
+## Known Issues & FAQ
+
+- Known issues can be found: [here](https://github.com/AXP-OS/issue-tracker/issues)
+- The FAQ can be found: [here](Frequently-Asked-Questions)
+
+## Troubleshooting
+
+- microG / Push Notifications: [here](Fix-Push-Notifications)
