@@ -8,7 +8,13 @@
 
 ## Installation guides
 
+### OnePlus
+
+- [OnePlus 6T](fajita)
 - [OnePlus 7T pro](hotdog)
+
+### Samsung
+
 - [Samsung J5 2017](j5y17lte)
 
 ## General usage guides
