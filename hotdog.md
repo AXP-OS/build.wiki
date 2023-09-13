@@ -4,11 +4,6 @@
 
 AXP.OS for the OnePlus 7T pro includes latest bootloader and modem firmware so there is no need to do anything but flashing AXP.OS.
 
-## Requirements
-
-1. any recent custom recovery -> recommended: TWRP
-1. a PC to push AXP.OS to recovery (OTA is supported once installed)
-
 ## Install / Upgrade
 
 See: [Install_A/B](Installation-on-A‐B-devices)
