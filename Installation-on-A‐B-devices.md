@@ -6,6 +6,11 @@ For some devices AXP.OS comes with the latest official vendor firmware included 
 
 If you are unsure about what firmware you have it never hurts to flash it twice.
 
+## Requirements
+
+1. any recent custom recovery -> recommended: _TWRP_
+1. a PC to push AXP.OS to recovery (OTA is supported once installed)
+
 ## New to AXP.OS but not on latest vendor firmware (or unsure)
 
 When you are not sure or it is the very first time flashing AXP.OS:
