@@ -42,12 +42,11 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
 1. copy `Android.mk`, `AndroidBoardVendor.mk` and `0SOURCE` from any of the existing ones (e.g. hotdog)
 1. adjust all files according to the device and img files you extracted and add the exact OTA identifier to `0SOURCE`
 
+## create an engineering build
 
-## boot permissive
-
-1. set `axp_allow_permissive: true` in your semaphore/ansible environment. This will remove the restriction where selinux cannot be set to permissive. You can also do this step without semaphore/ansible by implementing [this step](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/tasks/selinux_permissive.yml) manually.
-1. add `androidboot.selinux=permissive` to the `BOARD_KERNEL_CMDLINE` of your `BoardConfig.mk`
-1. lunch / breakfast your device as `userdebug` or `eng` to allow the cmdline flag to load
+1. adjust the Divest `Functions.sh` script according to the version you are building for. e.g: `Scripts/LineageOS-20.0/Functions.sh`
+1. find the function named `buildDevice()` and replace `-user` with `-eng`
+1. build as usual and fix all issues ;)
 
 keep in mind that official devices must be **enforcing**, so you need to solve all _needed_ denials **correctly** (i.e. not opening too much or the wrong way).
 
