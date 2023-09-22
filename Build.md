@@ -21,10 +21,12 @@ Ansible + Semaphore must run on the **same** machine while your build system can
 
 Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so. Usually that is a 5-10 min task so don't worry ;)
 
-Required additional (to the above) packages:
+If you want to share logs for troubleshooting etc:
 
 ```
-sudo apt install pastebinit
+sudo apt install gist
+gist-paste --login
+(follow the steps to authorize)
 ```
 
 ### Build system
