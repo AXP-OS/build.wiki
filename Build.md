@@ -21,6 +21,12 @@ Ansible + Semaphore must run on the **same** machine while your build system can
 
 Note: This guide does not cover the configuration of Ansible nor Semaphore. Use their corresponding documentation page to do so. Usually that is a 5-10 min task so don't worry ;)
 
+Required additional (to the above) packages:
+
+```
+sudo apt install pastebinit
+```
+
 ### Build system
 
 Generally the build system requirements are equal to divestOS: [here](https://divestos.org/pages/build#intro).
