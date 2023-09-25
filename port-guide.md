@@ -44,8 +44,7 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
 
 ## create an engineering build
 
-1. adjust the Divest `Functions.sh` script according to the version you are building for. e.g: `Scripts/LineageOS-20.0/Functions.sh`
-1. find the function named `buildDevice()` and replace `-user` with `-eng`
+1. set `axp_build_eng = true` , e.g. in your semaphore environment
 1. build as usual and fix all issues ;)
 
 keep in mind that official devices must be **enforcing**, so you need to solve all _needed_ denials **correctly** (i.e. not opening too much or the wrong way).
