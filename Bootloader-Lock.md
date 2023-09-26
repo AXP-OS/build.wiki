@@ -72,10 +72,10 @@ Always keep an eye on the above "Checklist" topic! If you change/do something me
 
 Android does not boot anymore because you flashed a newer version of Magisk or changed something within the protected partitions:
 
-1. boot recovery (power off, press power on and vol down the same time and keep it pressed until you see the shrp logo)
-1. flash the current ROM version or a later release and reboot
+1. boot recovery
+1. flash the current AXP.OS version (`adb sideload ...`) or a later release and reboot
 
 recovery does not load bc you flashed another recovery:
 
-1. wait for the next OTA and it get fixed automatically
-1. or unlock the bootloader again (this will need to FORMAT the userdata partition)
+1. wait for the next OTA and it will be fixed automatically
+1. or unlock + flash AXP.OS + re-lock the bootloader again (this will FORMAT the userdata partition!)
