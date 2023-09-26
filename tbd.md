@@ -1,4 +1,4 @@
 # TO BE DEFINED / MISSING
 
-Sorry this is not yet ready - please check again later
+Sorry this is not ready yet - please check again later
 
