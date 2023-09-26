@@ -11,3 +11,11 @@ See: [Install_A/B](Installation-on-A‐B-devices)
 ## Setup AXP.OS
 
 Follow [Setup](Setup)
+
+## Re-locking the bootloader
+
+Supported: **no** (not anymore)
+
+While it was possible in [earlier firmware releases](https://calyxos.org/news/2022/07/06/oneplus-android-12-relock-issue/) they half-removed the ability to re-lock the bootloader. That means: you can still flash a custom AVB key but it will not get respected anymore. The mentioned steps in that linked blog post have all been tested by me and none of them are either working or sufficient. AXP.OS comes (like divest) with the latest firmware.
+
+Additionally even though the device is in unlocked state the boot process completely hide that fact from the user (i.e no warning etc anymore on boot). This is a bug but we cannot do anything here as the bootloader is closed source.
