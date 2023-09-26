@@ -11,3 +11,9 @@ See: [Install_A/B](Installation-on-A‐B-devices)
 ## Setup AXP.OS
 
 Follow [Setup](Setup)
+
+## Re-locking the bootloader
+
+Supported: **yes** (untested)
+
+Follow [Bootloader-Lock](Bootloader-Lock)
