@@ -29,7 +29,7 @@ if you can live with the above - **GO GO GO** :)
 
 ## Downloads
 
-First of all you need the AVB key for your device: [here](tbd)
+First of all you need the AVB key for your device: [here](https://leech.binbash.rocks:8008//axp/AVB_KEYS/)
 
 ## Backup!
 
@@ -39,7 +39,7 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 
 1. flash AXP.OS
 1. reboot to the bootloader / fastboot
-1. type: `fastboot flash avb_custom_key <device>_AXP.OS_pkmd.bin` (which is the file you downloaded earlier)
+1. type: `fastboot flash avb_custom_key <device>_AXP.OS_avb_pkmd.bin` (which is the file you downloaded earlier)
 1. type: `fastboot oem lock`
 1. approve locking the bootloader on the phone's screen
 1. `< take a deeeeeeep breath >`
