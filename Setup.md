@@ -20,6 +20,7 @@ Aurora comes with the corresponding Aurora Service:
 1. grant access
 1. open Aurora
 1. set "Aurora Service" at the "Installer" page
+1. follow the rest of the initial config wizard and grant permission as requested
 
 # Optional: Activate Google support
 
