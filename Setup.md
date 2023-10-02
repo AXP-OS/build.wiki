@@ -1,6 +1,29 @@
-# Limited Google support
+# First steps
 
-AXP.OS comes with [microG](https://microg.org/) included, as well with the Google Play store (internal name "Phonesky") but both are not activated by default (this a wanted that way).
+## Exclude apps from updating
+
+Some parts within AXP.OS are baked in and cannot / should not be touched at all. These are:
+
+- **Google Play**
+- **Google Play Services**
+- **microG** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
+- **Magisk** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
+
+When using Aurora ensure that you set a deny-list for all these. While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
+
+## Setup Aurora
+
+Aurora comes with the corresponding Aurora Service:
+
+1. In the app drawer choose Aurora Services
+1. touch "Permissions"
+1. grant access
+1. open Aurora
+1. set "Aurora Service" at the "Installer" page
+
+# Optional: Activate Google support
+
+AXP.OS comes with [microG](https://microg.org/) included, as well with the Google Play store (internal name "Phonesky") but **both are not activated by default** (this a wanted that way).
 
 In order to *activate* these you need to follow some simple steps.
 
