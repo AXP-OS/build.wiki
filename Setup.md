@@ -17,6 +17,11 @@ Using Google play requires microG and signature spoofing support which is handle
 
 If you do **not** want to use any google service simply disable the Google Play app and do not enable Signature spoofing support.
 
+## Setup Magisk
+
+1. see [First-time](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#magisk-app-not-installed) setup
+1. and [additional-setup](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#magisk-requires-additional-setup-on-start) message
+
 ## Setup Aurora
 
 Aurora comes with the corresponding Aurora Service:
