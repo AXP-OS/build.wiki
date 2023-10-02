@@ -4,12 +4,18 @@
 
 Some parts within AXP.OS are baked in and cannot / should not be touched at all. These are:
 
-- **Google Play** (disabling is totally fine though)
+- **Google Play** (disabling is totally fine though, see next topic)
 - **Google Play Services**
 - **microG** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
 - **Magisk** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
 
 When using Aurora ensure that you set a deny-list for all these. While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
+
+## Setup Google Play
+
+Using Google play requires microG and signature spoofing support which is handled in the next topic "Activate Google support". 
+
+If you do **not** want to use any google service simply disable the Google Play app and do not enable Signature spoofing support.
 
 ## Setup Aurora
 
