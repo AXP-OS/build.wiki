@@ -42,6 +42,17 @@ sudo ln -s /usr/include/asm-generic /usr/include/asm
 sudo apt install aapt autoconf automake bc bison build-essential ccache curl expat flex g++ gawk gcc gcc-multilib git-core git-lfs g++-multilib gnupg gperf lib32ncurses5-dev lib32z1-dev lib32z-dev libc6-dev libc6-dev-i386 libcap-dev libcloog-isl-dev libesd0-dev libexpat1-dev libgcc1:i386 libgl1-mesa-dev libgmp-dev libmpc-dev libmpfr-dev libncurses5-dev libsdl1.2-dev libtool libx11-dev libxml2 libxml2-utils lzop maven ncurses-dev openjdk-8-jdk patch pkg-config pngcrush python-all-dev schedtool squashfs-tools subversion texinfo unzip x11proto-core-dev xsltproc zip zlib1g-dev imagemagick repo firejail optipng jpegoptim openssl vim wget
 ```
 
+#### When building for Android 9 or 10 only
+
+add the deprecated version 2 of python as a virtual environment (do not change any paths here as they are used within the automation process):
+
+```
+sudo apt-get install python2 virtualenv python2-pip-whl python2-setuptools-whl
+mkdir -p ~/.venv/python2
+virtualenv --python=$(which python2) ~/.venv/python2
+```
+
+
 ## Setup Semaphore
 
 1. create a new project
