@@ -87,6 +87,13 @@ AXP.OS comes with a patched Google Play store based on the great work of [Nanolx
 
 From now on you can use the Google Play store as usual. You can disable/eanble it at any time later (if no app does any licence checks in the background to function properly).
 
+## Follow DOS's best practices
+
+As you should know AXP.OS is based on DivestOS and they include some very good post install steps mentioned
+
+[here](https://divestos.org/pages/post_install)
+
+
 ## Troubleshooting
 
 ### no GCM available / Google Play service required
