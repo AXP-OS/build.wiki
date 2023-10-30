@@ -14,7 +14,7 @@ See https://github.com/AXP-OS/microg-phonesky-iap-support/blob/axp/README.md
     - `universal`
 1. You HAVE TO scan it by [virustotal.com](https://www.virustotal.com/) regardless where you fetched it from.
 1. save that APK in the same folder where you cloned the patcher repo from step 1
-1. start the patcher: `DEBUG=yes APKTOOL_FLAGS=" --use-aapt2" ./patch-playstore <apk-name>`
+1. start the patcher: `APKTOOL_FLAGS=" --use-aapt2" ./patch-playstore <apk-name>`
 1. Check the output, if all went fine test the APK:
     - login to google
     - tap through settings
@@ -28,6 +28,12 @@ See https://github.com/AXP-OS/microg-phonesky-iap-support/blob/axp/README.md
 
 ## Troubleshooting
 
+### Out of Memory
+
 If you get an error like `"Exception in thread "main" java.lang.OutOfMemoryError: Java heap space"` you have to adjust `/usr/bin/apktool`:
 
 `javaOpts="-Xmx6g"`
+
+### APK does not build
+
+Start the patcher in DEBUG mode like this: `DEBUG=yes APKTOOL_FLAGS=" --use-aapt2" ./patch-playstore <apk-name>`
