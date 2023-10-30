@@ -3,6 +3,7 @@
 
 - [Build Guide](build)
 - [Port a new device](port-guide)
+- [Update Google Play Store](upgrade_play_store)
 
 # Users
 
