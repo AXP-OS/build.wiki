@@ -5,7 +5,7 @@ This is for AXP.OS developers only and shows the simple process of providing a n
 # Process
 
 1. grab the patcher repo: `git clone https://github.com/AXP-OS/microg-phonesky-iap-support phonesky`
-1. Get the latest Google Play Store release from a trustworthy source.
+1. Get the latest Google Play Store release from a trustworthy source (ensure you grab the "universal" one).
 1. You HAVE TO scan it by [virustotal.com](https://www.virustotal.com/) regardless where you fetched it from.
 1. save that APK in the same folder where you cloned the patcher repo from step 1
 1. start the patcher: `DEBUG=yes APKTOOL_FLAGS=" --use-aapt2" ./patch-playstore <apk-name>`
