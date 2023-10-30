@@ -1,0 +1,21 @@
+# About
+
+This is for AXP.OS developers only and shows the simple process of providing a new Google Play Store release which is compatible (i.e patched) with microG.
+
+# Process
+
+1. grab the patcher repo: `git clone https://github.com/AXP-OS/microg-phonesky-iap-support phonesky`
+1. Get the latest Google Play Store release from a trustworthy source.
+1. You HAVE TO scan it by [virustotal.com](https://www.virustotal.com/) regardless where you fetched it from.
+1. save that APK in the same folder where you cloned the patcher repo from step 1
+1. start the patcher: `DEBUG=yes APKTOOL_FLAGS=" --use-aapt2" ./patch-playstore <apk-name>`
+1. Check the output, if all went fine test the APK:
+    - login to google
+    - tap through settings
+    - check if you can update an app
+    - check if you can install an app
+1. If all checks are fine upload as release to https://github.com/AXP-OS/microg-phonesky-iap-support
+    - add the virustotal result link from step 3 to the release page
+    - add and commit the patch diff to the microg-phonesky-iap-support repo 
+1. Update the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
+
