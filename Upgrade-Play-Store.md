@@ -16,7 +16,7 @@ This is for AXP.OS developers only and shows the simple process of providing a n
     - check if you can install an app
 1. If all checks went fine upload as release to https://github.com/AXP-OS/microg-phonesky-iap-support
     - add the virustotal result link from step 3 to the release page
-    - Scan the patched Phonesky APK and add it to the release page, too
+    - scan the patched Phonesky APK with [virustotal.com](https://www.virustotal.com/) and add that result link to the release page, too
     - add and commit the patch diff to the microg-phonesky-iap-support repo 
 1. Update the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
 
