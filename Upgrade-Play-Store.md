@@ -2,6 +2,10 @@
 
 This is for AXP.OS developers only and shows the simple process of providing a new Google Play Store release which is compatible (i.e patched) with microG.
 
+# Requirements
+
+See https://github.com/AXP-OS/microg-phonesky-iap-support/blob/axp/README.md
+
 # Process
 
 1. grab the patcher repo: `git clone https://github.com/AXP-OS/microg-phonesky-iap-support phonesky`
@@ -20,3 +24,8 @@ This is for AXP.OS developers only and shows the simple process of providing a n
     - add and commit the patch diff to the microg-phonesky-iap-support repo 
 1. Update the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
 
+## Troubleshooting
+
+If you get an error like `"Exception in thread "main" java.lang.OutOfMemoryError: Java heap space"` you have to adjust `/usr/bin/apktool`:
+
+`javaOpts="-Xmx6g"`
