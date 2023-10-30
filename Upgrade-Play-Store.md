@@ -14,7 +14,7 @@ This is for AXP.OS developers only and shows the simple process of providing a n
     - tap through settings
     - check if you can update an app
     - check if you can install an app
-1. If all checks are fine upload as release to https://github.com/AXP-OS/microg-phonesky-iap-support
+1. If all checks went fine upload as release to https://github.com/AXP-OS/microg-phonesky-iap-support
     - add the virustotal result link from step 3 to the release page
     - add and commit the patch diff to the microg-phonesky-iap-support repo 
 1. Update the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
