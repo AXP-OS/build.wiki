@@ -20,11 +20,11 @@ See https://github.com/AXP-OS/microg-phonesky-iap-support/blob/axp/README.md
     - tap through settings
     - check if you can update an app
     - check if you can install an app
-1. If all checks went fine upload as release to https://github.com/AXP-OS/microg-phonesky-iap-support/releases
+1. If all checks went fine upload the created `_zipaligned` APK as a new release to https://github.com/AXP-OS/microg-phonesky-iap-support/releases
     - add the virustotal result link from step 3 to the release page
     - scan the patched Phonesky APK with [virustotal.com](https://www.virustotal.com/) and add that result link to the release page, too
     - add and commit the patch diff to the microg-phonesky-iap-support repo 
-1. Update the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
+1. Add the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
 
 ## Troubleshooting
 
