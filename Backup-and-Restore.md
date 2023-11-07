@@ -53,19 +53,36 @@ DUFS_TLS_KEY=/etc/dufs/key.pem
 
 As written in the _Limitations_ topic SeedVault will not backup all app's data. Here AXP.OS comes to the rescue as it contains root by default allowing to overcome this. Of course you might want to use a backup tool which can upload backups directly wherever you like but as Titanium is not working reliable anymore these days I use Neo Backup instead. At the moment it does not allow to upload but that's not a problem as we can combine SeedVault with Neo Backup to get the best of both worlds!
 
-Note: this will work great for the main profile - for the work/Insular/Shelter profile there is "just" the SeedVault way if you want to keep this isolated area rootless.
-
 Here is my current way of backing up my devices:
+
+### Main profile
+
+Note: this will work great for the main profile - for the work/Insular/Shelter profile there is "just" the SeedVault way - if you want to keep this isolated area root-less.
 
 1. Install [Neo Backup](https://f-droid.org/packages/com.machiav3lli.backup/) - requires root (one of the main reasons why Magisk is included in AXP.OS)
 1. Schedule your app backups as you like (if selected including the app's data - regardless if that app allowing it or not)
 1. Ensure you set in Neo Backup "keep max backup count" to `1` (we do a daily SeedVault backup which will already handle multi versions) 
-1. In `Settings - System - Backup - Choose Backup Provider SeedVault`: 
+1. In `Settings - System - Backup - Choose Backup Provider SeedVault`
+1. Setup DAVx5 with your main profile (must match your `DUFS_AUTH` setup)
+1. Configure SeedVault:
    - deselect "Backup my apps" completely or select just mandatory ones (keep in mind that you have an app backup from Neo Backup)
    - select "Backup my files"
    - select "Included files and folders"
    - tap the + button and add the location where you store your NeoBackup backups
 1. From now on SeedVault will run a backup every night including any changes by Neo Backup (and what else you selected of course)
+
+### Work profile (Insular/Shelter)
+
+Note: if you do **not** want to keep this isolated area root-less you can configure root and Neo Backup and follow the above "Main profile" topic instead.
+
+1. In `Settings - System - Backup - Choose Backup Provider SeedVault`:
+1. Setup DAVx5 with a different mount then your main profile! (must match your `DUFS_AUTH` setup)
+1. Configure SeedVault:
+   - select "Backup my apps" - choose all or select just mandatory ones (keep in mind that you do NOT have an app backup from Neo Backup)
+   - optional: select "Backup my files"
+       - select "Included files and folders"
+       - tap the + button and add any other location you want to backup
+1. From now on SeedVault will run a backup every night
 
 # Restore
 
