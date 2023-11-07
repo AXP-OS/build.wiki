@@ -1,5 +1,7 @@
 # For users
 
+- AXP.OS [features](https://github.com/AXP-OS/build/wiki/Features)
+
 ## Installation guides
 
 ### OnePlus
