@@ -94,7 +94,9 @@ once your data has been restored:
 
 SeedVault will show the restore dialog during the initial wizard process only. If you went through the wizard there is no way to bring back the restore window - usually. AXP.OS [fixed that](https://github.com/LineageOS/android_packages_apps_Seedvault/compare/lineage-20.0...AXP-OS:android_packages_apps_Seedvault:axp-a13) while it requires ADB to show the restore page.
 
-The same applies to restoring a work profile (e.g. created by Insular/Shelter).
+The same applies when restoring a work profile (e.g. created by Insular/Shelter).
+
+Bring up the restore dialog at any time:
 
 1. Enable USB Debugging
 1. restore dialog for the **main** profile:<br/>
