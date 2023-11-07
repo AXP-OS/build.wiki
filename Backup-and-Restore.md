@@ -6,7 +6,7 @@ You can backup your "normal" profile but SeedVault supports working profiles as 
 
 ## Limitations
 
-Please note that SeedVault will not backup **all** app's **_data_**. An app developer can decide if its app data is allowed to be included in a backup or not. This is nothing we can change! Request allowing data backup by the App dev.
+Please note that SeedVault will not backup **all** app's **_data_**. An app developer can decide if its app data is allowed to be included in a backup or not. This is nothing we can change! Request allowing data backup by the App dev.. or proceed with this guide and overcome these limitations by using a 2-step method.
 
 # Backup
 
