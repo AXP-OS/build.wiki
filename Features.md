@@ -20,3 +20,4 @@
 * basic support for [Widevine DRM](https://developers.google.com/widevine/drm/overview) (i.e. no SafetyNet support)
 * [eSIM](https://github.com/AXP-OS/packages_apps_OpenEUICC) support (A10 and later) for devices supporting euicc
 * supporting a FULL(!) app & settings [backup & restore](https://github.com/AXP-OS/build/wiki/Backup-and-Restore)
+* locking the bootloader on supported devices
