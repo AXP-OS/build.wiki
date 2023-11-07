@@ -12,7 +12,7 @@ Please note that SeedVault will not backup **all** app's **_data_**. An app deve
 
 ## Easy method (fast)
 
-1. in SeedVault choose `USB flash drive`
+1. in SeedVault (`Settings - System - Backup - Choose Backup Provider SeedVault`) choose `USB flash drive`
 1. setup SeedVault as written in the topic: "Setup SeedVault / overcoming the limitations"
 1. Manually select "Backup Now" (3 dots at the top right in SeedVault) at any time you want or keep the USB drive connected over night
 
@@ -60,7 +60,7 @@ Here is my current way of backing up my devices:
 1. Install [Neo Backup](https://f-droid.org/packages/com.machiav3lli.backup/) - requires root (one of the main reasons why Magisk is included in AXP.OS)
 1. Schedule your app backups as you like (if selected including the app's data - regardless if that app allowing it or not)
 1. Ensure you set in Neo Backup "keep max backup count" to `1` (we do a daily SeedVault backup which will already handle multi versions) 
-1. In Settings - System - Backup: 
+1. In `Settings - System - Backup - Choose Backup Provider SeedVault`: 
    - deselect "Backup my apps" completely or select just mandatory ones (keep in mind that you have an app backup from Neo Backup)
    - select "Backup my files"
    - select "Included files and folders"
