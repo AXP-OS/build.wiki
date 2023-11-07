@@ -16,7 +16,7 @@ Please note that SeedVault will not backup **all** app's **_data_**. An app deve
 1. setup SeedVault as written in the topic: "Setup SeedVault / overcoming the limitations"
 1. Manually select "Backup Now" (3 dots at the top right in SeedVault) at any time you want or keep the USB drive connected over night
 
-## Advanced "setup-and-forget" method (slow)
+## Advanced "setup-and-forget" method (slower)
 
 A more advanced and "setup-and-forget" method is by using webdav. Unfortunately and due to the way how SeedVault works there are limitations, i.e. it will NOT work with owncloud or nextcloud. Even though it might work sometimes it will fail sooner or later. You can find reports in their issue trackers as well. Besides that I tried all simple webdav alternatives I could find but either there were outdated or incompatible, slow or had security issues.
 
