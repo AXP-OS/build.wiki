@@ -1,11 +1,4 @@
-
-# Developers
-
-- [Build Guide](build)
-- [Port a new device](port-guide)
-- [Update Google Play Store](Upgrade-Play-Store)
-
-# Users
+# For users
 
 ## Installation guides
 
@@ -31,3 +24,10 @@
 ## Troubleshooting
 
 - microG / Push Notifications: [here](Fix-Push-Notifications)
+
+
+# For developers / builders
+
+- [Build Guide](build)
+- [Port a new device](port-guide)
+- [Update Google Play Store](Upgrade-Play-Store)
