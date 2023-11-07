@@ -85,6 +85,11 @@ When restoring from a webdav location there is a bit more to do:
 1. configure your webdav mount with the credentials set in `DUFS_AUTH` (repeat for your work/insular/shelter profile)
 1. you will be guided through the rest
 
+once your data has been restored:
+
+1. install Neo Backup again
+1. choose what apps to restore
+
 ## after passing the wizard / restoring a work profile
 
 SeedVault will show the restore dialog during the initial wizard process only. If you went through the wizard there is no way to bring back the restore window - usually. AXP.OS [fixed that](https://github.com/LineageOS/android_packages_apps_Seedvault/compare/lineage-20.0...AXP-OS:android_packages_apps_Seedvault:axp-a13) while it requires ADB to show the restore page.
