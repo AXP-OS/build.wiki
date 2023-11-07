@@ -21,6 +21,7 @@
 ## General usage guides
 
 - [Setup](Setup)
+- [Backup & Restore](Backup-and-Restore)
 
 ## Known Issues & FAQ
 
