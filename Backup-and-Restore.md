@@ -1,0 +1,98 @@
+# About
+
+AXP.OS comes with the current OpenSource standard backup application [SeedVault](https://github.com/seedvault-app/seedvault). It uses internal Android APIs to backup and restore your data and does not require root at all (while root is available in AXP.OS of course).
+
+You can backup your "normal" profile but SeedVault supports working profiles as well (e.g. when using Insular or Shelter to isolate apps). Choose whatever you like most, using `USB flash drive` is the easiest and fastest method.
+
+## Limitations
+
+Please note that SeedVault will not backup **all** app's **_data_**. An app developer can decide if its app data is allowed to be included in a backup or not. This is nothing we can change! Request allowing data backup by the App dev.
+
+# Backup
+
+## Easy method (fast)
+
+1. in SeedVault choose `USB flash drive`
+1. setup SeedVault as written in the topic: "Setup SeedVault / overcoming the limitations"
+1. Manually select "Backup Now" (3 dots at the top right in SeedVault) at any time you want or keep the USB drive connected over night
+
+## Advanced "setup-and-forget" method (slow)
+
+A more advanced and "setup-and-forget" method is by using webdav. Unfortunately and due to the way how SeedVault works there are limitations, i.e. it will NOT work with owncloud or nextcloud. Even though it might work sometimes it will fail sooner or later. You can find reports in their issue trackers as well. Besides that I tried all simple webdav alternatives I could find but either there were outdated or incompatible, slow or had security issues.
+
+The only reliable way which works for me - while still supported by its devs - seems to be DUFS:
+
+1. Running [DUFS](https://github.com/sigoden/dufs) on your server
+1. setup a SSL certificate for DUFS
+1. example DUFS config which actually works (separated main + work profile for backup, 1 restore account for both):
+```
+DUFS_SERVE_PATH=/opt/dufs  # the path where all data get stored
+DUFS_BIND=<public-ip>
+DUFS_PORT=<port>
+DUFS_AUTH='<restore-readonly-username>:<a-secure-password>@/|<backup-readwrite-username-MAINPROFILE>:<a-secure-password>@/main:rw|<backup-readwrite-username-WORKPROFILE>:<a-secure-password>@/work:rw'
+DUFS_AUTH_METHOD=digest
+DUFS_ALLOW_ALL=false
+DUFS_ALLOW_UPLOAD=true
+DUFS_ALLOW_DELETE=true
+DUFS_ALLOW_SEARCH=false
+DUFS_ALLOW_SYMLINK=false
+DUFS_ALLOW_ARCHIVE=false
+DUFS_ENABLE_CORS=false
+DUFS_RENDER_INDEX=false
+DUFS_RENDER_TRY_INDEX=false
+DUFS_RENDER_SPA=false
+DUFS_TLS_CERT=/etc/dufs/cert.crt
+DUFS_TLS_KEY=/etc/dufs/key.pem
+```
+4. install [DAVx5](https://f-droid.org/packages/at.bitfire.davdroid/) on your phone
+5. configure a webdav mount with the credentials set in `DUFS_AUTH` (repeat for your work/insular/shelter profile)
+6. setup SeedVault as written in the next topic: "Setup SeedVault / overcoming the limitations"
+7. SeedVault will backup automatically over night
+
+## Setup SeedVault / overcoming the limitations
+
+As written in the _Limitations_ topic SeedVault will not backup all app's data. Here AXP.OS comes to the rescue as it contains root by default allowing to overcome this. Of course you might want to use a backup tool which can upload backups directly wherever you like but as Titanium is not working reliable anymore these days I use Neo Backup instead. At the moment it does not allow to upload but that's not a problem as we can combine SeedVault with Neo Backup to get the best of both worlds!
+
+Note: this will work great for the main profile - for the work/Insular/Shelter profile there is "just" the SeedVault way if you want to keep this isolated area rootless.
+
+Here is my current way of backing up my devices:
+
+1. Install [Neo Backup](https://f-droid.org/packages/com.machiav3lli.backup/) - requires root (one of the main reasons why Magisk is included in AXP.OS)
+1. Schedule your app backups as you like (if selected including the app's data - regardless if that app allowing it or not)
+1. Ensure you set in Neo Backup "keep max backup count" to `1` (we do a daily SeedVault backup which will already handle multi versions) 
+1. In Settings - System - Backup: 
+   - deselect "Backup my apps" completely or select just mandatory ones (keep in mind that you have an app backup from Neo Backup)
+   - select "Backup my files"
+   - select "Included files and folders"
+   - tap the + button and add the location where you store your NeoBackup backups
+1. From now on SeedVault will run a backup every night including any changes by Neo Backup (and what else you selected of course)
+
+# Restore
+
+## by USB flash drive
+
+Restoring by `USB flash drive` is straight forward when re-installing / factory reset your device. 
+
+1. Ensure you plugin your USB device
+1. When the wizard asks to restore choose `USB flash drive` and go through the steps.
+
+## by Webdav (advanced method above)
+
+When restoring from a webdav location there is a bit more to do:
+
+1. When the wizard asks to restore choose `DAVx5` -> you will be prompted to install -> choose F-Droid here
+1. Note: If F-Droid cannot find the app, just retry after some secs as the package db might not be downloaded yet
+1. configure your webdav mount with the credentials set in `DUFS_AUTH` (repeat for your work/insular/shelter profile)
+1. you will be guided through the rest
+
+## after passing the wizard / restoring a work profile
+
+SeedVault will show the restore dialog during the initial wizard process only. If you went through the wizard there is no way to bring back the restore window - usually. AXP.OS [fixed that](https://github.com/LineageOS/android_packages_apps_Seedvault/compare/lineage-20.0...AXP-OS:android_packages_apps_Seedvault:axp-a13) while it requires ADB to show the restore page.
+
+The same applies to restoring a work profile (e.g. created by Insular/Shelter).
+
+1. Enable USB Debugging
+1. restore dialog for the **main** profile:<br/>
+`adb shell am start -a com.stevesoltys.seedvault.RESTORE_BACKUP`
+1. restore dialog for the **work** profile (note the user is usually 10 but this might be different in your setup):<br/>
+`adb shell am start --user 10 -a com.stevesoltys.seedvault.RESTORE_BACKUP`
