@@ -21,3 +21,7 @@ Follow [Bootloader-Lock](Bootloader-Lock)
 ## XDA thread
 
 see [here](https://xdaforums.com/t/rom-a13-official-microg-hardened-fajita-axp-os-20.4631539/)
+
+## Debugging
+
+`[DEVICE-BOOT-DEBUG-PATH]`: `/mnt/vendor/persist` (see [Logs](https://github.com/AXP-OS/build/wiki/Grab-Logs))
