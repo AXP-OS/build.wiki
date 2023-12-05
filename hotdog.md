@@ -19,3 +19,7 @@ Supported: **no** (not anymore)
 While it was possible in [earlier firmware releases](https://calyxos.org/news/2022/07/06/oneplus-android-12-relock-issue/) they (OnePlus/OPPO) half-removed the ability to re-lock the bootloader. That means: you can still flash a custom AVB key but it will not get respected anymore. The mentioned steps in that linked blog post have all been tested by me and none of them are either working or sufficient. AXP.OS comes (like divest) with the latest firmware and so cannot be locked anymore.
 
 Additionally even though the device is in unlocked state the boot process completely hide that fact from the user (i.e no warning etc anymore on boot). This is a bug but we cannot do anything here as the bootloader is closed source.
+
+## XDA thread
+
+see [here](https://xdaforums.com/t/rom-a13-official-microg-hardened-hotdog-axp-os-20-0.4625525/)
