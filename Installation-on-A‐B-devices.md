@@ -8,7 +8,7 @@ If you are unsure about what firmware you have it never hurts to flash it twice.
 
 ## Requirements
 
-1. any recent custom recovery -> recommended: _TWRP_
+1. any recent custom recovery -> recommended: _AXP.OS recovery_
 1. a PC to push AXP.OS to recovery (OTA is supported once installed)
 
 ## New to AXP.OS but not on latest vendor firmware (or unsure)
