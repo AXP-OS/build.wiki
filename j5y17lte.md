@@ -39,3 +39,7 @@ Supported: **no**
 ## XDA thread
 
 see here (tbd)
+
+## Debugging
+
+`[DEVICE-BOOT-DEBUG-PATH]`: `/cache` (see [Logs](https://github.com/AXP-OS/build/wiki/Grab-Logs))
