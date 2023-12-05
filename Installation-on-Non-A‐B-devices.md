@@ -4,7 +4,7 @@ Non-A/B devices do not have different slots for it's bootloader stack.
 
 ## Requirements
 
-1. any recent custom recovery -> recommended: _TWRP_
+1. any recent custom recovery -> recommended: _AXP.OS recovery_
 1. a PC to load AXP.OS in recovery (OTA is supported once installed)
 
 ## New to AXP.OS but not on latest vendor firmware (or unsure)
@@ -36,4 +36,4 @@ AXP.OS comes with a restricted and limited recovery which ensures no one can tam
 
 **Note:**
 
-_AXP.OS comes with its own recovery so if you **flash** a custom recovery it gets overwritten on next update! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and needs to be mannually re-flashed afterwards._
+_AXP.OS comes with its own recovery so if you **flash** a custom recovery it usually gets overwritten on next update! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and needs to be mannually re-flashed afterwards, so making just trouble at the end._
