@@ -26,7 +26,7 @@
 ## Troubleshooting
 
 - microG / Push Notifications: [here](Fix-Push-Notifications)
-
+- Logs: [Guide](Grab-Logs)
 
 ## Support
 
