@@ -28,6 +28,15 @@
 - microG / Push Notifications: [here](Fix-Push-Notifications)
 
 
+## Support
+
+- via the device specific thread on XDA developers
+- [Telegram](https://t.me/sfX_Android)
+- [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
+
+**Note:** 
+- no support by PM/DM, see here [why](https://maid.binbash.rocks/support.html)
+
 # For developers / builders
 
 - [Build Guide](build)
