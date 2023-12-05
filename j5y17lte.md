@@ -12,7 +12,7 @@ This step needs to be done only once.
 
 ### recovery
 
-While not recommended you can use any other recovery of course - while only the official one is able to verify OTA signatures and is hardened* like the OS itself. **So it is HIGHLY recommended to use the official AXP.OS recovery.**
+While not recommended you can use any other recovery of course but keep in mind that only the official one is able to verify the AXP.OS OTA signature and is hardened* like the OS itself. **So it is HIGHLY recommended to use the official AXP.OS recovery.**
 
 Download the latest official AXP.OS recovery from here: [leech server](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
 
