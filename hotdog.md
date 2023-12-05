@@ -23,3 +23,7 @@ Additionally even though the device is in unlocked state the boot process comple
 ## XDA thread
 
 see [here](https://xdaforums.com/t/rom-a13-official-microg-hardened-hotdog-axp-os-20-0.4625525/)
+
+## Debugging
+
+`[DEVICE-BOOT-DEBUG-PATH]`: `/metadata` (see [Logs](https://github.com/AXP-OS/build/wiki/Grab-Logs))
