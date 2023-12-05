@@ -23,3 +23,7 @@ Follow [Setup](Setup)
 ## Re-locking the bootloader
 
 Supported: **no**
+
+## XDA thread
+
+see here (tbd)
