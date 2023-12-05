@@ -17,3 +17,7 @@ Follow [Setup](Setup)
 Supported: **yes** (since **AXP.OS-20.0-20230927** - ensure you have at least this version installed)
 
 Follow [Bootloader-Lock](Bootloader-Lock)
+
+## XDA thread
+
+see [here](https://xdaforums.com/t/rom-a13-official-microg-hardened-fajita-axp-os-20.4631539/)
