@@ -4,7 +4,7 @@
 
 Some parts within AXP.OS are baked in and cannot / should not be touched at all. These are:
 
-- **Google Play** (disabling is totally fine though, see next topic)
+- **Google Play** (disabling is totally fine though, see [next topic](Setup#google-play-store))
 - **Google Play Services**
 - **microG** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
 - **Magisk** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
