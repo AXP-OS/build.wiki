@@ -1,6 +1,6 @@
 ## About
 
-Non-A/B devices do not have different slots for it's bootloader stack.
+Non-A/B devices do **not** have different slots for it's bootloader stack.
 
 ## Requirements
 
