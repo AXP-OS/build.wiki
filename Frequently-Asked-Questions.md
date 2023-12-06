@@ -7,6 +7,10 @@ AXP.OS is based on Divest OS and so you definitively should check out the FAQ an
 
 # AXP.OS specific FAQ
 
+## What's inside?
+
+See [Features](https://github.com/AXP-OS/build/wiki/Features)
+
 ## Magisk
 
 - [Magisk: App not installed?!](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-app-not-installed)
