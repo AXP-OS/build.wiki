@@ -4,7 +4,7 @@ Non-A/B devices do **not** have different slots for it's bootloader stack.
 
 ## Requirements
 
-1. any recent custom recovery -> recommended: _AXP.OS recovery_
+1. any recent recovery -> recommended: _AXP.OS recovery_
 1. a PC to load AXP.OS in recovery (OTA is supported once installed)
 
 ## New to AXP.OS but not on latest vendor firmware (or unsure)
