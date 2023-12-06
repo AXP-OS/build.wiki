@@ -4,12 +4,18 @@
 
 Some parts within AXP.OS are baked in and cannot / should not be touched at all. These are:
 
-- **Google Play** (disabling is totally fine though, see [here](Setup#google-play-store))
-- **Google Play Services**
-- **microG** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
-- **Magisk** (when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock))
+- *Google Play* (disabling it is totally fine though, see [here](Setup#google-play-store))
+- *Google Play Services*
 
-When using Aurora ensure that you set a deny-list for all these. While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
+#### when your bootloader is locked
+
+additionally to the above do not touch these when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock):
+
+- *microG Services*
+- *microG Services Framework*
+- *Magisk*
+
+Ensure you set these on the ignore list for F-Droid and Aurora (see next topics).
 
 ## Setup Magisk
 
@@ -26,6 +32,20 @@ Aurora comes with the corresponding Aurora Service:
 1. open Aurora
 1. set "Aurora Service" at the "Installer" page
 1. follow the rest of the initial config wizard and grant permission as requested
+1. Setup a _deny-list_ based on the [above list](Setup#exclude-apps-from-updating)
+
+While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
+
+## Setup F-Droid
+
+1. Settings -> Repositories
+1. Enable those you want, at least "DivestOS Official" should be kept enabled
+1. Settings -> "Manage installed apps" and search for any of the apps from the [above list](Setup#exclude-apps-from-updating):
+   - when selected an app use the 3 dot menu from top right
+   - select "Ignore all updates"
+   - repeat that step for all the mentioned apps
+
+While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
 
 # Optional: Activate Google support
 
