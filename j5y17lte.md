@@ -38,7 +38,7 @@ Supported: **no**
 
 ## XDA thread
 
-see here (tbd)
+see [here](https://xdaforums.com/t/rom-a10-official-microg-hardened-j5y17lte-axp-os-17-1.4644557/)
 
 ## Debugging
 
