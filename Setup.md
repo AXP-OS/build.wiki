@@ -33,7 +33,8 @@ Aurora comes with the corresponding Aurora Service:
 1. open Aurora
 1. set "Aurora Service" at the "Installer" page
 1. follow the rest of the initial config wizard and grant permission as requested
-1. Setup a _deny-list_ based on the [above list](Setup#exclude-apps-from-updating)
+1. once logged in (anonymous or real) choose "Blacklist manager" from the left menu
+1. select the apps from the [above list](Setup#exclude-apps-from-updating)
 
 While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
 
