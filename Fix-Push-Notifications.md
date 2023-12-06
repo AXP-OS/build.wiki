@@ -1,5 +1,6 @@
-## Problem: "Google Play Service is not installed"
-## or Problem: your apps license check fails
+## "Google Play Service is not installed"
+## or
+## your app's license check fails
 
 Some apps are a bit stubborn when it comes to get push notifications and license checking. Known apps are: _Threema_ or _Tractive GPS_.
 
