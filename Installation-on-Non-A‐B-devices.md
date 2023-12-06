@@ -24,7 +24,7 @@ When you are 100% sure that you're on the latest supported firmware and never fl
 
 ## AXP.OS already installed / Upgrade AXP.OS
 
-- use OTA or the recovery (`adb sideload AXP.OS.zip`) as usual to flash AXP.OS (once) and you're done
+- use OTA or the recovery (`adb sideload AXP.OS.zip`) as usual to flash AXP.OS and you're done
 
 ## TWRP / custom recovery
 
