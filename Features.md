@@ -2,6 +2,7 @@
 
 ## General
 
+* based on divestOS and graphene's hardened malloc
 * OTA updates
 * always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)
 * hardened and focussing on [security and privacy](https://divestos.org/pages/technical_details#changes)
