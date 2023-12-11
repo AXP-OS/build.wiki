@@ -26,23 +26,33 @@ The only reliable way which works for me - while still supported by its devs - s
 1. setup a SSL certificate for DUFS
 1. example DUFS config which actually works (separated main + work profile for backup, 1 restore account for both):
 ```
-DUFS_SERVE_PATH=/opt/dufs  # the path where all data get stored
-DUFS_BIND=<public-ip>
-DUFS_PORT=<port>
-DUFS_AUTH='<restore-readonly-username>:<a-secure-password>@/|<backup-readwrite-username-MAINPROFILE>:<a-secure-password>@/main:rw|<backup-readwrite-username-WORKPROFILE>:<a-secure-password>@/work:rw'
-DUFS_AUTH_METHOD=digest
-DUFS_ALLOW_ALL=false
-DUFS_ALLOW_UPLOAD=true
-DUFS_ALLOW_DELETE=true
-DUFS_ALLOW_SEARCH=false
-DUFS_ALLOW_SYMLINK=false
-DUFS_ALLOW_ARCHIVE=false
-DUFS_ENABLE_CORS=false
-DUFS_RENDER_INDEX=false
-DUFS_RENDER_TRY_INDEX=false
-DUFS_RENDER_SPA=false
-DUFS_TLS_CERT=/etc/dufs/cert.crt
-DUFS_TLS_KEY=/etc/dufs/key.pem
+# see: https://github.com/sigoden/dufs
+
+serve_path: /var/opt/dufs
+bind: <your-pub-IP>
+port: <your-pub-IP-port>
+#path_prefix: /path
+hidden:
+  - '*.log'
+
+auth:
+  - <restore-readonly-username>:<a-secure-password>@/
+  - <backup-readwrite-username-MAINPROFILE>:<a-secure-password>@/main:rw
+  - <backup-readwrite-username-MAINPROFILE>:<a-secure-password>@/work:rw
+
+auth-method: digest
+allow-all: false
+allow-upload: true
+allow-delete: true
+allow-search: false
+allow-symlink: false
+allow-archive: false
+enable-cors: false
+render-index: false
+render-try-index: false
+render-spa: false
+tls-cert: /etc/dufs/cert.crt
+tls-key: /etc/dufs/key.pem
 ```
 4. install [DAVx5](https://f-droid.org/packages/at.bitfire.davdroid/) on your phone
 5. configure a webdav mount with the credentials set in `DUFS_AUTH` (repeat for your work/insular/shelter profile)
