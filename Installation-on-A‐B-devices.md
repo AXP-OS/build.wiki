@@ -34,8 +34,11 @@ When you are 100% sure that you're on the latest supported firmware and never fl
 
 AXP.OS comes with a restricted and limited recovery which ensures no one can tamper with your device (as far as possible - as the bootloader cannot be locked on every device). Sometimes it is required to boot into a more advanced recovery and while not supported you can check my TWRP builds here or the latest official ones:
 
-- [TeamWin Website](https://twrp.me/Devices/)
-- [My builds](https://leech.binbash.rocks:8008/TWRP/)
+- Official builds: [TeamWin Website](https://twrp.me/Devices/)
+- My own: [TWRP builds](https://leech.binbash.rocks:8008/TWRP/)
+    - Known issues + source: [Oneplus 6T](https://github.com/AXP-OS/android_device_oneplus_fajita/blob/twrp-a12)
+    - Known issues + source: [Oneplus 7T pro](https://github.com/AXP-OS/android_device_oneplus_hotdog/tree/twrp-a12)
+    - Known issues + source: [Samsung J5 2017](https://github.com/AXP-OS/device_samsung_j5y17lte/tree/android-10.0_twrp)
 - Usage: `fastboot boot twrp.img`
 
 **Note:**
