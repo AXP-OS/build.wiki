@@ -19,6 +19,7 @@ See [Grab-Logs](https://github.com/AXP-OS/build/wiki/Grab-Logs)
 
 - [Magisk: App not installed?!](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-app-not-installed)
 - [Magisk: "Requires Additional Setup" on start](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-requires-additional-setup-on-start)
+- [Banking/Hide root](TBD)
 
 ## no GCM available / Google Play service required
 
