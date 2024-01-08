@@ -16,6 +16,7 @@ Device request state:
 - [ ] test all AXP.OS [core features](https://github.com/AXP-OS/build/wiki/Features)
 - [ ] if applicable: test bootloader re-lock
 - [ ] add device to [the AXP.OS wiki](https://github.com/AXP-OS/build/wiki)
+- [ ] prepare DL+OTA server
 - [ ] provide a public beta version
 - [ ] update website
 - [ ] announce on XDA
