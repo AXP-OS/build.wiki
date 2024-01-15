@@ -1,3 +1,20 @@
+# Preparation
+
+### Backup!
+
+While it should work without any harm it is a good idea to ensure your [backup](https://github.com/AXP-OS/build/wiki/Backup-and-Restore#backup) is current before flashing an upgrade, **always**!
+
+### Using Magisk hide?
+
+If you are using Magisk **hide** (i.e. re-packaging Magisk with a different name) you have to un-do this **before** upgrading.
+Otherwise you will likely end with 2 Magisk apps. 
+
+If that happens you need to remember the hidden package name and:
+- reboot after the upgrade once
+- find that package name in the Apps drawer and try to start it
+- try to un-hide from there, even if that fails try another reboot
+- if that still fails: remove the Magisk app and if still there the re-packaged name and re-flash the AXP.OS package via ADB
+
 # Via Over The Air (OTA)
 
 - [x] Signature check
