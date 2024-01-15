@@ -20,7 +20,7 @@ If that happens you need to remember the hidden package name and:
 - [x] Signature check
 - [x] Package integrity check
 
-The most convenient & **recommended** way to upgrade AXP.OS is using OTA (`Android settings -> System -> Updater`).
+The most convenient & **recommended** way to upgrade AXP.OS is by using OTA (`Android settings -> System -> Updater`).
 
 On A/B devices the upgrade will happen in the background and you get informed when a reboot is required.
 On older / non A/B devices the device will reboot and upgrade within the recovery instead.
