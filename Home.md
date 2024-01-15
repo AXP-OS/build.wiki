@@ -4,6 +4,10 @@
 
 ## Installation guides
 
+### Google
+
+- [Google Pixel 4a](sunfish)
+
 ### OnePlus
 
 - [OnePlus 6T](fajita)
