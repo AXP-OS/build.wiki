@@ -29,7 +29,7 @@ if you can live with the above - **GO GO GO** :)
 
 ## Downloads
 
-First of all you need the AVB key for your device: [here](https://leech.binbash.rocks:8008//axp/AVB_KEYS/)
+First of all you need the AVB key for your device: [here](https://github.com/sfX-android/update_verifier)
 
 ## Backup!
 
