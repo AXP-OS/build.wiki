@@ -21,6 +21,7 @@
 
 - [Setup](Setup)
 - [Backup & Restore](Backup-and-Restore)
+- [Upgrade](Upgrade)
 
 ## Known Issues & FAQ
 
