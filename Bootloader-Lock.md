@@ -1,4 +1,4 @@
-# Lock your bootloader?
+# bootloader (re-)lock
 
 Yes you read correctly: some devices can lock their bootloader again! Why is that so amazing? The most important thing: security. When your bootloader is locked no one can install or modify without you noticing it. 
 
@@ -8,7 +8,7 @@ On a _locked_ bootloader the device won't boot anymore as a modification like th
 
 Anyways.. yea one can say both attack variants are not _THAT_ critical or at least affecting you as you are paying attention on what you do but .. there is a always a risk of undetectable malware like the good old drive-by downloads etc. so .. its all up to you if you want to have that extra barrier or not.. also keep in mind that if your phone gets stolen or lost it is much easier to hijack it of course.
 
-# Checklist: should I lock the bootloader?!
+# Checklist: is bootloader lock for you?!
 
 If you answer anyone - even just 1 - of the following with YES - then **KEEP AWAY FROM LOCKING your bootloader**!
 
