@@ -2,7 +2,7 @@
 
 ## Firmware
 
-AXP.OS for the OnePlus 6T includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS.
+AXP.OS for the OnePlus 6T includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
 
 ## Install / Upgrade
 
