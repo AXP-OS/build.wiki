@@ -41,7 +41,7 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 1. reboot to the bootloader / fastboot
 1. type: `fastboot erase avb_custom_key`
 1. type: `fastboot flash avb_custom_key <device>_AXP.OS_avb_pkmd.bin` (which is the file you downloaded earlier)
-1. type: `fastboot oem lock`
+1. type: `fastboot oem lock`  or: `fastboot flashing lock`
 1. approve locking the bootloader on the phone's screen
 1. `< take a deeeeeeep breath >`
 1. recovery will load and format userdata automatically
