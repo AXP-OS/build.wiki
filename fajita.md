@@ -14,9 +14,32 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes** (since **AXP.OS-20.0-20230927** - ensure you have at least this version installed)
+Supported: **yes** 
+<br/>(_since AXP.OS-20.0-**20230927** - ensure you have at least this version installed_)
 
-Follow [Bootloader-Lock](Bootloader-Lock)
+Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
+
+### Fingerprint information
+
+On boot you will see a fingerprint or "ID" which ensures the AVB signing key used is trusted.
+<br/>Some devices print a [minimal ID of 8 chars](https://source.android.com/docs/security/features/verifiedboot/boot-flow#locked-devices-with-custom-root-of-trust), while others print the whole digest. For more details and example pictures see [here](https://source.android.com/docs/security/features/verifiedboot/boot-flow).
+
+This fingerprint is unique for each device AXP.OS build for but won't change during updates (without a notice at least).
+
+Here are both ones for *fajita*:
+
+~~~
+BOOTLOADER minimal ID
+        D2F1C2BF
+
+BOOTLOADER full ID:
+        D2F1C2BFE54C5952
+        C85AD14082122EB2
+        DFD99615D390050C
+        DFA799F625681731
+~~~
+
+_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
 
 ## XDA thread
 
