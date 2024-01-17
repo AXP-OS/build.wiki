@@ -1,4 +1,14 @@
-## Samsung SM-J530F (j5y17lte)
+# Samsung SM-J530F (j5y17lte)
+
+## Enter Download mode
+
+1. Power off your device first.
+1. Wait for a few seconds for the device to completely turn off.
+1. Press and hold the Volume Down, Home, and Power keys simultaneously.
+1. Release the keys when the blue-colored “Warning” screen appears.
+1. Press the Volume Up key to continue into Download Mode.
+
+## Flash latest firmware
 
 Download: [HEIMDALL_SM-J530F_J530FXXS9CUE5_firmware.gz](https://github.com/AXP-OS/build/files/12323312/HEIMDALL_SM-J530F_J530FXXS9CUE5_firmware.gz)
 
