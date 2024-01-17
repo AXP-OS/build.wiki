@@ -42,7 +42,7 @@ _**If you see a different ID during boot you should immediately request [support
 
 ## XDA thread
 
-see [here](https://xdaforums.com/TBD)
+see [here](https://xdaforums.com/t/rom-a13-official-microg-hardened-sunfish-axp-os-20.4651368/)
 
 ## Debugging
 
