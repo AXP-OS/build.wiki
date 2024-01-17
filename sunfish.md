@@ -14,9 +14,29 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **WIP**
+Supported: **yes**
 
-Follow [Bootloader-Lock](Bootloader-Lock)
+Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
+
+### Fingerprint information
+
+On boot you will see a fingerprint or "ID" which ensures the AVB signing key used is trusted.
+<br/>Some devices print a [minimal ID of 8 chars](https://source.android.com/docs/security/features/verifiedboot/boot-flow#locked-devices-with-custom-root-of-trust), while others print the whole digest. For more details and example pictures see [here](https://source.android.com/docs/security/features/verifiedboot/boot-flow).
+
+This fingerprint is unique for each device AXP.OS build for but won't change during updates (without a notice at least).
+
+Here are both ones for *sunfish*:
+
+~~~
+BOOTLOADER minimal ID
+        2357DB9E
+
+BOOTLOADER full ID:
+        2357DB9EBF8090F9
+        908E9BBC0B353CC9
+        CA11015AC588001D
+        0AB9A80BD8AA5906
+~~~
 
 ## XDA thread
 
