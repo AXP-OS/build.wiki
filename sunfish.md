@@ -38,6 +38,8 @@ BOOTLOADER full ID:
         0AB9A80BD8AA5906
 ~~~
 
+_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
+
 ## XDA thread
 
 see [here](https://xdaforums.com/TBD)
