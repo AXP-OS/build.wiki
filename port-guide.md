@@ -69,7 +69,7 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
 ## extract and push vendor/firmware
 
 1. extract the latest vendor OTA (e.g. by [ROME](https://code.binbash.rocks:8443/mAid/android_rome))
-1. ensure you have access to the [vendor_firmware repo](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware). it is **not public** but you will be able to access it once you setup or linked your (e.g. github/gitlab) account and so logged in.
+1. ensure you have access to the [vendor_firmware repo](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware). it is **not public** but you will be able to access it once you have registered and logged in!
 1. add all required (which highly depends on the device) firmware files (bootloader + firmware / modem) to LFS:
     - `cd vendor/firmware/<model>`
     - `git lfs install` (this is a one-time thing per user)
