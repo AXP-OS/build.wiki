@@ -113,8 +113,9 @@ Devices which are not supported by DivestOS must follow some extra steps to get 
 1. reset your kernel dir:<br/>
 `repo forall -j6 kernel/<vendor>/<device> -c "git am --abort; git rebase --abort; git reset --hard"`
 1. apply the 50%-reverted patches:<br/>
-`bash ../axp/Scripts/LineageOS-17.1/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
+`bash ../axp/Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
 1. repeat beginning at **step 4**
+1. if it boots though: repeat but in step 7 revert the last 50%-reverted block (i.e. let them apply again. the goal is to identify the patches preventing from boot)
 
 once you have identified **ALL** problematic apply rule(s):
 
@@ -127,6 +128,7 @@ cd ../../Scripts/LineageOS-<VERSION>/CVE_Patchers
 bash /home/androidsource/do-not-touch/axp/Scripts/Common/Fix_CVE_Patchers.sh
 cd $CROOT
 ~~~
+check: `../axp/Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
 
 
 ### automate kernel patching
