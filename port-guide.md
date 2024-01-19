@@ -105,17 +105,20 @@ Devices which are not supported by DivestOS must follow some extra steps to get 
 1. find your kernel version in `../../Scripts/Common/Fix_CVE_Patchers.sh` and add `kernel_<vendor>_<device>.sh` to the `#Loose versioning hacks` section
 1. create a kernel specific CVE patcher script (& applying the result):<br/>
 `startPatcher kernel_<vendor>_<device>`
-1. `mka bootimage` 
+1. `mka bootimage`
+1. if it does not compile find the corresponding `apply` line in`../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh` by :<br/>
+`rgrep -l '<SEARCHSTRING>' $DOS_PATCHES_LINUX_CVES | sed "s#$DOS_PATCHES_LINUX_CVES##g" |cut -d "/" -f1-10`<br/>
+1. repeat step 4-5 until it compiles and comment the problematic one out. you need those later!
 1. test if it boots<br/>
 <br/>if **not**:<br/>
-1. edit ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh
+1. edit `../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
 1. do a 50%-revert, i.e. out-comment the last 50% of the not (yet) outcommented `apply` lines in this file
 1. reset your kernel dir:<br/>
 `repo forall -j6 kernel/<vendor>/<device> -c "git am --abort; git rebase --abort; git reset --hard"`
 1. apply the 50%-reverted patches:<br/>
-`bash ../axp/Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
+`bash ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
 1. repeat beginning at **step 4**
-1. if it boots though: repeat but in step 7 revert the last 50%-reverted block (i.e. let them apply again. the goal is to identify the patches preventing from boot)
+1. if it boots though: repeat but in step 8 revert the last 50%-reverted block (i.e. let them apply again. the goal is to identify the patches preventing from boot)
 
 once you have identified **ALL** problematic apply rule(s):
 
