@@ -98,12 +98,24 @@ source and details: [here](https://source.android.com/docs/core/permissions/perm
 
 Devices which are not supported by DivestOS must follow some extra steps to get the kernel patched as well:
 
-setup kernel patching:
+### generate & test kernel patches
 
-   - [cve-patcher](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/files/extend_dos/cve_fixup)
-   - [defconfig](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/getDefconfig.patch)
-   - 
-   - fix boot issues by overwriting default CONFIGs (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
+~~~
+startPatcher kernel_<vendor>_<device>
+wget "cve_patcher.jar"
+
+e.g: 
+
+wget "https://gitlab.com/divested-mobile/cve_checker/-/jobs/4820813129/artifacts/raw/build/libs/cve_checker-0.6.8.jar?inline=false" -O cve_patcher.jar
+startPatcher kernel_lge_msm8992
+
+~~~
+
+### automate kernel patching
+
+- adjust [cve-patcher](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/cve_fixup.patch)
+- adjust [defconfig](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/getDefconfig.patch)
+- if necessary: fix boot issues by overwriting default CONFIGs (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
 
 
 # Build-Process automation
