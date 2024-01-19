@@ -41,16 +41,24 @@ There must be an official LineageOS build or/and an official DivestOS build. You
 
 add all device, common, firmware etc in: https://github.com/AXP-OS/manifest
 
-## initialize vendor AXP.OS
+## Prepare your device trees
 
-add the following into any the new device's `<device>.mk`:
+#### include AXP.OS
+
+add the following into any the device's `<device>.mk`:
 
 ```
 # enable AXP.OS vendor
 $(call inherit-product, vendor/axp/config/common.mk)
 ```
 
-## remove extendrom inclusions
+#### fix your proprietary-files.txt
+
+ensure you have a proper defined `proprietary-files.txt` in all your device trees as these are used by the Divest patcher.
+
+if you never had updated that file (as this is nothing you actually need for other custom OS') and you are sure that your `vendor/<vendor-name>/<device>/<device>-vendor.mk` is set up correctly you can _generate_ this file like [this](https://github.com/LGgFour/android_device_lge_g4-common/blob/8d2ef6430dceac4144dec8f4b34c4c6659a63794/proprietary-files.txt#L1-L6).
+
+#### remove extendrom inclusions
 
 Check that you have no [extendrom](https://github.com/sfX-android/android_vendor_extendrom) inclusions anywhere. E.g. search for it like:
 
@@ -85,6 +93,18 @@ To find missing permissions when bringing up a new device, enable transitional l
 `ro.control_privapp_permissions=log`
 
 source and details: [here](https://source.android.com/docs/core/permissions/perms-allowlist#finding-missing-permissions)
+
+# Kernel patching
+
+Devices which are not supported by DivestOS must follow some extra steps to get the kernel patched as well:
+
+setup kernel patching:
+
+   - [cve-patcher](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/files/extend_dos/cve_fixup)
+   - [defconfig](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/getDefconfig.patch)
+   - 
+   - fix boot issues by overwriting default CONFIGs (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
+
 
 # Build-Process automation
 
