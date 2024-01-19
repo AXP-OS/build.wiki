@@ -100,16 +100,34 @@ Devices which are not supported by DivestOS must follow some extra steps to get 
 
 ### generate & test kernel patches
 
+1. get latest CVE patcher:<br/>
+`wget "http-URL-to-cve_patcher.jar" -O cve_patcher.jar`
+1. find your kernel version in `../../Scripts/Common/Fix_CVE_Patchers.sh` and add `kernel_<vendor>_<device>.sh` to the `#Loose versioning hacks` section
+1. create a kernel specific CVE patcher script (& applying the result):<br/>
+`startPatcher kernel_<vendor>_<device>`
+1. `mka bootimage` 
+1. test if it boots<br/>
+<br/>if **not**:<br/>
+1. edit ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh
+1. do a 50%-revert, i.e. out-comment the last 50% of the not (yet) outcommented `apply` lines in this file
+1. reset your kernel dir:<br/>
+`repo forall -j6 kernel/<vendor>/<device> -c "git am --abort; git rebase --abort; git reset --hard"`
+1. apply the 50%-reverted patches:<br/>
+`bash ../axp/Scripts/LineageOS-17.1/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
+1. repeat beginning at **step 4**
+
+once you have identified **ALL** problematic apply rule(s):
+
+1. add them to the out-commenter (`../../Scripts/Common/Fix_CVE_Patchers.sh`): <br/>
+`commentPatches android_kernel_<vendor>_<device>.sh "XXX" "YYY"`<br/>
+1. test if the out-commenter works:<br/>
 ~~~
-startPatcher kernel_<vendor>_<device>
-wget "cve_patcher.jar"
-
-e.g: 
-
-wget "https://gitlab.com/divested-mobile/cve_checker/-/jobs/4820813129/artifacts/raw/build/libs/cve_checker-0.6.8.jar?inline=false" -O cve_patcher.jar
-startPatcher kernel_lge_msm8992
-
+CROOT=$PWD
+cd ../../Scripts/LineageOS-<VERSION>/CVE_Patchers
+bash /home/androidsource/do-not-touch/axp/Scripts/Common/Fix_CVE_Patchers.sh
+cd $CROOT
 ~~~
+
 
 ### automate kernel patching
 
