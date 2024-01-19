@@ -76,7 +76,7 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
 1. set `axp_build_eng = true` , e.g. in your semaphore environment
 1. build as usual and fix all issues ;)
 
-keep in mind that official devices must be **enforcing**, so you need to solve all _needed_ denials **correctly** (i.e. not opening too much or the wrong way).
+keep in mind that official devices must be **enforcing**, so you need to solve all _needed_ denials **correctly** (i.e. not opening too much or the wrong way, see [here for a rough guide](https://gist.github.com/steadfasterX/e674749d6ca475ca8f4facdb7244e964)).
 
 ## find permission denials
 
