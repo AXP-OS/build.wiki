@@ -106,8 +106,8 @@ Devices which are not supported by DivestOS must follow some extra steps to get 
 1. create a kernel specific CVE patcher script (& applying the result):<br/>
 `startPatcher kernel_<vendor>_<device>`
 1. `mka bootimage`
-1. if it does not compile find the corresponding `apply` line in`../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh` by :<br/>
-`rgrep -l '<SEARCHSTRING>' $DOS_PATCHES_LINUX_CVES | sed "s#$DOS_PATCHES_LINUX_CVES##g" |cut -d "/" -f1-10`<br/>
+1. if it does not compile find the corresponding `apply` line in`../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`. as this is not straight forward you can make use of this little helper:<br/>
+`../../Scripts/cve_find_patch.sh '<SEARCHSTRING>' ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`<br/>
 1. repeat step 4-5 until it compiles and comment the problematic one out. you need those later!
 1. test if it boots<br/>
 <br/>if **not**:<br/>
