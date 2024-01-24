@@ -17,7 +17,7 @@ references:
 
 ## Migrating from FDE
 
-AXP.OS will not support FDE and so you have to move to FBE v1 or v2 first.
+AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first.
 
 ## Implementing FBEv1
 
@@ -37,4 +37,74 @@ reference commit: [hotdog](https://github.com/AXP-OS/android_device_oneplus_hotd
 
 ### kernel
 
-1. ensure you remove `CONFIG_DM_CRYPT=y` from your kernel config
+#### general
+
+~~~
+CONFIG_CRYPTO_AES_ARM64_CE_BLK=y
+CONFIG_CRYPTO_SHA2_ARM64_CE=y
+~~~
+
+If your device uses **UFS-based** storage:
+
+~~~
+CONFIG_SCSI_UFS_CRYPTO=y
+~~~
+
+OR if your device uses **eMMC-based** storage instead:
+
+~~~
+CONFIG_MMC_CRYPTO=y
+~~~
+
+If you will **not** be using inline encryption hardware set also:
+
+~~~
+CONFIG_BLK_INLINE_ENCRYPTION_FALLBACK=y
+~~~
+
+#### v3.18 - v4.13
+
+~~~
+CONFIG_EXT4_ENCRYPTION=y
+CONFIG_F2FS_FS_ENCRYPTION=y
+~~~
+
+For Metadata encryption
+
+~~~
+CONFIG_DM_CRYPT=y
+~~~
+
+#### v4.14 - v5.1
+
+~~~
+CONFIG_EXT4_ENCRYPTION=y
+CONFIG_F2FS_FS_ENCRYPTION=y
+CONFIG_BLK_INLINE_ENCRYPTION=y
+CONFIG_FS_ENCRYPTION=y
+CONFIG_FS_ENCRYPTION_INLINE_CRYPT=y
+~~~
+
+For Metadata encryption
+
+~~~
+CONFIG_DM_DEFAULT_KEY=y
+#CONFIG_DM_CRYPT is not set
+~~~
+
+#### v5.1 or higher
+
+~~~
+#CONFIG_EXT4_ENCRYPTION is not set
+#CONFIG_F2FS_FS_ENCRYPTION is not set
+CONFIG_BLK_INLINE_ENCRYPTION=y
+CONFIG_FS_ENCRYPTION=y
+CONFIG_FS_ENCRYPTION_INLINE_CRYPT=y
+~~~
+
+For Metadata encryption
+
+~~~
+CONFIG_DM_DEFAULT_KEY=y
+#CONFIG_DM_CRYPT is not set
+~~~
