@@ -8,6 +8,13 @@ These are the encryption methods and their state:
 * **File Based Encryption v1 (FBEv1):** `supported`, always check if you can upgrade to FBEv2 though
 * **File Based Encryption v2 (FBEv2):** `supported`, if possible: get it!
 
+references:
+
+- [FBE encryption](https://source.android.com/docs/security/features/encryption/file-based)
+- [FBE metadata encryption](https://source.android.com/docs/security/features/encryption/metadata)
+- [FBE adoptable storage](https://source.android.com/docs/security/features/encryption/file-based#enabling-fbe-on-adoptable-storage)
+- [legacy FDE encryption](https://source.android.com/docs/security/features/encryption/full-disk)
+
 ## Migrating from FDE
 
 AXP.OS will not support FDE and so you have to move to FBE v1 or v2 first.
@@ -26,8 +33,8 @@ TBD
 
 ### fstab
 
-TBD
+reference commit: [hotdog](https://github.com/AXP-OS/android_device_oneplus_hotdog/commit/492ab254d4733358481ee19cc96a1241e005997b)
 
 ### kernel
 
-TBD
+1. ensure you remove `CONFIG_DM_CRYPT=y` from your kernel config
