@@ -13,31 +13,61 @@ references:
 - [FBE encryption](https://source.android.com/docs/security/features/encryption/file-based)
 - [FBE metadata encryption](https://source.android.com/docs/security/features/encryption/metadata)
 - [FBE adoptable storage](https://source.android.com/docs/security/features/encryption/file-based#enabling-fbe-on-adoptable-storage)
+- [FBE hardware wrapped keys](https://source.android.com/docs/security/features/encryption/hw-wrapped-keys)
 - [legacy FDE encryption](https://source.android.com/docs/security/features/encryption/full-disk)
 
-## Migrating from FDE
+# Migrating from FDE
 
 AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first.
 
-## Implementing FBEv1
+# Implementing FBE
 
-### fstab
+## fstab
 
-TBD
+### FBE v1
 
-### kernel
-
-TBD
-
-## Implementing FBEv2
-
-### fstab
+### FBE v2
 
 reference commit: [hotdog](https://github.com/AXP-OS/android_device_oneplus_hotdog/commit/492ab254d4733358481ee19cc96a1241e005997b)
 
-### kernel
+choose the mount option which is best matching your hardware, listed from low to high:
 
-#### general
+~~~
+fileencryption=aes-256-xts:aes-256-cts:v2
+fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized
+inlinecrypt,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
+inlinecrypt,fileencryption=aes-256-xts:aes-256-cts:v2+emmc_optimized+wrappedkey_v0
+~~~
+
+
+## device.mk
+
+### FBE v1
+
+### FBE v2
+
+reference commit: [hotdog](https://github.com/AXP-OS/android_device_oneplus_hotdog/commit/492ab254d4733358481ee19cc96a1241e005997b)
+
+full example:
+~~~
+# FBEv2 (forces FBE v2 regardless of PRODUCT_SHIPPING_API_LEVEL)
+PRODUCT_PROPERTY_OVERRIDES += \
+	ro.crypto.volume.filenames_mode=aes-256-cts \
+	ro.crypto.volume.metadata.method=dm-default-key \
+	ro.crypto.dm_default_key.options_format.version=2
+
+# adoptable storage
+# remove inlinecrypt_optimized when not using inline encryption hardware
+PRODUCT_PROPERTY_OVERRIDES += \
+	ro.crypto.volume.options=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized \
+	ro.crypto.volume.contents_mode=aes-256-xts \
+	ro.crypto.volume.filenames_mode=aes-256-cts
+~~~
+
+
+## kernel
+
+### general
 
 ~~~
 CONFIG_CRYPTO_AES_ARM64_CE_BLK=y
@@ -62,7 +92,7 @@ If you will **not** be using inline encryption hardware set also:
 CONFIG_BLK_INLINE_ENCRYPTION_FALLBACK=y
 ~~~
 
-#### v3.18 - v4.13
+### v3.18 - v4.13
 
 ~~~
 CONFIG_EXT4_ENCRYPTION=y
@@ -75,7 +105,7 @@ For Metadata encryption
 CONFIG_DM_CRYPT=y
 ~~~
 
-#### v4.14 - v5.1
+### v4.14 - v5.1
 
 ~~~
 CONFIG_EXT4_ENCRYPTION=y
@@ -92,7 +122,7 @@ CONFIG_DM_DEFAULT_KEY=y
 #CONFIG_DM_CRYPT is not set
 ~~~
 
-#### v5.1 or higher
+### v5.1 or higher
 
 ~~~
 #CONFIG_EXT4_ENCRYPTION is not set
