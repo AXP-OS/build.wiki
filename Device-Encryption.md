@@ -60,7 +60,6 @@ A14 (+ your kernel must have AES-HCTR2 implemented):
 ...   /data   ...,inlinecrypt    ...,fileencryption=aes-256-xts:aes-256-hctr2:v2
 ~~~
 
-
 ## device.mk
 
 ### FBE v1
@@ -100,10 +99,60 @@ PRODUCT_PROPERTY_OVERRIDES += \
 	ro.crypto.volume.filenames_mode=aes-256-cts
 ~~~
 
+## Metadata encryption on internal storage
+
+_Metadata encryption is always enabled on [adoptable storage](https://source.android.com/docs/core/storage/adoptable) whenever FBE is enabled. Metadata encryption can also be enabled on internal storage._
+
+Requirements:
+- A11 or higher
+- Kernel v4.14 or higher
+- dm-default-key (`CONFIG_DM_DEFAULT_KEY=y` must be supported by your kernel)
+
+To enable metadata encryption on your internal storage u have to adjust your
+
+### init.hardware.rc
+
+~~~
+# We need vold early for metadata encryption
+on early-fs
+    start vold
+
+
+init.hardware.rc should already contain a "mount_all" instruction which
+mounts /data itself in the on late-fs stanza. Before this line, add the
+directive to exec the "wait_for_keymaster" service:
+
+on late-fs
+    ...
+    # Wait for keymaster
+    exec_start wait_for_keymaster
+
+    # Mount RW partitions which need run fsck
+    mount_all /vendor/etc/fstab.${ro.boot.hardware.platform} --late
+~~~
+
+### fstab
+
+~~~
+...    /metadata    ext4    noatime,nosuid,nodev,discard    wait,check,formattable
+...    /data        ext4    ...,inlinecrypt    latemount,wait,check,fileencryption=<see FBE fstab>,quota,formattable,keydirectory=/metadata/vold/metadata_encryption
+~~~
 
 ## kernel
 
-### general
+Not all kernel versions support all configuration options and on the other site vendors or maintainers might have backported features from newer kernels to your device's kernel.
+
+You can e.g. use this command to check if an option is found in your kernel or not:
+
+`find kernel/<vendor>/<device>/ -type f -name Kconfig -exec grep <CONFIG-OPTION-without-"CONFIG_"-prefix> {} \; -print`
+
+e.g. to find `CONFIG_DM_DEFAULT_KEY` grep for "`DM_DEFAULT_KEY`" like this:
+
+`find kernel/lge/msm8992/ -type f -name Kconfig -exec grep DM_DEFAULT_KEY {} \; -print`
+
+While this is no guarantee that it is well or fully implemented it gives you an idea if you should try or leave an option.
+
+### general (any kernel version)
 
 ~~~
 CONFIG_CRYPTO_AES_ARM64_CE_BLK=y
