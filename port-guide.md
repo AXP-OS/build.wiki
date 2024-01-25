@@ -94,6 +94,10 @@ To find missing permissions when bringing up a new device, enable transitional l
 
 source and details: [here](https://source.android.com/docs/core/permissions/perms-allowlist#finding-missing-permissions)
 
+## Set/Upgrade device encryption
+
+See [Device Encryption](https://github.com/AXP-OS/build/wiki/Device-Encryption)
+
 # Kernel patching
 
 Devices which are not supported by DivestOS must follow some extra steps to get the kernel patched as well:
