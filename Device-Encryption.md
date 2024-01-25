@@ -141,7 +141,7 @@ For Metadata encryption
 CONFIG_DM_CRYPT=y
 ~~~
 
-### v4.14 - v5.1
+### v4.14 - v5.0
 
 ~~~
 CONFIG_EXT4_ENCRYPTION=y
