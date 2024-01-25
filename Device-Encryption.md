@@ -22,9 +22,24 @@ AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first.
 
 # Implementing FBE
 
+Attention: Every setting here must be compatible and match each others sub section. That means kernel, fstab and device.mk depend on each other and conflicting configuration will break things.
+
 ## fstab
 
 ### FBE v1
+
+reference commit: TBD
+
+choose the mount option which is best matching your hardware, listed from low to high:
+
+~~~
+...   /data   ...    fileencryption=aes-256-xts:aes-256-cts:v1
+...   /data   ...    fileencryption=aes-256-xts:aes-256-cts:v1+inlinecrypt_optimized
+
+rare on FBEv1 - if any:
+...   /data   ...,inlinecrypt    ...,fileencryption=aes-256-xts:aes-256-cts:v1+inlinecrypt_optimized+wrappedkey_v0
+...   /data   ...,inlinecrypt    ...,fileencryption=aes-256-xts:aes-256-cts:v1+emmc_optimized+wrappedkey_v0
+~~~
 
 ### FBE v2
 
@@ -33,10 +48,14 @@ reference commit: [hotdog](https://github.com/AXP-OS/android_device_oneplus_hotd
 choose the mount option which is best matching your hardware, listed from low to high:
 
 ~~~
-fileencryption=aes-256-xts:aes-256-cts:v2
-fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized
-inlinecrypt,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
-inlinecrypt,fileencryption=aes-256-xts:aes-256-cts:v2+emmc_optimized+wrappedkey_v0
+...   /data   ...    fileencryption=aes-256-xts:aes-256-cts:v2
+...   /data   ...    fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized
+...   /data   ...    fileencryption=aes-256-xts:aes-256-cts:v2+emmc_optimized
+...   /data   ...,inlinecrypt    ...,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
+...   /data   ...,inlinecrypt    ...,fileencryption=aes-256-xts:aes-256-cts:v2+emmc_optimized+wrappedkey_v0
+
+A14 (+ your kernel must have AES-HCTR2 implemented):
+...   /data   ...,inlinecrypt    ...,fileencryption=aes-256-xts:aes-256-hctr2:v2
 ~~~
 
 
