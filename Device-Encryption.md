@@ -65,13 +65,28 @@ A14 (+ your kernel must have AES-HCTR2 implemented):
 
 ### FBE v1
 
+reference commit: TBD
+
+~~~
+# FBEv1
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.crypto.volume.filenames_mode=aes-256-cts
+
+# adoptable storage
+# remove inlinecrypt_optimized when not using inline encryption hardware
+PRODUCT_PROPERTY_OVERRIDES += \
+	ro.crypto.volume.options=aes-256-xts:aes-256-cts:v1+inlinecrypt_optimized \
+	ro.crypto.volume.contents_mode=aes-256-xts \
+	ro.crypto.volume.filenames_mode=aes-256-cts
+~~~
+
 ### FBE v2
 
 reference commit: [hotdog](https://github.com/AXP-OS/android_device_oneplus_hotdog/commit/492ab254d4733358481ee19cc96a1241e005997b)
 
 full example:
 ~~~
-# FBEv2 (forces FBE v2 regardless of PRODUCT_SHIPPING_API_LEVEL)
+# FBE (forces FBE v2 regardless of PRODUCT_SHIPPING_API_LEVEL)
 PRODUCT_PROPERTY_OVERRIDES += \
 	ro.crypto.volume.filenames_mode=aes-256-cts \
 	ro.crypto.volume.metadata.method=dm-default-key \
