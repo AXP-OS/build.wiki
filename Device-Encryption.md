@@ -22,7 +22,9 @@ AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first.
 
 # Implementing FBE
 
-Attention: Every setting here must be compatible and match each others sub section. That means kernel, fstab and device.mk depend on each other and conflicting configuration will break things.
+**_Every setting here must be compatible and match each others sub section. That means kernel, fstab and device.mk depend on each other and conflicting configuration will break things._**
+
+AXP.OS prefers setting encryption parameters explicitly, i.e. even though `fileencryption=::v1` is (atm) identical to `fileencryption=aes-256-xts:aes-256-cts:v1` AXP.OS prefers the latter. Not that it is perfectly clear what is in use but defaults change in Android (like it will with the upcoming `aes-256-hctr2` default for filenames_encryption_mode).
 
 ## fstab
 
