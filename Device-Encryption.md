@@ -20,6 +20,10 @@ references:
 
 AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first.
 
+Quick wrap-up is: 
+- remove any FDE references within your device tree(s) (e.g. `TARGET_HW_DISK_ENCRYPTION` or `TARGET_LEGACY_HW_DISK_ENCRYPTION`)
+- remove any FDE references withing your kernel config
+
 # Implementing FBE
 
 **_Every setting here must be compatible and match each others sub section. That means kernel, fstab and device.mk depend on each other and conflicting configuration will break things._**
