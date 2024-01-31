@@ -5,16 +5,20 @@ AXP.OS will force-encrypt every device automatically on first boot. If you are a
 These are the encryption methods and their state:
 
 * **Full Disk Encryption (FDE):** `not supported` (weither by AXP.OS nor Android)
+* **Inline Crypto Engine (ICE):** `not supported*` since Android 11, always check if you can upgrade to FBEv1 or FBEv2 though as ICE is not maintained for many devices anymore
 * **File Based Encryption v1 (FBEv1):** `supported`, always check if you can upgrade to FBEv2 though
 * **File Based Encryption v2 (FBEv2):** `supported`, if possible: get it!
 
+_(*) there might be exceptions on a per device decision_
+
 references:
 
-- [FBE encryption](https://source.android.com/docs/security/features/encryption/file-based)
+- [FBE implementation](https://source.android.com/docs/security/features/encryption/file-based)
 - [FBE metadata encryption](https://source.android.com/docs/security/features/encryption/metadata)
 - [FBE adoptable storage](https://source.android.com/docs/security/features/encryption/file-based#enabling-fbe-on-adoptable-storage)
 - [FBE hardware wrapped keys](https://source.android.com/docs/security/features/encryption/hw-wrapped-keys)
-- [legacy FDE encryption](https://source.android.com/docs/security/features/encryption/full-disk)
+- [legacy: FDE](https://source.android.com/docs/security/features/encryption/full-disk)
+- legacy: ICE ([ref1](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/file_based_encryption_enhancements_final_06.10.2019.pdf), [ref2](https://android.googlesource.com/kernel/msm/+/android-9.0.0_r0.50/Documentation/crypto/msm/msm_ice_driver.txt))
 
 # Migrating from FDE
 
@@ -31,6 +35,18 @@ Quick wrap-up is:
 AXP.OS prefers setting encryption parameters explicitly, i.e. even though `fileencryption=::v1` is (atm) identical to `fileencryption=aes-256-xts:aes-256-cts:v1` AXP.OS prefers the latter. Not that it is perfectly clear what is in use but defaults change in Android (like it will with the upcoming `aes-256-hctr2` default for filenames_encryption_mode).
 
 ## fstab
+
+### ICE
+
+reference commit: TBD
+
+Examples:
+
+~~~
+...   /data   ...                fileencryption=ice
+...   /data   ...,inlinecrypt    fileencryption=ice
+...   /data   ...,inlinecrypt    fileencryption=ice,wrappedkey
+~~~
 
 ### FBE v1
 
@@ -65,6 +81,11 @@ A14 (+ your kernel must have AES-HCTR2 implemented):
 ~~~
 
 ## device.mk
+
+### ICE
+
+TBD
+
 
 ### FBE v1
 
@@ -105,7 +126,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 ## Metadata encryption on internal storage
 
-_Metadata encryption is always enabled on [adoptable storage](https://source.android.com/docs/core/storage/adoptable) whenever FBE is enabled. Metadata encryption can also be enabled on internal storage._
+_Metadata encryption is always enabled on [adoptable storage](https://source.android.com/docs/core/storage/adoptable) whenever FBE is enabled. Metadata encryption can also be enabled on internal storage though._
 
 Requirements:
 - A11 or higher
@@ -148,11 +169,11 @@ Not all kernel versions support all configuration options and on the other site 
 
 You can e.g. use this command to check if an option is found in your kernel or not:
 
-`find kernel/<vendor>/<device>/ -type f -name Kconfig -exec grep <CONFIG-OPTION-without-"CONFIG_"-prefix> {} \; -print`
+`find kernel/<vendor>/<device>/ -type f -name Makefile -exec grep <CONFIG-OPTION-without-"CONFIG_"-prefix> {} \; -print`
 
 e.g. to find `CONFIG_DM_DEFAULT_KEY` grep for "`DM_DEFAULT_KEY`" like this:
 
-`find kernel/lge/msm8992/ -type f -name Kconfig -exec grep DM_DEFAULT_KEY {} \; -print`
+`find kernel/lge/msm8992/ -type f -name Kconfig -or -name Makefile -exec grep DM_DEFAULT_KEY {} \; -print`
 
 While this is no guarantee that it is well or fully implemented it gives you an idea if you should try or leave an option.
 
@@ -181,7 +202,13 @@ If you will **not** be using inline encryption hardware set also:
 CONFIG_BLK_INLINE_ENCRYPTION_FALLBACK=y
 ~~~
 
-### v3.18 - v4.13
+### when using ICE
+
+~~~
+CONFIG_CRYPTO_DEV_QCOM_ICE=y
+~~~
+
+### v3.18 - v4.13 & when using ICE
 
 ~~~
 CONFIG_EXT4_ENCRYPTION=y
