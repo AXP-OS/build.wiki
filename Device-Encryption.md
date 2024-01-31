@@ -169,11 +169,11 @@ Not all kernel versions support all configuration options and on the other site 
 
 You can e.g. use this command to check if an option is found in your kernel or not:
 
-`find kernel/<vendor>/<device>/ -type f -name Makefile -exec grep <CONFIG-OPTION-without-"CONFIG_"-prefix> {} \; -print`
+`find kernel/<vendor>/<device>/ -type f -name Makefile -or -type f -name Kconfig -exec grep <CONFIG-OPTION-without-"CONFIG_"-prefix> {} \; -print`
 
 e.g. to find `CONFIG_DM_DEFAULT_KEY` grep for "`DM_DEFAULT_KEY`" like this:
 
-`find kernel/lge/msm8992/ -type f -name Kconfig -or -name Makefile -exec grep DM_DEFAULT_KEY {} \; -print`
+`find kernel/lge/msm8992/ -type f -name Makefile -or -type f -name Kconfig -exec grep DM_DEFAULT_KEY {} \; -print`
 
 While this is no guarantee that it is well or fully implemented it gives you an idea if you should try or leave an option.
 
