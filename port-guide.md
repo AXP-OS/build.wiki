@@ -110,9 +110,14 @@ Devices which are not supported by DivestOS must follow some extra steps to get 
 1. create a kernel specific CVE patcher script (& applying the result):<br/>
 `startPatcher kernel_<vendor>_<device>`
 1. `mka bootimage`
-1. if it does not compile find the corresponding `apply` line in`../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`. as this is not straight forward you can make use of this little helper:<br/>
+1. if it does not compile find the corresponding `apply` line in `../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`. <br/>as this is not straight forward you can make use of this little helper:<br/>
 `../../Scripts/cve_find_patch.sh '<SEARCHSTRING>' ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`<br/>
-1. repeat step 4-5 until it compiles and comment the problematic one out. you need those later!
+outcomment the resulting line(s) in `../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh` and write it down (you will need it later)
+1. reset your kernel dir:<br/>
+`repo forall -j6 kernel/<vendor>/<device> -c "git am --abort; git rebase --abort; git reset --hard"`
+1. apply the patches again:<br/>
+`bash ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
+1. repeat step 4-7 until it compiles and comment the problematic one out. you need those later!
 1. test if it boots<br/>
 <br/>if **not**:<br/>
 1. edit `../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
