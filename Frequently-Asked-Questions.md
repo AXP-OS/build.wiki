@@ -27,6 +27,7 @@ Ensure you have the following activated in microG settings:
 
 - Google device registration
 - Cloud Messaging
+- Allow apps to find accounts (will fix Whatsapp and others apps cannot find the google account)
 
 If you still get this message, ensure you install the app DIRECTLY from the **Google Play Store** and **not** by Aurora (or similiar) or from restoring a backup! This is crucial important as apps often checks for the installation source.
 
