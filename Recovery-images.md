@@ -1,0 +1,25 @@
+# Recovery images
+
+AXP.OS comes with a restricted and limited recovery which ensures no one can tamper with your device (as far as possible - as the bootloader cannot be locked on every device).
+
+### AXP.OS recovery
+
+The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists.
+
+- Official builds:
+    - [Samsung J5 2017](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
+
+### TWRP
+
+Sometimes it is required to boot into a more advanced recovery and while not supported you can check my own TWRP builds or the latest official ones:
+
+- Official builds: [TeamWin Website](https://twrp.me/Devices/)
+- My own: [TWRP builds](https://leech.binbash.rocks:8008/TWRP/)
+    - Oneplus 6T known issues + [source](https://github.com/AXP-OS/android_device_oneplus_fajita/blob/twrp-a12)
+    - Oneplus 7T pro known issues + [source](https://github.com/AXP-OS/android_device_oneplus_hotdog/tree/twrp-a12)
+    - Samsung J5 2017 known issues + [source](https://github.com/AXP-OS/device_samsung_j5y17lte/tree/android-10.0_twrp)
+- Usage: `fastboot boot twrp.img`
+
+**Note:**
+
+_AXP.OS comes with its own recovery so if you **flash** a custom recovery it gets overwritten on next update! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and needs to be manually re-flashed afterwards, so causing just trouble at the end._
