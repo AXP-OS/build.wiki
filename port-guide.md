@@ -68,7 +68,14 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
 
 ## extract and push vendor/firmware
 
-1. extract the latest vendor OTA (e.g. by [ROME](https://code.binbash.rocks:8443/mAid/android_rome))
+1. extract the latest vendor OTA (e.g. by [ROME](https://code.binbash.rocks:8443/mAid/android_rome)) for ZIPs or [SALT](https://github.com/steadfasterX/salt) for KDZ's. **Example sources** where you can find those are:
+   - _NOTE1: ensure you select a trusted source, I cannot guarantee that the following are trusted though!_
+   - _NOTE2: ensure you choose the latest "global" one (i.e. never provider specific ones) for the supported (i.e. device tree branch) Android version_
+   - OnePlus: e.g. on [XDA](https://www.google.com/search?q=site%3Axdaforums.com+OTA+oneplus+%3CREPLACE-WITH-DEVICE-NAME%3E)
+   - Google Pixel: [here](https://developers.google.com/android/ota) or [here](https://developers.google.com/android/images)
+   - LG: e.g. [here](https://lgrom.com/) or [here](https://lg-firmwares.com/)
+   - Samsung: e.g. [here](https://sfirmware.com/) or [here](https://samfrew.com/)
+   - use www.google.com to find more/better ones!
 1. ensure you have access to the [vendor_firmware repo](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware). it is **not public** but you will be able to access it once you have registered and logged in!
 1. add all required (which highly depends on the device) firmware files (bootloader + firmware / modem) to LFS:
     - `cd vendor/firmware/<model>`
