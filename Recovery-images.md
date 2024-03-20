@@ -7,7 +7,12 @@ AXP.OS comes with a restricted and limited recovery which ensures no one can tam
 The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists.
 
 - Official builds:
-    - [Samsung J5 2017](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
+   - [Google Pixel 4a](https://leech.binbash.rocks:8008/axp/sunfish/recovery/)
+   - [Google Pixel 6a](https://leech.binbash.rocks:8008/axp/bluejay/recovery/)
+   - [LG G4 (any model)](https://leech.binbash.rocks:8008/axp/g4/recovery/)
+   - [OnePlus 7T](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
+   - [OnePlus 7T pro](https://leech.binbash.rocks:8008/axp/hotdog/recovery/)
+   - [Samsung J5 2017](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
 
 ### TWRP
 
