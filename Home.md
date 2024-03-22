@@ -7,6 +7,7 @@
 ### Google
 
 - [Google Pixel 4a](sunfish)
+- [Google Pixel 6a](bluejay)
 
 ### OnePlus
 
