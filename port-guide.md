@@ -12,7 +12,7 @@ Device request state:
 - [ ] setup [automation repo](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp)
 - [ ] setup semaphore
 - [ ] compile
-- [ ] if device is NOT supported by DOS: see "additional steps"
+- [ ] OPTIONAL: if device is NOT supported by DOS: see "additional steps"
 - [ ] test all AXP.OS [core features](https://github.com/AXP-OS/build/wiki/Features)
 - [ ] if applicable: test bootloader re-lock
 - [ ] add device to [the AXP.OS wiki](https://github.com/AXP-OS/build/wiki)
@@ -21,10 +21,10 @@ Device request state:
 - [ ] update website
 - [ ] announce on XDA
 
-additional steps (if device is NOT supported by DOS):
+additional steps (if device is **NOT** supported by DOS only):
 
 - [ ] setup kernel patching:
-   - [ ] [cve-patcher](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/files/cve_fixup)
+   - [ ] [cve-patcher](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/cve_fixup.patch)
    - [ ] [defconfig](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/getDefconfig.patch)
    - [ ] fix boot issues by overwriting default CONFIGs (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
 
