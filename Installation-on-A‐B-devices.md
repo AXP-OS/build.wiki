@@ -28,8 +28,8 @@ When you are 100% sure that you're on the latest supported firmware and never fl
 
 ## AXP.OS already installed / Upgrade AXP.OS
 
-- use OTA or the recovery (`adb sideload AXP.OS.zip`) as usual to flash AXP.OS (once) and you're done
-
+- flash via OTA (`System -> Settings -> Updater`) 
+- or via recovery (`adb sideload AXP.OS.zip` - taken from https://leech.binbash.rocks:8008/axp/ `-> your device <-`/)
 
 ## Note
 
