@@ -39,14 +39,16 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 
 1. flash AXP.OS
 1. reboot to the bootloader / fastboot
-1. type: `fastboot erase avb_custom_key`
-1. type: `fastboot flash avb_custom_key <device>_AXP.OS_avb_pkmd.bin` (which is the file you downloaded earlier)
+1. _note: if you ever flashed a **factory** image (pixel device) you can skip the following 2 steps_
+   1. type: `fastboot erase avb_custom_key`
+   1. type: `fastboot flash avb_custom_key <device>_AXP.OS_avb_pkmd.bin` (which is the file you downloaded earlier)
 1. type: `fastboot oem lock`  or: `fastboot flashing lock`
 1. approve locking the bootloader on the phone's screen
 1. `< take a deeeeeeep breath >`
-1. recovery will load and format userdata automatically
+1. on some devices recovery will load and format userdata automatically
 1. if not: choose factory reset -> format(!) data (there is no way around)
 1. boot Android -> you will likely see a new bootloader message warning that you have a custom OS installed - but it will load
+   1. if you see an ID string like "`ID: aabbcc112ddd...`" verify it against the one for the installation guide
 1. congrats! you now running on a locked bootloader + AXP.OS
 1. start the Magisk app (requires internet), accept the install request and open the magisk app afterwards and let it reboot when asked
 1. enjoooooy :)
