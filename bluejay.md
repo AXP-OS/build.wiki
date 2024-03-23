@@ -28,14 +28,14 @@ This fingerprint is unique for each device AXP.OS build for but won't change dur
 Here are both ones for *bluejay*:
 
 ~~~
-BOOTLOADER minimal ID                                                                                                                                                                                                                                                                                                                                       
-        DCC2B034                                                                                                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                                                                                                                            
-BOOTLOADER full ID:                                                                                                                                                                                                                                                                                                                                         
-        DCC2B034D31E43C0                                                                                                                                                                                                                                                                                                                                    
-        7F035722CEC367EC                                                                                                                                                                                                                                                                                                                                    
-        AC5A84547F5717D5                                                                                                                                                                                                                                                                                                                                    
-        52C1D227783F395C 
+BOOTLOADER minimal ID                                                                                                                                                                                                
+        27AA5BB1                                                                                                                                                                                                     
+                                                                                                                                                                                                                     
+BOOTLOADER full ID:                                                                                                                                                                                                  
+        27AA5BB1975D18B0                                                                                                                                                                                             
+        402E0F17B0DC1C94                                                                                                                                                                                             
+        13CA0F5ACF3C70AE                                                                                                                                                                                             
+        0711C05CDE94AAFB 
 ~~~
 
 _**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
