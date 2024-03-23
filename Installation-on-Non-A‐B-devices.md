@@ -6,6 +6,7 @@ Non-A/B devices do **not** have different slots for it's bootloader stack.
 
 1. a recent **recovery image** (see [here](Recovery-images) for options)
 1. a PC to load AXP.OS in recovery (OTA is supported once installed)
+1. an unlocked bootloader (not part of this guide! use www.google.com to find instructions)
 
 ## New to AXP.OS but not on latest vendor firmware (or unsure)
 
