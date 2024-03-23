@@ -48,7 +48,7 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 1. on some devices recovery will load and format userdata automatically
 1. if not: choose factory reset -> format(!) data (there is no way around)
 1. boot Android -> you will likely see a new bootloader message warning that you have a custom OS installed - but it will load
-   1. if you see an ID string like "`ID: aabbcc112ddd...`" verify it against the one for the installation guide
+   1. if you see an ID string like "`ID: aabbcc112ddd...`" verify it against the one in the installation guide
 1. congrats! you now running on a locked bootloader + AXP.OS
 1. start the Magisk app (requires internet), accept the install request and open the magisk app afterwards and let it reboot when asked
 1. enjoooooy :)
