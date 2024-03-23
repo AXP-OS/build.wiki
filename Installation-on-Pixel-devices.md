@@ -2,7 +2,7 @@
 
 Newer Google Pixel devices require to flash an AXP.OS factory image once. This is needed only on the very first flash or when you need to recover from a bad flash. 
 
-This is also why a factory image will **not** be generated _regularly_ and so is likely older then the latest OTA zip. Don't worry simply do an OTA afterwards and you are on the latest version again.
+This is also why a factory image will **not** be generated _regularly_ and so are likely older then the latest OTA zip. Don't worry simply do an OTA afterwards and you are on the latest version again.
 
 ## Requirements
 
