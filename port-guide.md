@@ -72,7 +72,7 @@ AXP.OS includes extendrom by default so this would conflict with any manual incl
    - _NOTE1: ensure you select a trusted source, I cannot guarantee that the following are trusted though!_
    - _NOTE2: ensure you choose the latest "global" one (i.e. never provider specific ones) for the supported Android version (which is reflected by the device tree branch name)_
    - OnePlus: e.g. on [XDA](https://www.google.com/search?q=site%3Axdaforums.com+OTA+oneplus+%3CREPLACE-WITH-DEVICE-NAME%3E)
-   - Google Pixel: [here](https://developers.google.com/android/ota) or [here](https://developers.google.com/android/images)
+   - Google Pixel: [here](https://developers.google.com/android/images)
    - LG: e.g. [here](https://lgrom.com/) or [here](https://lg-firmwares.com/)
    - Samsung: e.g. [here](https://sfirmware.com/) or [here](https://samfrew.com/)
    - use www.google.com to find more/better ones!
