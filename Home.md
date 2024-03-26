@@ -8,6 +8,8 @@
 
 - [Google Pixel 4a](sunfish)
 - [Google Pixel 6a](bluejay)
+- [Google Pixel 7 Pro](cheetah)
+
 
 ### OnePlus
 
