@@ -2,7 +2,7 @@
 ## or
 ## your app's license check fails
 
-Some apps are a bit stubborn when it comes to get push notifications and license checking. Known apps are: _Threema_ or _Tractive GPS_.
+Some apps are a bit stubborn when it comes to get push notifications and license checking. Known apps are: _Threema_, _Google Maps_ or _Tractive GPS_ (to name just some examples).
 
 They are not (just) checking if there is the google play service installed but also check if the app is **linked** to the play store (i.e. exactly the package name: `com.android.vending`).
 
