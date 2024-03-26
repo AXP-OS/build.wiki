@@ -29,4 +29,4 @@ Ensure you have the following activated in microG settings:
 - Cloud Messaging
 - Allow apps to find accounts (will fix Whatsapp and others apps cannot find the google account)
 
-If you still get this message also check the next topic here: [Fix-Push-Notification/App does not work properly](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic.
+If you still get this message also check the next topic here: [Fix-Push-Notification/App does not work properly](https://github.com/AXP-OS/build/wiki/Possible-fixes-for-stubborn-apps) topic.
