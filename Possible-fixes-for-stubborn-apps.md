@@ -14,6 +14,7 @@ Some known apps are (to name just some examples):
 - _Threema_
 - _Google Maps_
 - _Tractive GPS_
+- _Element / Schildi-Chat_
 - ...
 
 They are not (just) checking if there is the google play service installed but also check if the app is **linked** to the play store (i.e. exactly the package name: `com.android.vending`).
