@@ -26,7 +26,7 @@ The solution is quite simple: the app HAS TO be linked with the play store (i.e.
 ### Possible solutions
 
 1. Uninstall the app and install it directly from the Google play store
-2. Backup the app with [NeoBackup](https://f-droid.org/packages/com.machiav3lli.backup/), then in the NeoBackup settings set the _"package name of the installation program"_ to `com.android.vending`, then restore the previous backup'ed app
+2. OR: Backup the app with [NeoBackup](https://f-droid.org/packages/com.machiav3lli.backup/), then in the NeoBackup settings set the _"package name of the installation program"_ to `com.android.vending`, then restore the previous backup'ed app
 
 After that check the app info page again -> it should show "installed by Google Play Store".
 
