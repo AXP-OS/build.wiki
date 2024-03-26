@@ -263,9 +263,9 @@ adb shell getprop ro.crypto.type
 adb shell getprop ro.crypto.metadata.enabled
 ~~~
 
-### FBE v1 (indicator: **v1 modes**)
+### FBE v1
 
-indicator for a v1 implementation
+indicator for a v1 implementation: **v1 modes**
 
 ~~~
 [    7.228836] init: Verified that /data/bootchart has the encryption policy b61e9ea288b49580 v1 modes 127/4 flags 0x3
