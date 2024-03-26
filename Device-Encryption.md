@@ -258,7 +258,7 @@ CONFIG_DM_DEFAULT_KEY=y
 # Verifying FBE
 
 ~~~
-adb shell su -c dmesg |grep -iE "has the encryption policy "
+adb shell su -c dmesg | grep "has the encryption policy"
 adb shell getprop ro.crypto.type
 adb shell getprop ro.crypto.metadata.enabled
 ~~~
