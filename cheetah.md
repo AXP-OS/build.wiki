@@ -18,7 +18,7 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes**
+Supported: **yes** (untested)
 
 Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
 
@@ -39,7 +39,7 @@ _**If you see a different ID during boot you should immediately request [support
 
 ## XDA thread
 
-see [here](TBD)
+see [here](https://xdaforums.com/f/google-pixel-7-pro.12609/tobedefined)
 
 ## Debugging
 
