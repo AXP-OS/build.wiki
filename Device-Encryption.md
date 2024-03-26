@@ -254,3 +254,35 @@ For Metadata encryption
 CONFIG_DM_DEFAULT_KEY=y
 #CONFIG_DM_CRYPT is not set
 ~~~
+
+# Verifying FBE
+
+~~~
+adb shell su -c dmesg |grep -iE "has the encryption policy "
+adb shell getprop ro.crypto.type
+adb shell getprop ro.crypto.metadata.enabled
+~~~
+
+### FBE v1 (indicator: **v1 modes**)
+
+indicator for a v1 implementation
+
+~~~
+[    7.228836] init: Verified that /data/bootchart has the encryption policy b61e9ea288b49580 v1 modes 127/4 flags 0x3
+[    7.232630] init: Verified that /data/vendor has the encryption policy b61e9ea288b49580 v1 modes 127/4 flags 0x3
+[    7.243721] init: Verified that /data/anr has the encryption policy b61e9ea288b49580 v1 modes 127/4 flags 0x3
+[    7.244091] init: Verified that /data/tombstones has the encryption policy b61e9ea288b49580 v1 modes 127/4 flags 0x3
+[...]
+~~~
+
+### FBE v2
+
+indicator for a v2 implementation: **v2 modes**
+
+~~~
+[    3.408194] init: Verified that /data/bootchart has the encryption policy b086d8852523490a756844845c93833e v2 modes 1/4 flags 0xb
+[    3.409456] init: Verified that /data/vendor has the encryption policy b086d8852523490a756844845c93833e v2 modes 1/4 flags 0xb
+[    3.410074] init: Verified that /data/anr has the encryption policy b086d8852523490a756844845c93833e v2 modes 1/4 flags 0xb
+[    3.410257] init: Verified that /data/tombstones has the encryption policy b086d8852523490a756844845c93833e v2 modes 1/4 flags 0xb
+[...]
+~~~
