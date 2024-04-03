@@ -76,7 +76,7 @@ This means the app must explicitly requests signature spoofing and you might nee
 
 If you do **not** want to use any google service simply disable the Google Play app and do not enable Signature spoofing support for Google Play. If you **want** to use it, read on.
 
-AXP.OS comes with a patched Google Play store based on the great work of [Nanolx](https://gitlab.com/Nanolx/microg-phonesky-iap-support) but [greatly enhanced](https://github.com/AXP-OS/microg-phonesky-iap-support/) to support more recent Android versions, latest Play store release and more bug-free (i.e. no crashes).
+AXP.OS comes with a patched Google Play store based on the great work of [Nanolx](https://gitlab.com/Nanolx/microg-phonesky-iap-support) but [greatly enhanced](https://github.com/AXP-OS/packages_apps_phonesky) to support more recent Android versions, latest Play store release and more bug-free (i.e. no crashes).
 
 1. Ensure signature spoofing is enabled in developer options (see above)
 1. Find the Google Play store in the app drawer, long press it and open the (i) - "App info" screen
