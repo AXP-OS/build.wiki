@@ -99,6 +99,7 @@ virtualenv --python=$(which python2) ~/.venv/python2
 buildserver:
   hosts:
      localhost:
+        ansible_connection: local
 
 all:
   vars:
