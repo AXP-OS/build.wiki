@@ -9,6 +9,7 @@ AXP.OS is build the "traditional" way, no docker, no other container based perfo
 The control node holds the automation software:
 
 - **Ansible** 2.9 or later - see [here](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html)
+    - |+ `ansible-galaxy collection install community.general`
 - **Semaphore** UI (it would work without but this is not covered here and is not supported) - see [here](https://docs.ansible-semaphore.com/administration-guide/installation)
 
 Recommended specs (standalone, i.e. when using a separate build system):
