@@ -120,6 +120,11 @@ all:
 #    SEPARATE_OUT_DIR: "/ssd/{{ target_model }}/{{ ROM_FLAVOR }}-{{ android_shortversion }}/out"
 #    SRCPATH: "{{ BUILDHOME }}/{{ ROM_FLAVOR }}"
 
+
+# note: if semaphore_work_dir and BUILDHOME differ (like in the above example)
+# you have to symlink the .ansible dirs like that:
+#ln -s <semaphore_work_dir>/.ansible <BUILDHOME>/
+#ln -s <semaphore_work_dir>/.ansible_async <BUILDHOME>/
 ```
 6. **Task Templates**:
    - name: `AXP - A13 - hotdog`
