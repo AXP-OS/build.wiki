@@ -115,6 +115,7 @@ all:
     CCACHE_DIR: "{{ android_build_path }}/ccache"   # full path where to place ccache data
     max_processes: 18   # max cpu count for building/checking out sources
     max_processes_sync: 8   # max cpu count for repo sync cmds (be careful as u can get rate limited easily)
+    ZIPDIR: "{{ BUILDHOME }}/zips/{{ target_model }}" # target directory for the final OS zips
 
 #    SEPARATE_OUT_DIR: "/ssd/{{ target_model }}/{{ ROM_FLAVOR }}-{{ android_shortversion }}/out"
 #    SRCPATH: "{{ BUILDHOME }}/{{ ROM_FLAVOR }}"
