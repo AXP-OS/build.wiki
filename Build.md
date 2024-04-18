@@ -96,6 +96,9 @@ virtualenv --python=$(which python2) ~/.venv/python2
 ---
 # never use TABs here!!!!!
 
+# buildserver is either localhost or a remote system
+# the following setup is when using semaphore/ansible on the same
+# machine
 buildserver:
   hosts:
      localhost:
@@ -103,9 +106,18 @@ buildserver:
 
 all:
   vars:
-    CCACHE_DIR: "/home/ccache/somedir"
-    BUILDHOME: /home/mybuilddir
-    <etc ..>
+    BUILDHOME: "/opt/semaphore" # the home path of the semaphore user
+    semaphore_lock_dir: "{{ BUILDHOME }}/run" # semaphore run files
+    semaphore_work_dir: "{{ BUILDHOME }}/data" # must match semaphore's config.json
+    repo_bin: "{{ BUILDHOME }}/.local/bin/repo" # full path to your repo binary
+    android_build_path: "/opt/data/development/android_build"   # root path of where you wanna place android sources
+    DOSPATH: "{{ android_build_path }}/{{ ROM_FLAVOR }}"    # divest path (keep it like that if unsure)
+    CCACHE_DIR: "{{ android_build_path }}/ccache"   # full path where to place ccache data
+    max_processes: 18   # max cpu count for building/checking out sources
+    max_processes_sync: 8   # max cpu count for repo sync cmds (be careful as u can get rate limited easily)
+
+#    SEPARATE_OUT_DIR: "/ssd/{{ target_model }}/{{ ROM_FLAVOR }}-{{ android_shortversion }}/out"
+#    SRCPATH: "{{ BUILDHOME }}/{{ ROM_FLAVOR }}"
 
 ```
 6. **Task Templates**:
