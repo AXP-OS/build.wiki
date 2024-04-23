@@ -7,7 +7,7 @@ This version is currently in beta phase and so things might not work properly. E
 
 ## Firmware
 
-AXP.OS for the OnePlus 7T pro includes latest bootloader and modem firmware so there is no need to do anything but flashing AXP.OS.
+AXP.OS for this device includes latest bootloader and modem firmware so there is no need to do anything but flashing AXP.OS.
 
 ## Install / Upgrade
 
