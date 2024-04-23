@@ -6,7 +6,7 @@ AXP.OS comes with a restricted and limited recovery which ensures no one can tam
 
 The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists.
 
-That being said there is one **exception** to this rule: If there is a factory image available (e.g. any Google Pixel device) it is recommended to flash via fastboot (see the installation guide for your device!).
+That being said there is one **exception** to this rule: If there is a factory image available (e.g. any Google Pixel device) it is recommended to flash via _**fastboot**_ (see the installation guide for your device!).
 
 - Official recovery builds:
    - [Samsung J5 2017](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
