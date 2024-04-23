@@ -125,6 +125,7 @@ all:
 # you have to symlink the .ansible dirs like that:
 #ln -s <semaphore_work_dir>/.ansible <BUILDHOME>/
 #ln -s <semaphore_work_dir>/.ansible_async <BUILDHOME>/
+#ln -s <semaphore_work_dir>/.gitconfig <BUILDHOME>/
 ```
 6. **Task Templates**:
    - name: `AXP - A13 - hotdog`
