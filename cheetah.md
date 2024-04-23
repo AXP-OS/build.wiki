@@ -1,9 +1,5 @@
 # Installation guide: Google Pixel 7 Pro
 
-# :warning:  BETA :warning: 
-
-This version is currently in beta phase and so things might not work properly. Ensure you have a backup of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
-
 ## Firmware
 
 AXP.OS for the Google Pixel 7 Pro includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
@@ -18,7 +14,7 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes** (untested)
+Supported: **yes** (tested)
 
 Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
 
