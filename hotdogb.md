@@ -1,4 +1,4 @@
-# Installation guide: Oneplus 7T Pro
+# Installation guide: Oneplus 7T
 
 # :warning:  BETA :warning: 
 
