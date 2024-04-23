@@ -14,6 +14,7 @@
 ### OnePlus
 
 - [OnePlus 6T](fajita)
+- [OnePlus 7T](hotdogb)
 - [OnePlus 7T pro](hotdog)
 
 ### Samsung
