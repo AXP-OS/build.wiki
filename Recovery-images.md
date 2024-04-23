@@ -10,10 +10,10 @@ That being said there is one **exception** to this rule: If there is a factory i
 
 - Official recovery builds:
    - [Samsung J5 2017](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
+   - [OnePlus 7T](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
 
 - Planned (i.e. NOT yet released):
    - [LG G4 (any model)](https://leech.binbash.rocks:8008/axp/g4/recovery/)
-   - [OnePlus 7T](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
    - [OnePlus 7T pro](https://leech.binbash.rocks:8008/axp/hotdog/recovery/)
 
 ### TWRP
