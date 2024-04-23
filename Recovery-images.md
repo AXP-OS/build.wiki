@@ -4,7 +4,7 @@ AXP.OS comes with a restricted and limited recovery which ensures no one can tam
 
 ### AXP.OS recovery
 
-The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists.
+The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists. Exception: If there is a factory image available (e.g. all Google Pixel devices) it is recommended to flash via fastboot (see the installation guide for your device!).
 
 - Official builds:
    - [LG G4 (any model)](https://leech.binbash.rocks:8008/axp/g4/recovery/)
