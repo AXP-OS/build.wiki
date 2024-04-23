@@ -6,7 +6,7 @@ AXP.OS for the Google Pixel 4a includes the latest available bootloader and mode
 
 ## Install / Upgrade
 
-See: [Install_A/B](Installation-on-A‐B-devices)
+See: [Install on Pixel](Installation-on-Pixel-devices)
 
 ## Setup AXP.OS
 
