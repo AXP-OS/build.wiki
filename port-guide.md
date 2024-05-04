@@ -31,6 +31,14 @@ additional steps (if device is **NOT** supported by DOS only):
 ~~~
 
 
+copy snippet for BETA wiki entries
+
+~~~
+:warning: THIS DEVICE IS CURRENTLY IN EARLY BETA STATE :warning:
+
+That means things might not at all or not properly, use at your own risk
+~~~
+
 # Requirements
 
 There must be an official LineageOS build or/and an official DivestOS build. You can still proceed but there is no guarantee that your build becomes official without. If unsure ask first.
