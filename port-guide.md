@@ -36,7 +36,7 @@ copy snippet for BETA wiki entries
 ~~~
 :warning: THIS DEVICE IS CURRENTLY IN EARLY BETA STATE :warning:
 
-That means things might not at all or not properly, use at your own risk
+That means things might not work at all or not properly, use at your own risk
 ~~~
 
 # Requirements
