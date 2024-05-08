@@ -33,7 +33,14 @@ This fingerprint is unique for each device AXP.OS build for but won't change dur
 Here are both ones for *lynx*:
 
 ~~~
-tbd
+BOOTLOADER minimal ID                                                                                                                                                                                                                                                                                                                                       
+        45000208                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                            
+BOOTLOADER full ID:                                                                                                                                                                                                                                                                                                                                         
+        45000208280357DD                                                                                                                                                                                                                                                                                                                                    
+        B6431F978E828EF2                                                                                                                                                                                                                                                                                                                                    
+        2375BB6C69FB7342                                                                                                                                                                                                                                                                                                                                    
+        3E0D2082C239DA85
 ~~~
 
 _**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
