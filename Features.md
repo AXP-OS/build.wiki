@@ -22,3 +22,4 @@
 * [eSIM](https://github.com/AXP-OS/packages_apps_OpenEUICC) support (A10 and later) for devices supporting euicc
 * supporting a FULL(!) app & settings [backup & restore](https://github.com/AXP-OS/build/wiki/Backup-and-Restore)
 * locking the bootloader on supported devices
+* Home replacement of Trebuchet by [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher)
