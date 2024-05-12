@@ -197,8 +197,8 @@ the following is needed only when you want to overwrite the [global common varia
 [HEADING=1][CENTER][IMG]https://avatars.githubusercontent.com/u/139685517?s=200&v=4[/IMG][/CENTER][/HEADING]
 [HEADING=1][CENTER]AXP.OS (short for "Advanced XPerience OS")[/CENTER][/HEADING]
 [HEADING=1][CENTER]is a more private and more secure aftermarket mobile operating system based on [URL='https://divestos.org/']DivestOS[/URL].[/CENTER][/HEADING]
-
-[CENTER]So what the.. is [B][I]that[/I][/B] now?
+[CENTER]
+So what the.. is [B][I]that[/I][/B] now?
 
 [I]AXP.OS is nothing for the average user! You really have to know what you are doing as it comes with several features which can EASILY brick your device.
 Not just that but if you get infected by malware it can cause serious damage to the whole system, your privacy, expose contacts, and cause serious other trouble.
@@ -211,16 +211,17 @@ The main goal of AXP.OS is to provide a security and privacy oriented OS, but tr
 Read all about [B]AXP.OS[/B] on its [URL='https://axp.binbash.rocks']homepage[/URL]
 
 [/CENTER]
-[HEADING=1][CENTER][B]Installation Guide:[/B] [URL='https://github.com/AXP-OS/build/wiki/cheetah']here[/URL][/CENTER][/HEADING]
+[HEADING=1][CENTER][B]Installation Guide:[/B] [URL='https://github.com/AXP-OS/build/wiki/sunfish']here[/URL][/CENTER][/HEADING]
 [HEADING=1][CENTER]-> skip that ^^^ and you WILL fail <-[/CENTER][/HEADING]
 [HEADING=1][CENTER][B]Download:[/B] [URL='https://axp.binbash.rocks/dl.html']there[/URL][/CENTER][/HEADING]
-[HEADING=1][/HEADING]
-[HEADING=1]Support:[/HEADING]
-[HEADING=2]via this thread and [URL='https://github.com/AXP-OS/build/wiki#support']here[/URL][/HEADING]
+[HEADING=1][CENTER][/CENTER][/HEADING]
+[HEADING=1][CENTER]Support:[/CENTER][/HEADING]
+[HEADING=2][CENTER]via this thread and [URL='https://github.com/AXP-OS/build/wiki#support']here[/URL][/CENTER][/HEADING]
 
 [HEADING=2][B]Sources[/B][/HEADING]
-- [URL='https://github.com/AXP-OS/manifest/blob/axp-a13/axp.xml']manifest[/URL]
-
+- base [URL='https://github.com/LineageOS/android/tree/lineage-20.0']manifest[/URL] (LineageOS)
+-  AXP.OS [URL='https://github.com/AXP-OS/manifest/blob/axp-a13/axp.xml']manifest[/URL] (extends the LOS one)
+ 
 [HEADING=2]Credits[/HEADING]
 - LineageOS project
 - DivestOS project
