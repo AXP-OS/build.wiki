@@ -7,7 +7,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|[2024-05-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`ASB patch level`|[2024-05-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-05)|
 |`AXP.OS`|Default [wallpaper](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455) changed|
 |`AXP.OS`|Neo Launcher permissions preset|
@@ -18,7 +18,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|[2024-04-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`ASB patch level`|[2024-04-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-04)|
 |`AXP.OS`|OpenEUICC updated to [v2024-04-18](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-04-18) and added to supported devices|
 |`AXP.OS`|microG updated to [v0.3.1.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.1.240913)|
@@ -28,14 +28,14 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|[2024-03-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`ASB patch level`|[2024-03-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-03)|
 
 ## 2024 - February
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|[2024-02-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`ASB patch level`|[2024-02-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-02)|
 |`AXP.OS`|Updated Magisk to [v27.0](https://github.com/topjohnwu/Magisk/releases/tag/v27.0)|
 
@@ -43,6 +43,6 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|[2024-01-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`ASB patch level`|[2024-01-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-01)|
 |`AXP.OS`|device added: [sunfish](https://github.com/AXP-OS/build/wiki/sunfish)|
