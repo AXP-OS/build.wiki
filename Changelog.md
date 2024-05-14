@@ -47,3 +47,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`ASB patch level`|[2024-01-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-01)|
 |`AXP.OS`|device added: [sunfish](https://github.com/AXP-OS/build/wiki/sunfish)|
+
+## 2023
+
+Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp/) and [here](https://divestos.org/pages/news).
