@@ -9,7 +9,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |-|-|
 |`ASB patch level`|[2024-05-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-05)|
-|`AXP.OS`|Default [wallpaper](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455) changed|
+|`AXP.OS`|Default wallpaper [changed](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455)|
 |`AXP.OS`|_Neo Launcher_ default permissions added (>=A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher.xml), <A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher_legacy.xml))|
 |`AXP.OS`|_OpenEUICC_ updated to [v2024-05-10](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-10)|
 |`AXP.OS`|device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
