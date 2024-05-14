@@ -1,0 +1,46 @@
+# About
+
+This lists the **most notable** changes in AXP.OS since January 2024.<br/>
+Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp/) and [here](https://divestos.org/pages/news).
+
+## WIP
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|[2024-05-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-05)|
+|`AXP.OS`|Default [wallpaper](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455) changed|
+|`AXP.OS`|Neo Launcher permissions preset|
+|`AXP.OS`|device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
+
+## 2024 - April
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|[2024-04-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-04)|
+|`AXP.OS`|OpenEUICC updated and added to supported devices|
+|`AXP.OS`|devices added: [bluejay](https://github.com/AXP-OS/build/wiki/bluejay), [cheetah](https://github.com/AXP-OS/build/wiki/cheetah)|
+
+## 2024 - March
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|[2024-03-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-03)|
+
+## 2024 - February
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|[2024-02-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-02)|
+|`AXP.OS`|Updated Magisk to [v27.0](https://github.com/topjohnwu/Magisk/releases/tag/v27.0)|
+
+## 2024 - January
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|[2024-01-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
+|`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-01)|
+|`AXP.OS`|device added: [sunfish](https://github.com/AXP-OS/build/wiki/sunfish)|
