@@ -11,6 +11,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-05)|
 |`AXP.OS`|Default [wallpaper](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455) changed|
 |`AXP.OS`|Neo Launcher permissions preset|
+|`AXP.OS`|OpenEUICC updated to [v2024-05-10](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-10)|
 |`AXP.OS`|device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
 
 ## 2024 - April
@@ -19,7 +20,8 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |-|-|
 |`ASB patch level`|[2024-04-05](https://divestos.org/pages/patch_levels#branchPatchLevels)|
 |`DivestOS`|[Changelog](https://divestos.org/pages/news#2024-04)|
-|`AXP.OS`|OpenEUICC updated and added to supported devices|
+|`AXP.OS`|OpenEUICC updated to [v2024-04-18](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-04-18) and added to supported devices|
+|`AXP.OS`|microG updated to [v0.3.1.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.1.240913)|
 |`AXP.OS`|devices added: [bluejay](https://github.com/AXP-OS/build/wiki/bluejay), [cheetah](https://github.com/AXP-OS/build/wiki/cheetah)|
 
 ## 2024 - March
