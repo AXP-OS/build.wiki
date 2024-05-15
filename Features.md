@@ -25,3 +25,4 @@
 * Home replacement of Trebuchet by [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher)
 * extended list of F-Droid repositories ([1](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/molly.xml),[2](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/nailyk.xml),[3](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/threema.xml),[4](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/futo_org.xml))
 * [AuroraStore](https://f-droid.org/de/packages/com.aurora.store/) included
+* allowing 100% reproducible (kernel) builds - see the [notes](https://github.com/AXP-OS/build/wiki/Changelog#2024---may)
