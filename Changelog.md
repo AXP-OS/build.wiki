@@ -14,7 +14,29 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`AXP.OS`|_OpenEUICC_ updated to [v2024-05-10](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-10)|
 |`AXP.OS`|AXP.OS _changelog_ added (this page)|
 |`AXP.OS`|_AuroraStore_ updated to [v4.4.4](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
+|`AXP.OS`|💡 All _kernels_ have been forked to display CVE patching results via git* 💡|
 |`AXP.OS`|device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
+
+> [!IMPORTANT]
+> *) DivestOS patches the kernel code which is "kind of" transparent. That means you can find _patch files_ ([^patches]) which will be applied by its _name/hash_ ([^scripts]) but not the _resulting change **within** the kernel **code sources**_.
+This makes it **impossible** to create 1:1 reproducible builds as patches might or might not apply _differently_ on next run but not just that: investigating changes is not easily possible, too. For this you would need to check every single patch file (without the help of git). 
+>
+> In order to improve this AXP.OS started to fork any kernel used by AXP.OS from LineageOS (while keeping it in _in-sync_ via [CI/CD](https://github.com/AXP-OS/.github/blob/main/.github/workflows/sync_upstream.yml)) and applying the DivestOS CVE patcher on top of it. Instead of using _git apply_ (as in DivestOS) AXP.OS uses _git am_ to keep the whole history of these patches with a fallback to use the `patch` command if needed.
+>
+> All this has been implemented via Gitea actions ([^gitea-ci] <- requires an account) instead of Github actions for better handling on our site.
+>
+> This approach allows to get full insights into _what_ has changed and _why_ but also making a kernel build 100% _reproducible_ by using a specific **git tag**.
+Whenever the patcher runs a new unique tag in the following format will be created: `YYYY-MM-DD-dos.p???`, e.g. `2024-05-15-dos.p443` where `p???` is the number of applied patches. When selecting the tag on the kernel repo (e.g. [2024-05-15-dos.p444](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-15-dos.p444)) you will see all changes up to this tag. 
+>
+> While AXP.OS uses the tag `latest` during its OS builds you can easily identify the used tag by its date to review the changes.
+>
+> Last but not least you can also compare changes between patch tags now, e.g. https://github.com/AXP-OS/android_kernel_samsung_exynos7870/compare/2024-05-15-dos.p443..2024-05-15-dos.p444 .
+> 
+> _Note: the same problem applies to ASB (Android Security Bulletin) patches which are applied the same way by DivestOS and as with the kernels you cannot guarantee 100% re-producible builds nor inspect changes easily. AXP.OS is working on applying the approach above on the whole code base - which will take more time to complete though._
+
+[^scripts]: https://github.com/Divested-Mobile/DivestOS-Build/tree/master/Scripts/LineageOS-20.0/CVE_Patchers
+[^patches]: https://gitlab.com/divested-mobile/kernel_patches
+[^gitea-ci]: https://code.binbash.rocks:8443/AXP.OS/actions/src/branch/main/.gitea/workflows/patch_kernels.yaml
 
 ## 2024 - April
 
