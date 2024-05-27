@@ -30,11 +30,11 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 
 |Device|Tag|
 |-|-|
-|Google Pixel 4a (sunfish)|[2024-05-24-dos.p189](https://github.com/AXP-OS/android_kernel_google_msm-4.14/tree/2024-05-24-dos.p189)|
-|Google Pixel 6a (bluejay)<br/>Google Pixel 7a (lynx)<br/>Google Pixel 7 pro (cheetah)|[2024-05-24-dos.p524](https://github.com/AXP-OS/android_kernel_google_gs201/tree/2024-05-24-dos.p524)|
-|OnePlus 6T (fajita)|[2024-05-24-dos.p236](https://github.com/AXP-OS/android_kernel_oneplus_sdm845/tree/2024-05-24-dos.p236)|
-|OnePlus 7T (hotdogb)<br/>OnePlus 7T pro (hotdog)|[2024-05-24-dos.p688](https://github.com/AXP-OS/android_kernel_oneplus_sm8150/tree/2024-05-24-dos.p688)|
-|Samsung J5 Pro (j5y17lte)|[2024-05-24-dos.p456](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-24-dos.p456)|
+|Google Pixel 4a (sunfish)|[2024-05-27-dos.p217](https://github.com/AXP-OS/android_kernel_google_msm-4.14/tree/2024-05-27-dos.p217)|
+|Google Pixel 6a (bluejay)<br/>Google Pixel 7a (lynx)<br/>Google Pixel 7 pro (cheetah)|[2024-05-27-dos.p646](https://github.com/AXP-OS/android_kernel_google_gs201/tree/2024-05-27-dos.p646)|
+|OnePlus 6T (fajita)|[2024-05-27-dos.p273](https://github.com/AXP-OS/android_kernel_oneplus_sdm845/tree/2024-05-27-dos.p273)|
+|OnePlus 7T (hotdogb)<br/>OnePlus 7T pro (hotdog)|[2024-05-27-dos.p826](https://github.com/AXP-OS/android_kernel_oneplus_sm8150/tree/2024-05-27-dos.p826)|
+|Samsung J5 Pro (j5y17lte)|[2024-05-27-dos.p519](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-27-dos.p519)|
 
 > [!IMPORTANT]
 > *) DivestOS patches the kernel code which is "kind of" transparent. That means you can find _patch files_ ([^patches]) which will be applied by its _name/hash_ ([^scripts]) but you won't see the _resulting change **within** the kernel **code sources**_ anywhere.
