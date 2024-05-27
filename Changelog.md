@@ -17,7 +17,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-05)|
 |`AXP.OS`|🪩 Default wallpaper [changed](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455)|
 |`AXP.OS`|🎁 _Neo Launcher_ default permissions added (>=A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher.xml), <A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher_legacy.xml))|
-|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-05-10](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-10)|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-05-23](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-23)|
 |`AXP.OS`|🎁 _AuroraStore_ updated to [v4.4.4](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
 |`AXP.OS`|🎁 _AuroraServices_ _**REMOVED**_ as it is now [deprecated](https://gitlab.com/AuroraOSS/AuroraStore/-/issues/967) and will stop working with v4.5.0|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.2.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.2.240913)|
