@@ -22,7 +22,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`AXP.OS`|🎁 _AuroraServices_ _**REMOVED**_ as it is now [deprecated](https://gitlab.com/AuroraOSS/AuroraStore/-/issues/967) and will stop working with v4.5.0|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.2.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.2.240913)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v41.0.28-23_84102800](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/41.0.28-23_84102800)|
-|`AXP.OS`|💡 AXP.OS _changelog_ added (this page)|
+|`AXP.OS`|💡 AXP.OS _changelog_ added (this page) and set in Updater and release info|
 |`AXP.OS`|💡 All _kernels_ have been forked to display CVE patching results via git* 💡|
 |`AXP.OS`|✨ device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
 
