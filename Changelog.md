@@ -28,7 +28,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 
 ### Kernel patches
 
-|Kernel|Tag|
+|Device|Tag|
 |-|-|
 |Samsung J5 Pro (j5y17lte)|[2024-05-24-dos.p456](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-24-dos.p456)|
 |OnePlus 6T (fajita)|[2024-05-24-dos.p236](https://github.com/AXP-OS/android_kernel_oneplus_sdm845/tree/2024-05-24-dos.p236)|
