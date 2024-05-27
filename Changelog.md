@@ -9,7 +9,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 - ✨ = new device
 
 
-## WIP (2024 - May)
+## WIP: 2024 - May
 
 |Section|Comment|
 |-|-|
