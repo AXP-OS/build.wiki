@@ -34,9 +34,12 @@ additional steps (if device is **NOT** supported by DOS only):
 copy snippet for BETA wiki entries
 
 ~~~
-:warning: THIS DEVICE IS CURRENTLY IN EARLY BETA STATE :warning:
+# :warning:  BETA :warning: 
 
-That means things might not work at all or not properly, use at your own risk
+This version is currently in beta phase and so things might not work properly.
+Ensure you have a backup of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
+
+If you would like to help getting this stable soon then report any issues found in the [support chan](https://github.com/AXP-OS/build/wiki#support).
 ~~~
 
 # Requirements
