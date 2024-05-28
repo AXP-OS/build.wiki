@@ -31,7 +31,7 @@ additional steps (if device is **NOT** supported by DOS only):
 ~~~
 
 
-copy snippet for BETA wiki entries
+copy snippet for :warning: BETA:warning:  wiki entries
 
 ~~~
 # :warning:  BETA :warning: 
