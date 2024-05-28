@@ -42,7 +42,7 @@ _**If you see a different ID during boot you should immediately request [support
 
 ## XDA thread
 
-see [here](https://xdaforums.com/t/TBD)
+see [here](https://xdaforums.com/t/rom-a13-official-microg-hardened-lynx-axp-os-20-0.4673845/)
 
 ## Debugging
 
