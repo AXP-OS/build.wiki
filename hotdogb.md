@@ -2,7 +2,10 @@
 
 # :warning:  BETA :warning: 
 
-This version is currently in beta phase and so things might not work properly. Ensure you have a backup of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
+This version is currently in beta phase and so things might not work properly.
+Ensure you have a backup of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
+
+If you would like to help getting this stable soon then report any issues found in the [support chan](https://github.com/AXP-OS/build/wiki#support).
 
 
 ## Firmware
