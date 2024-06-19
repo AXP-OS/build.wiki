@@ -5,14 +5,16 @@ This guide describes roughly how to bring-up a new device for AXP.OS.
 Main checklist tasks (copy template for the issue tracker):
 
 ~~~
-Device request state:
+The following is the current state of the device request implementation:
 
 - [ ] update [AXP.OS manifest](https://github.com/AXP-OS/manifest)
 - [ ] setup [vendor/firmware](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware)
 - [ ] setup [automation repo](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp)
 - [ ] setup semaphore
 - [ ] compile
-- [ ] OPTIONAL: if device is NOT supported by DOS: see "additional steps"
+- [ ] OPTIONAL: _if device is NOT(!) supported by DOS:_
+    - [ ] if kernel defconfig can't be found: add it manually to [getDefconfig](https://github.com/AXP-OS/build/blob/a1508ef817cded844cb984131e0868b2cbc84801/Scripts/Common/Functions.sh#L873)
+    - [ ] if it does not boot: overwrite the device default CONFIG (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
 - [ ] test all AXP.OS [core features](https://github.com/AXP-OS/build/wiki/Features)
 - [ ] if applicable: test bootloader re-lock
 - [ ] add device to [the AXP.OS wiki](https://github.com/AXP-OS/build/wiki)
@@ -20,13 +22,6 @@ Device request state:
 - [ ] provide a public beta version
 - [ ] update website
 - [ ] announce on XDA
-
-additional steps (if device is **NOT** supported by DOS only):
-
-- [ ] setup kernel patching:
-   - [ ] [cve-patcher](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/cve_fixup.patch)
-   - [ ] [defconfig](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/getDefconfig.patch)
-   - [ ] fix boot issues by overwriting default CONFIGs (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
 
 ~~~
 
