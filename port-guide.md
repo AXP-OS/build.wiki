@@ -127,7 +127,7 @@ Devices which are not supported by DivestOS must follow some extra steps to get 
 `startPatcher kernel_<vendor>_<device>`
 1. `mka bootimage`
 1. if it does not compile find the corresponding `apply` line in `../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`. <br/>as this is not straight forward you can make use of this little helper:<br/>
-`../../Scripts/cve_find_patch.sh '<SEARCHSTRING>' ../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`<br/>
+`../../Scripts/cve_find_patch.sh '<SEARCHSTRING>'`<br/>
 outcomment the resulting line(s) in `../../Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh` and write it down (you will need it later)
 1. reset your kernel dir:<br/>
 `repo forall -j6 kernel/<vendor>/<device> -c "git am --abort; git rebase --abort; git reset --hard"`
