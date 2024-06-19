@@ -9,22 +9,24 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 - ✨ = new device
 
 
-## WIP: 2024 - May
+## WIP: 2024 - June
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|🪩 [2024-05-05](https://divestos.org/pages/patch_counts)|
-|`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-05)|
+|`ASB patch level`|🪩 [2024-06-05](https://divestos.org/pages/patch_counts)|
+|`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-06)|
 |`DivestOS` `AXP.OS`|🪩 Option to select a different update server (`stable` or `UNSTABLE`) within the Updater|
 |`AXP.OS`|🪩 Default wallpaper [changed](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455)|
 |`AXP.OS`|🎁 _Neo Launcher_ default permissions added (>=A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher.xml), <A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher_legacy.xml))|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-05-23](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-23)|
-|`AXP.OS`|🎁 _AuroraStore_ updated to [v4.4.4](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
+|`AXP.OS`|🎁 _F-Droid_ updated to [v1.20.0](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
+|`AXP.OS`|🎁 _AuroraStore_ updated to [v4.5.1](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
 |`AXP.OS`|🎁 _AuroraServices_ _**REMOVED**_ as it is now [deprecated](https://gitlab.com/AuroraOSS/AuroraStore/-/issues/967) and will stop working with v4.5.0|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.2.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.2.240913)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v41.0.28-23_84102800](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/41.0.28-23_84102800)|
 |`AXP.OS`|💡 AXP.OS _changelog_ added (this page) and set in Updater and release info|
-|`AXP.OS`|💡 All _kernels_ have been forked to display CVE patching results via git* 💡|
+|`AXP.OS`|💡 All _kernels_ have been forked for reproducible builds and showing patching results via git* 💡|
+|`AXP.OS`|💡 Any _origin repository_ (LOS/AOSP) which has been patched got forked for reproducible builds and showing patching results via git* 💡|
 |`AXP.OS`|✨ device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
 
 ### Kernel patches
@@ -57,6 +59,10 @@ Whenever the patcher runs a new unique tag in the following format will be creat
 [^scripts]: https://github.com/Divested-Mobile/DivestOS-Build/tree/master/Scripts/LineageOS-20.0/CVE_Patchers
 [^patches]: https://gitlab.com/divested-mobile/kernel_patches
 [^gitea-ci]: https://code.binbash.rocks:8443/AXP.OS/actions/src/branch/main/.gitea/workflows/patch_kernels.yaml
+
+## 2024 - May
+
+postponed due to heavy internal restructuring
 
 ## 2024 - April
 
