@@ -12,7 +12,7 @@ The following is the current state of the device request implementation:
 - [ ] setup [automation repo](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp)
 - [ ] setup semaphore
 - [ ] compile
-- [ ] OPTIONAL: _if device is NOT(!) supported by DOS:_
+- [ ] OPTIONAL - _if device is NOT(!) supported by DOS_:
     - [ ] if kernel defconfig can't be found: add it manually to [getDefconfig](https://github.com/AXP-OS/build/blob/a1508ef817cded844cb984131e0868b2cbc84801/Scripts/Common/Functions.sh#L873)
     - [ ] if it does not boot: overwrite the device default CONFIG (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
 - [ ] test all AXP.OS [core features](https://github.com/AXP-OS/build/wiki/Features)
