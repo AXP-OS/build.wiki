@@ -5,7 +5,7 @@ This guide describes roughly how to bring-up a new device for AXP.OS.
 Main checklist tasks (copy template for the issue tracker):
 
 ~~~
-The following is the current state of the device request implementation:
+The following is the current implementation state of this device request:
 
 - [ ] update [AXP.OS manifest](https://github.com/AXP-OS/manifest)
 - [ ] setup [vendor/firmware](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware)
