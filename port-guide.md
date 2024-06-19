@@ -159,12 +159,11 @@ cd $CROOT
 check: `../axp/Scripts/LineageOS-<VERSION>/CVE_Patchers/android_kernel_<vendor>_<device>.sh`
 
 
-### automate kernel patching
+### troubleshooting kernel patching
 
-- adjust [cve-patcher](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/cve_fixup.patch)
-- adjust [defconfig](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/files/extend_dos/getDefconfig.patch)
-- if necessary: fix boot issues by overwriting default CONFIGs (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
-
+- if kernel defconfig can't be found: add it manually to [getDefconfig](https://github.com/AXP-OS/build/blob/a1508ef817cded844cb984131e0868b2cbc84801/Scripts/Common/Functions.sh#L873)
+- if it does not _compile_: follow [generate & test kernel patches](https://github.com/AXP-OS/build/wiki/port-guide#generate--test-kernel-patches) and add exceptions to [Fix_CVE_Patchers.sh](https://github.com/AXP-OS/build/blob/axp/Scripts/Common/Fix_CVE_Patchers.sh)
+- if it does not _boot_: overwrite the device default CONFIG (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
 
 # Build-Process automation
 
