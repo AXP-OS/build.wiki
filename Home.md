@@ -1,6 +1,7 @@
 # For users
 
 - AXP.OS [features](https://github.com/AXP-OS/build/wiki/Features)
+- AXP.OS [changelogs](https://github.com/AXP-OS/build/wiki/Changelog)
 
 ## Installation guides
 
