@@ -20,6 +20,12 @@ This makes it **impossible** to create 1:1 reproducible builds as patches might 
  - any kernel used by AXP.OS will be automatically forked
  - any LOS/AOSP source repo which gets patched will be automatically forked and added to the AXP.OS org
  - instead of using _git apply_ (as in the DivestOS patch process) AXP.OS uses _git am_ to keep a valid history of these patches with a fallback to use the `patch` command on errors (also improves the patching process itself)
+- during the patch process every commit will have a valid author and meaningful commit message in the following order:
+   - when `git am` succeeds it will be used, if not:
+   - when it's a DOS patch: `patch` will be used and DivestOS will be set as author with an advanced magic commit message*
+   - when it's an AXP.OS patch: `patch` will be used and AXP.OS will be set as author with a simple magic commit message
+
+_(*) all DivestOS patches will be parsed and added to a magic commit message! That way you can easily detect where that patch is coming from!! [example](https://github.com/AXP-OS/android_kernel_google_gs201/commit/21d60be2bdadfd39406c3b660d836e428033f9d0) -> see the commit message which has automatically a direct link to the origin patch...?? isn't that awesome?! ;)_
 
 # Patching process
 
