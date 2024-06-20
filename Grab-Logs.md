@@ -24,7 +24,31 @@ For debugging you need to have adb up and running. If you have trouble with that
 
 ## Alternative: Windows & Linux: Log to terminal window
 
+If the recommended way fails for any reason you can also print the logcat output in the terminal window. It's not very funny but might get the things done.
 
+### Windows preparation
+
+1. open a terminal and type:
+    - `mode con lines=32766` and ENTER
+
+This sets the buffer in your terminal to the max possible which is needed due to the log verbosity.
+
+
+### specific issue (e.g. app crashes etc)
+
+1. `logcat -c -b all` (this will print nothing - it will just clear the log buffer)
+1. now reproduce the issue. when the issue occurres immediately do this:
+   - `logcat -b all -d -D`
+1. grab the log by copying the whole console output (yea u might need to scroll a lot up...)
+1. upload the log, see topic [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)
+1. always share your model name (e.g. hotdog, pixel 7a, LG G4 H811, ...)
+
+### unspecific / general issue
+
+1. `logcat -b all -d -D`
+1. grab the log by copying the whole console output (yea u might need to scroll a lot up...)
+1. upload the log, see topic [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)
+1. always share your model name (e.g. hotdog, pixel 7a, LG G4 H811, ...)
 
 
 # Boot logs
