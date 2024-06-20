@@ -26,11 +26,17 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.2.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.2.240913)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v41.0.28-23_84102800](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/41.0.28-23_84102800)|
 |`AXP.OS`|💡 AXP.OS _changelog_ added (this page) and set in Updater and release info|
-|`AXP.OS`|💡 All _kernels_ have been forked for reproducible builds and showing patching results via git* 💡|
-|`AXP.OS`|💡 Any _origin repository_ (LOS/AOSP) which has been patched got forked for reproducible builds and showing patching results via git* 💡|
+|`AXP.OS`|💡 All _kernels_ have been forked for [reproducible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds) and showing patching results via git|
+|`AXP.OS`|💡 Any _origin repository_ (LOS/AOSP) which has been patched got forked for [reproducible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds) and showing patching results via git|
 |`AXP.OS`|✨ device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
 
+> [!IMPORTANT]
+> 💡 check the new documentation regarding reproducible builds [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) 💡
+
+
 ### Patches / Reproducible builds
+
+see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
 |Device|Manifest|
 |-|-|
@@ -42,29 +48,6 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |OnePlus 7T (hotdogb)||
 |OnePlus 7T pro (hotdog)||
 |Samsung J5 Pro (j5y17lte)|[2024-06-19_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-06-19_j5y17lte_a10/axp_cicd.xml.repr)|
-
-> [!IMPORTANT]
-> *) DivestOS patches the kernel code which is "kind of" transparent. That means you can find _patch files_ ([^patches]) which will be applied by its _name/hash_ ([^scripts]) but you won't see the _resulting change **within** the kernel **code sources**_ anywhere.
-This makes it **impossible** to create 1:1 reproducible builds as patches might or might not apply _differently_ on next run but not just that: investigating changes is not easily possible, too. For this you would need to check every single patch file (without the help of git). 
->
-> In order to improve this AXP.OS:
-> - forks any kernel used by AXP.OS
-> - forks any LOS/AOSP source repo which gets patched
-> - instead of using _git apply_ (as in DivestOS) AXP.OS uses _git am_ to keep the whole history of these patches with a fallback to use the `patch` command if needed
->
-> All this has been implemented via the Ansible build [automation](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/tasks) which is used to sync, build and patch any AXP.OS build.
->
-> This approach allows to get full insights into _what_ has changed and _why_ but also making any AXP.OS build 100% _reproducible_ by using a specific **manifest**.
-Whenever the patcher runs a new unique tag in the following format will be created: `YYYY-MM-DD_<device>_a<Android-version>`, e.g. `2024-05-15_j5y17lte_a10`. When selecting the tag on the kernel repo (e.g. [2024-05-15-dos.p444](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-15-dos.p444)) you will see all changes up to this tag. 
->
-> While AXP.OS uses the main branch during its OS builds you can easily identify the used tag by its date to review the changes or create a reproducible build.
->
-> Last but not least you can also compare changes between patch tags now, e.g. https://github.com/AXP-OS/android_kernel_samsung_exynos7870/compare/2024-05-15-dos.p443..2024-05-24-dos.p456 .
->
-> Note: as this is quite new and was a lot of work it might be not 100% finished at the time of writing and if you encounter any issues when creating a reproducible build let us know please!
-
-[^scripts]: https://github.com/Divested-Mobile/DivestOS-Build/tree/master/Scripts/LineageOS-20.0/CVE_Patchers
-[^patches]: https://gitlab.com/divested-mobile/kernel_patches
 
 ## 2024 - May
 
