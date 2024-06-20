@@ -17,6 +17,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-06)|
 |`DivestOS` `AXP.OS`|🪩 Option to select a different update server (`stable` or `UNSTABLE`) within the Updater|
 |`AXP.OS`|🪩 Default wallpaper [changed](https://github.com/AXP-OS/build/commit/8c8a1d05146e4166bb40538490d567a6ad174455)|
+|`AXP.OS`|🪩 added a hint during the OTA process to unhide the Magisk app|
 |`AXP.OS`|🎁 _Neo Launcher_ default permissions added (>=A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher.xml), <A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher_legacy.xml))|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-05-23](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-23)|
 |`AXP.OS`|🎁 _F-Droid_ updated to [v1.20.0](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
