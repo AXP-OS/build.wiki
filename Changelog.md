@@ -43,7 +43,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |-|-|
 |Google Pixel 4a (sunfish)||
 |Google Pixel 6a (bluejay)|N/A _(full reproducible support with next update)_|
-|Google Pixel 7a (lynx)||
+|Google Pixel 7a (lynx)|[2024-06-20_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-06-20_lynx_a13)|
 |Google Pixel 7 pro (cheetah)|partly covered in [2024-06-17_cheetah](https://github.com/AXP-OS/manifest/blob/2024-06-17_cheetah/axp_cicd.xml.repr) _(full reproducible support with next update)_|
 |OnePlus 6T (fajita)||
 |OnePlus 7T (hotdogb)||
