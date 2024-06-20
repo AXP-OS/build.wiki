@@ -4,7 +4,7 @@ the whole implementation is currently WIP so might change anytime or has issues 
 
 # About
 
-DivestOS patches kernels and android code in a "kind of" transparent manner. That means you can find all _patch files_ ([^kernel_patches] + [^android_patches]) which will be applied but it is not very easy to follow track these (as you can easily see when going through the massive amount of patches).
+DivestOS patches kernels and android code in a "kind of" transparent manner. That means you can find all _patch files_ ([^kernel_patches] + [^android_patches]) which will be applied but it is not very easy to follow these (as you can easily see when going through the massive amount of patches).
 
 Kernel patches will be applied by its _name/hash_ ([^scripts]) but you won't see the _resulting change **within** the kernel **code sources**_ anywhere.
 
