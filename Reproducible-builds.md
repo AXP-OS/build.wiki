@@ -59,9 +59,7 @@ Whenever the patcher runs a new unique tag in the following format will be creat
 
 ### Manual
 
-This is mainly meant for _**informational**_ purposes only. It might break and it might be not 100% exactly what happens during the automation process (while it should..).
-
-The recommended approach is using the regular AXP.OS automation setup above instead.
+This is mainly meant as a _**fallback**_ option only. The recommended approach is using the regular AXP.OS automation setup above instead.
 
 1. init the reproducible manifest:
 ```
@@ -70,7 +68,11 @@ cd axp-rpr
 repo init -u https://github.com/AXP-OS/manifest.git -b refs/tags/<REPLACE-WITH_TAG-NAME> -m axp.xml --git-lfs
 repo sync
 ```
-2. start the build
+2. adjust the build script to your setup (check ALL paths and replace if needed):
+```
+vim .repo/manifests/build_<REPLACE-WITH_target_model>_<REPLACE-WITH-_android_shortversion>_axp.sh
+```
+3. start the build:
 ```
 time .repo/manifests/build_<REPLACE-WITH_target_model>_<REPLACE-WITH-_android_shortversion>_axp.sh
 ```
