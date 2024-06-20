@@ -67,12 +67,21 @@ The recommended approach is using the regular AXP.OS automation setup above inst
 ```
 mkdir axp-rpr
 cd axp-rpr
-repo init -u https://github.com/AXP-OS/manifest.git -b <REPLACE-WITH_TAG-NAME> -m axp.xml --git-lfs
+repo init -u https://github.com/AXP-OS/manifest.git -b refs/tags/<REPLACE-WITH_TAG-NAME> -m axp.xml --git-lfs
 repo sync
 ```
 2. start the build
 ```
 time .repo/manifests/build_<REPLACE-WITH_target_model>_<REPLACE-WITH-_android_shortversion>_axp.sh
+```
+
+Full example for the Google Pixel 7a (lynx):
+```
+mkdir axp-rpr
+cd axp-rpr
+repo init -u https://github.com/AXP-OS/manifest.git -b refs/tags/2024-06-20_lynx_a13 -m axp.xml --git-lfs
+repo sync
+time .repo/manifests/build_lynx_a13_axp.sh
 ```
 
 # Final note
