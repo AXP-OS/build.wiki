@@ -2,6 +2,8 @@
 
 the whole implementation is currently WIP so might change anytime or has issues atm
 
+Note: while ramping up this big change not all devices will be covered in the June update 
+
 # About
 
 DivestOS patches kernels and android code in a "kind of" transparent manner. That means you can find all _patch files_ ([^kernel_patches] + [^android_patches]) which will be applied but it is not very easy to follow these (as you can easily see when going through the massive amount of patches).
