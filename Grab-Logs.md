@@ -8,18 +8,18 @@ For debugging you need to have adb up and running. If you have trouble with that
 
 1. `logcat -c -b all` (this will print nothing - it will just clear the log buffer)
 1. now reproduce the issue. when the issue occurres immediately do this:
-  - `logcat -b all -d -D > /sdcard/Download/logcat.txt`
+   - `logcat -b all -d -D > /sdcard/Download/logcat.txt`
 1. grab the log:
-  - `adb pull /sdcard/Download/logcat.txt`
-1. upload the log as [gist](https://gist.github.com/) and share the link
+   - `adb pull /sdcard/Download/logcat.txt`
+1. upload the log, see topic [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)
 1. always share your model name (e.g. hotdog, pixel 7a, LG G4 H811, ...)
 
 ### unspecific / general issue
 
 1. `logcat -b all -d -D > /sdcard/Download/logcat.txt`
 1. grab the log:
-  - `adb pull /sdcard/Download/logcat.txt`
-1. upload the log, see topic "share logs"
+   - `adb pull /sdcard/Download/logcat.txt`
+1. upload the log, see topic [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)
 1. always share your model name (e.g. hotdog, pixel 7a, LG G4 H811, ...)
 
 ## Alternative: Windows & Linux: Log to terminal window
