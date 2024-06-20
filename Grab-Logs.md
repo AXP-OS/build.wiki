@@ -96,8 +96,8 @@ Here are some examples (use your fav search engine to find more):
 * https://justpaste.me/
 * https://privatebin.net/
 * https://pastebin.com/
-* https://gist.github.com/ (no size limit!)
-* https://gitlab.com/dashboard/snippets (no size limit!)
+* https://gist.github.com/ **(no size limit!)**
+* https://gitlab.com/dashboard/snippets **(no size limit!)**
 
 There you will always have an option **how long** you want to store that paste:
 
