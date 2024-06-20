@@ -51,5 +51,6 @@
 # For developers / builders
 
 - [Build Guide](build)
+- [Reproducible builds](Reproducible-builds)
 - [Port a new device](port-guide)
 - [Update Google Play Store](Upgrade-Play-Store)
