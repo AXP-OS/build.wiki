@@ -17,18 +17,18 @@ This makes it **impossible** to create 1:1 reproducible builds as patches might 
 # AXP.OS setup
 
  In order to improve this AXP.OS changed a few things to make reproducible builds possible:
- - any kernel used by AXP.OS has been forked
- - any LOS/AOSP source repo which gets patched has been added to the AXP.OS org
+ - any kernel used by AXP.OS will be automatically forked
+ - any LOS/AOSP source repo which gets patched will be automatically forked and added to the AXP.OS org
  - instead of using _git apply_ (as in the DivestOS patch process) AXP.OS uses _git am_ to keep a valid history of these patches with a fallback to use the `patch` command on errors (also improves the patching process itself)
 
 # Patching process
 
-For every(!) patch process run all repositories where a change has been detected:
+For every(!) patch process run all repositories where a **change** (_current vs. origin untouched_) has been detected:
 
-- will be uploaded to the AXP.OS org
+- will be automatically created in the AXP.OS org
 - a branch `upstream_a<Android-Version>` will be uploaded which contains the untouched base for that repo (i.e origin & untouched LOS/AOSP)
-- a tag `YYYY-MM-DD_<device>_a<Android-version>` will be added which contains all changes from the untouched base
-- a manifest file in the [manifest repo](https://github.com/AXP-OS/manifest) will be created `axp_cicd.xml.repr` containing all tag names for that unique combination of `device + model + patch-date`
+- a tag `<YYYY-MM-DD>_<device>_a<Android-version>` will be added which contains all changes from the untouched base
+- a manifest file (`axp.xml`) in the [manifest repo](https://github.com/AXP-OS/manifest) will be created containing all tag names for that unique combination of `device + model + patch-date`
 
 All this has been implemented via the Ansible build [automation](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/tasks) which is used to sync, build and patch any AXP.OS build.
 
@@ -40,11 +40,38 @@ _(*) see the "Final note" topic_
 
 ## Compare/View changes
 
-Whenever the patcher runs a new unique tag in the following format will be created: `YYYY-MM-DD_<device>_a<Android-version>`, e.g. `2024-05-15_j5y17lte_a10`. When selecting the tag on the kernel repo (e.g. [2024-05-15-dos.p444](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-15-dos.p444)) you will see all changes up to this tag. 
+### Compare between origin and AXP.OS
 
- While AXP.OS uses the main branch during its OS builds you can easily identify the used tag by its date to review the changes or create a reproducible build.
+AS noted above AXP.OS creates the branch `upstream_a<Android-Version>` (untouched source) and a build tag `<YYYY-MM-DD>_<device>_a<Android-version>` (patched state) for every repo which gets touched.
 
- Last but not least you can also compare changes between patch tags now, e.g. https://github.com/AXP-OS/android_kernel_samsung_exynos7870/compare/2024-05-15-dos.p443..2024-05-24-dos.p456 .
+Comparing those via github is easy:
+
+- Commits view (3 dots between):<br/>
+`https://github.com/AXP-OS/<REPO-NAME>/compare/upstream_a<Android-Version>...<YYYY-MM-DD>_<device>_a<Android-version>`
+
+- Changes view (2 dots between):<br/>
+`https://github.com/AXP-OS/<REPO-NAME>/compare/upstream_a<Android-Version>..<YYYY-MM-DD>_<device>_a<Android-version>`
+
+Example:
+
+- Commits view: https://github.com/AXP-OS/android_frameworks_base/compare/upstream_a13...2024-06-20_lynx_a13
+- Changes view: https://github.com/AXP-OS/android_frameworks_base/compare/upstream_a13..2024-06-20_lynx_a13
+
+
+### Compare between different AXP.OS patch dates
+
+Additionally you can now also compare between patch dates easily. For example if you want to see all kernel changes between 2 patch dates do:
+
+- Commits view (3 dots between):<br/>
+`https://github.com/AXP-OS/<REPO-NAME>/compare/<YYYY-MM-DD>_<DEVICE-NAME>_a<Android-Version>...<YYYY-MM-DD>_<DEVICE-NAME>_a<Android-Version>`
+
+- Changes view (2 dots between):<br/>
+`https://github.com/AXP-OS/<REPO-NAME>/compare/<YYYY-MM-DD>_<DEVICE-NAME>_a<Android-Version>..<YYYY-MM-DD>_<DEVICE-NAME>_a<Android-Version>`
+
+Example (_due to the ramp-up phase the tags are missing the `_a13` here_):
+
+- Commits view: https://github.com/AXP-OS/android_kernel_google_gs201/compare/2024-06-04_cheetah...2024-06-17_cheetah
+- Changes view: https://github.com/AXP-OS/android_kernel_google_gs201/compare/2024-06-04_cheetah..2024-06-17_cheetah
 
 ## Setup for a reproducible build
 
@@ -94,7 +121,6 @@ as all this is quite new and has a tons of dependencies it might be not 100% fin
 
 Current known issues:
 - missing `vendor/divested` (reason: this is not a repo on its own but created by DivestOS during the patch process)
-- manifest does not contain valid `android_hardware_qcom_XXX` entries which results in incomplete parts for any of these
 
 [^scripts]: https://github.com/Divested-Mobile/DivestOS-Build/tree/master/Scripts/LineageOS-20.0/CVE_Patchers
 [^kernel_patches]: https://gitlab.com/divested-mobile/kernel_patches
