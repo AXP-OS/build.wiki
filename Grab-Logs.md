@@ -1,10 +1,39 @@
-## Boot logs
+# Application / System logs
+
+For debugging you need to have adb up and running. If you have trouble with that consider using the special Android distro [mAid](https://maid.binbash.rocks/).
+
+## Windows & Linux: Log to a file (recommended way!)
+
+### specific issue (e.g. app crashes etc)
+
+1. `logcat -c -b all` (this will print nothing - it will just clear the log buffer)
+1. now reproduce the issue. when the issue occurres immediately do this:
+  - `logcat -b all -d -D > /sdcard/Download/logcat.txt`
+1. grab the log:
+  - `adb pull /sdcard/Download/logcat.txt`
+1. upload the log as [gist](https://gist.github.com/) and share the link
+1. always share your model name (e.g. hotdog, pixel 7a, LG G4 H811, ...)
+
+### unspecific / general issue
+
+1. `logcat -b all -d -D > /sdcard/Download/logcat.txt`
+1. grab the log:
+  - `adb pull /sdcard/Download/logcat.txt`
+1. upload the log, see topic "share logs"
+1. always share your model name (e.g. hotdog, pixel 7a, LG G4 H811, ...)
+
+## Alternative: Windows & Linux: Log to terminal window
+
+
+
+
+# Boot logs
 
 First of all: not every device shares the same path where the boot logs get stored. This is due to different partitioning and so depends on the device.
  
 Check the value of `[DEVICE-BOOT-DEBUG-PATH]` in the "Debugging" topic of the [Installation guide](https://github.com/AXP-OS/build/wiki#installation-guides) for your device.
 
-#### if you can boot
+### if you can boot
 
 1. boot Android
 1. ensure you have USB debugging enabled in developer options
@@ -18,7 +47,7 @@ adb pull /sdcard/Download/logs.tgz
 ~~~
 4. share the file `logs.tgz` you pulled by attaching it to a [new issue](https://github.com/AXP-OS/issue-tracker/issues) or to a related XDA post
 
-#### if you can't boot
+### if you can not boot
 
 1. if you encounter a bootloop instead: you need to install TWRP first
 1. once in TWRP ensure that "`[DEVICE-BOOT-DEBUG-PATH]`" is mounted in the "Mount" menu (if not mount it by ticking the box)
@@ -30,8 +59,24 @@ adb pull [DEVICE-BOOT-DEBUG-PATH]/boot_debug/full.txt.1   (don't worry if that o
 adb pull [DEVICE-BOOT-DEBUG-PATH]/boot_debug/kernel.txt   (don't worry if that one fails it might not exists)   
 adb pull [DEVICE-BOOT-DEBUG-PATH]/boot_debug/selinux.txt   (don't worry if that one fails it might not exists)
 ~~~~
-4. share the log(s) you pulled by a paste service or create /attach it to [an issue](https://github.com/AXP-OS/issue-tracker/issues)
+4. share the log(s) you pulled by a paste service (see [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)) or create /attach it to [an issue](https://github.com/AXP-OS/issue-tracker/issues)
 
-## Application / System logs
+# Share logs
 
-If an application of a functionality is not working as expected check and follow [this](https://xdaforums.com/t/guide-providing-a-good-logcat.3814517/) ("_specific issue_")
+When sharing logs or longer texts it is recommended a so-called "paste service". This is useful to keep a forum / chat readable for everyone and it dramatically helps a developer to read the log without saving tons of log files on their phones/PC's.
+
+Here are some examples (use your fav search engine to find more):
+
+* https://hastebin.com/
+* https://controlc.com/
+* https://justpaste.me/
+* https://privatebin.net/
+* https://pastebin.com/
+* https://gist.github.com/ (no size limit!)
+* https://gitlab.com/dashboard/snippets (no size limit!)
+
+There you will always have an option **how long** you want to store that paste:
+
+Please ensure you choose **at least several months** (better 1 year) because developers have a real life, too and so its uncertain when they might find time to look into it.
+
+Once you pasted your text in there you will get an unique **paste URL** which you then can simply share in the support channel.
