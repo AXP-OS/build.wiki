@@ -46,20 +46,34 @@ Whenever the patcher runs a new unique tag in the following format will be creat
 
 ## Setup for a reproducible build
 
-1. setup your build environment: https://github.com/AXP-OS/build/wiki/build
-2. enable the reproducible manifest:
-```
-cd .repo/local_manifests
-git checkout <REPLACE-WITH_TAG-NAME>
+### Automatic (recommended)
 
-mv axp_cicd.xml.repr axp_cicd.xml
+1. setup your build environment: https://github.com/AXP-OS/build/wiki/build
+2. ensure you set these ansible override variables (in the Semaphore device "environment"):
+   - `git_repo_main_manifests: "https://github.com/AXP-OS/manifest.git"`
+   - `git_repo_main_branch: "<REPLACE-WITH_TAG-NAME>"`
+   - `clean_basic: True`
+   - `clean_out: True`
+   - `reset_git: True`
+3. start the Semaphore task to create the build for that specific tag
+
+### Manual
+
+This is mainly meant for _**informational**_ purposes only. It might break and it might be not 100% exactly what happens during the automation process (while it should..).
+
+The recommended approach is using the regular AXP.OS automation setup above instead.
+
+1. init the reproducible manifest:
+```
+mkdir axp-rpr
+cd axp-rpr
+repo init -u https://github.com/AXP-OS/manifest.git -b <REPLACE-WITH_TAG-NAME> -m axp.xml --git-lfs
 repo sync
 ```
-3. ensure you set these ansible variables (e.g. in the Semaphore environment) so the local manifest change does not get overwritten:
-   - `clean_basic: False`
-   - `clean_out: False`
-   - `reset_git: False`
-4. start the Semaphore task to create the build for that specific tag
+2. start the build
+```
+time .repo/manifests/build_<REPLACE-WITH_target_model>_<REPLACE-WITH-_android_shortversion>_axp.sh
+```
 
 # Final note
 
