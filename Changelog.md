@@ -21,7 +21,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |`AXP.OS`|🎁 _Neo Launcher_ default permissions added (>=A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher.xml), <A12 [here](https://github.com/sfX-android/android_vendor_extendrom/blob/main/extra/er_default-permissions-neolauncher_legacy.xml))|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-05-23](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-05-23)|
 |`AXP.OS`|🎁 _F-Droid_ updated to [v1.20.0](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
-|`AXP.OS`|🎁 _AuroraStore_ updated to [v4.5.1](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
+|`AXP.OS`|🎁 _AuroraStore_ updated to [v4.4.4](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG) (sunfish,lynx,fajita,hotdog) and [v4.5.1***](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG) (cheetah,bluejay)|
 |`AXP.OS`|🎁 _AuroraServices_ _**REMOVED**_ as it is now [deprecated](https://gitlab.com/AuroraOSS/AuroraStore/-/issues/967) and will stop working with v4.5.0|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.2.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.2.240913)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v41.0.28-23_84102800](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/41.0.28-23_84102800)|
@@ -33,6 +33,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 > [!IMPORTANT]
 > 💡 check the new documentation regarding reproducible builds [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) 💡
 
+_(***) during our tests we found that v4.5.1 does not display the "anonymous login" option anymore so it has been reset to v4.4.4 for most devices_
 
 ### Patches / Reproducible builds
 
