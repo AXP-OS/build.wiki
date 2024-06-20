@@ -1,3 +1,7 @@
+# :warning:  WIP / UNFINISHED :warning: 
+
+the whole implementation is currently WIP so might change anytime or has issues atm
+
 # About
 
 DivestOS patches kernels and android code in a "kind of" transparent manner. That means you can find all _patch files_ ([^kernel_patches] + [^android_patches]) which will be applied but it is not very easy to follow track these (as you can easily see when going through the massive amount of patches).
@@ -32,12 +36,30 @@ _(*) see the "Final note" topic_
 
 # Usage examples
 
+## Compare/View changes
 
 Whenever the patcher runs a new unique tag in the following format will be created: `YYYY-MM-DD_<device>_a<Android-version>`, e.g. `2024-05-15_j5y17lte_a10`. When selecting the tag on the kernel repo (e.g. [2024-05-15-dos.p444](https://github.com/AXP-OS/android_kernel_samsung_exynos7870/tree/2024-05-15-dos.p444)) you will see all changes up to this tag. 
 
  While AXP.OS uses the main branch during its OS builds you can easily identify the used tag by its date to review the changes or create a reproducible build.
 
  Last but not least you can also compare changes between patch tags now, e.g. https://github.com/AXP-OS/android_kernel_samsung_exynos7870/compare/2024-05-15-dos.p443..2024-05-24-dos.p456 .
+
+## Setup for a reproducible build
+
+1. setup your build environment: https://github.com/AXP-OS/build/wiki/build
+2. enable the reproducible manifest:
+```
+cd .repo/local_manifests
+git checkout <REPLACE-WITH_TAG-NAME>
+
+mv axp_cicd.xml.repr axp_cicd.xml
+repo sync
+```
+3. ensure you set these ansible variables (e.g. in the Semaphore environment) so the local manifest change does not get overwritten:
+   - `clean_basic: False`
+   - `clean_out: False`
+   - `reset_git: False`
+4. start the Semaphore task to create the build for that specific tag
 
 # Final note
 
