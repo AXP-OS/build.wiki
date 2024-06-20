@@ -48,7 +48,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |OnePlus 6T (fajita)||
 |OnePlus 7T (hotdogb)||
 |OnePlus 7T pro (hotdog)||
-|Samsung J5 Pro (j5y17lte)||
+|Samsung J5 Pro (j5y17lte)|[2024-06-20_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-06-20_j5y17lte_a10)|
 
 ## 2024 - May
 
