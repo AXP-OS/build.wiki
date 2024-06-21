@@ -39,18 +39,18 @@ _(***) if you cannot see the "anonymous login" option clear the app storage (not
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
-|Device|Manifest|
-|-|-|
-|Google Pixel 4a (sunfish)||
-|Google Pixel 6a (bluejay)|N/A _(full reproducible support with next update)_|
-|Google Pixel 7a (lynx)|99%* covered in [2024-06-20_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-06-20_lynx_a13)|
-|Google Pixel 7 pro (cheetah)|major parts covered in [2024-06-17_cheetah](https://github.com/AXP-OS/manifest/blob/2024-06-17_cheetah/axp_cicd.xml.repr) _(full reproducible support with next update)_|
-|OnePlus 6T (fajita)||
-|OnePlus 7T (hotdogb)||
-|OnePlus 7T pro (hotdog)||
-|Samsung J5 Pro (j5y17lte)|99%* covered in [2024-06-20_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-06-20_j5y17lte_a10)|
+|Device|Manifest|State|
+|-|-|-|
+|Google Pixel 4a (sunfish)|||
+|Google Pixel 6a (bluejay)|N/A|planned for next update|
+|Google Pixel 7a (lynx)|[2024-06-20_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-06-20_lynx_a13)|99%* covered|
+|Google Pixel 7 pro (cheetah)|[2024-06-17_cheetah](https://github.com/AXP-OS/manifest/blob/2024-06-17_cheetah/axp_cicd.xml.repr)|major parts covered only|
+|OnePlus 6T (fajita)|||
+|OnePlus 7T (hotdogb)|||
+|OnePlus 7T pro (hotdog)|||
+|Samsung J5 Pro (j5y17lte)|[2024-06-20_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-06-20_j5y17lte_a10)|99%* covered|
 
-_(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic_
+_(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic. Full reproducible support with next update first._
 
 ## 2024 - May
 
