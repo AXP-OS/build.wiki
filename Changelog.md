@@ -41,7 +41,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
 |Device|Manifest|State|
 |-|-|-|
-|Google Pixel 4a (sunfish)|||
+|Google Pixel 4a (sunfish)|[2024-06-24_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-06-24_sunfish_a13)|99%* covered|
 |Google Pixel 6a (bluejay)|N/A|planned for next update|
 |Google Pixel 7a (lynx)|[2024-06-20_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-06-20_lynx_a13)|99%* covered|
 |Google Pixel 7 pro (cheetah)|[2024-06-17_cheetah](https://github.com/AXP-OS/manifest/blob/2024-06-17_cheetah/axp_cicd.xml.repr)|major parts covered only|
