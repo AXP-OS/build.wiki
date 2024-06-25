@@ -4,6 +4,15 @@
 - AXP.OS release notifications [Telegram](http://t.me/sfX_ci), [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks)
 - AXP.OS [changelogs](https://github.com/AXP-OS/build/wiki/Changelog)
 
+## Support
+
+- via the device specific thread on XDA developers
+- [Telegram](https://t.me/sfX_Android)
+- [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
+
+**Note:** 
+- no support by PM/DM, see here [why](https://maid.binbash.rocks/support.html)
+
 ## Installation guides
 
 ### Google
@@ -39,15 +48,6 @@
 
 - microG / Push Notifications: [here](Fix-Push-Notifications)
 - Logs: [Guide](Grab-Logs)
-
-## Support
-
-- via the device specific thread on XDA developers
-- [Telegram](https://t.me/sfX_Android)
-- [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
-
-**Note:** 
-- no support by PM/DM, see here [why](https://maid.binbash.rocks/support.html)
 
 # For developers / builders
 
