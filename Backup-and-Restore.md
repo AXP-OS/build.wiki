@@ -8,6 +8,8 @@ You can backup your "normal" profile but SeedVault supports working profiles as 
 
 Please note that SeedVault will not backup **all** app's **_data_**. An app developer can decide if its app data is allowed to be included in a backup or not. This is nothing we can change! Request allowing data backup by the App dev.. or proceed with this guide and overcome these limitations by using a 2-step method.
 
+SeedVault might overcome these limitations with Android14 as they recently added an "hack" to backup even those apps data which usually deny doing so (see [here](https://github.com/seedvault-app/seedvault/pull/562)).
+
 # Backup
 
 ## Easy method (fast)
