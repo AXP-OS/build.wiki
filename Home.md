@@ -1,8 +1,8 @@
 # For users
 
 - AXP.OS [features](https://github.com/AXP-OS/build/wiki/Features)
-- AXP.OS release notifications [Telegram](http://t.me/sfX_ci), [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks)
 - AXP.OS [changelogs](https://github.com/AXP-OS/build/wiki/Changelog)
+- **Stay informed!** -> AXP.OS release notifications [Telegram](http://t.me/sfX_ci), [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks)
 
 ## Support
 
