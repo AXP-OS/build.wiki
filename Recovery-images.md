@@ -8,7 +8,7 @@ The recommended way to install AXP.OS when you come from any OS including STOCK 
 
 That being said there is one **exception** to this rule: If there is a factory image available (e.g. any Google Pixel device) it is recommended to flash via _**fastboot**_ (see the installation guide for your device!).
 
-- Official recovery builds:
+- Official AXP.OS recovery builds:
    - [Samsung J5 2017](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
    - [OnePlus 7T](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
 
@@ -20,8 +20,10 @@ That being said there is one **exception** to this rule: If there is a factory i
 
 Sometimes it is required to boot into a more advanced recovery and while not supported you can check my own TWRP builds or the latest official ones:
 
-- Official builds: [TeamWin Website](https://twrp.me/Devices/)
-- My own: [TWRP builds](https://leech.binbash.rocks:8008/TWRP/)
+- Official builds: [TeamWin Website](https://twrp.me/Devices/) (older but well official)
+    - Oneplus 7T [(hotdogb)](https://twrp.me/oneplus/oneplus7t.html)
+    - Oneplus 7T pro [(hotdog)](https://twrp.me/oneplus/oneplus7tpro.html)
+- My own: [TWRP builds](https://leech.binbash.rocks:8008/TWRP/) (often newer, more bugfixes but unofficial)
     - Oneplus 6T known issues + [source](https://github.com/AXP-OS/android_device_oneplus_fajita/blob/twrp-a12)
     - Oneplus 7T pro known issues + [source](https://github.com/AXP-OS/android_device_oneplus_hotdog/tree/twrp-a12)
     - Samsung J5 2017 known issues + [source](https://github.com/AXP-OS/device_samsung_j5y17lte/tree/android-10.0_twrp)
