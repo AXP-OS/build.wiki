@@ -8,9 +8,8 @@ The recommended way to install AXP.OS when you come from any OS including STOCK 
 
 That being said there is one **exception** to this rule: If there is a factory image available (e.g. any Google Pixel device) it is recommended to flash via _**fastboot**_ (see the installation guide for your device!).
 
-- Official AXP.OS recovery builds:
-   - OnePlus 7T [(download)](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
-   - Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
+- OnePlus 7T [(download)](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
+- Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
 
 ### TWRP
 
