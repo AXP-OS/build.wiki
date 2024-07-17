@@ -12,7 +12,7 @@ If you are unsure about what firmware you have it never hurts to flash it twice.
 1. **a PC** to push AXP.OS to recovery (OTA is supported once installed)
 1. an unlocked bootloader (not part of this guide! use www.google.com to find instructions)
 
-## New to AXP.OS but not on latest vendor firmware (or unsure)
+## New to AXP.OS
 
 When you are not sure or it is the very first time flashing AXP.OS:
 
@@ -20,12 +20,6 @@ When you are not sure or it is the very first time flashing AXP.OS:
 1. reboot into recovery again
 1. start sideload and flash AXP.OS again (`adb sideload AXP.OS.zip`)
 1. boot into system / AXP.OS
-
-## New to AXP.OS but latest vendor firmware
-
-When you are 100% sure that you're on the latest supported firmware and never flashed AXP.OS before:
-
- - use your recovery as usual to flash AXP.OS (once) and you're done
 
 ## AXP.OS already installed / Upgrade AXP.OS
 
