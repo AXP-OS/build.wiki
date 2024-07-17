@@ -14,7 +14,7 @@ Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp
 |-|-|
 |`ASB patch level`|🪩 [2024-07-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-07)|
-|`AXP.OS`|💡 removed OnePlus 7T (hotdogb) from the changelog as there was [no feedback](https://github.com/AXP-OS/issue-tracker/issues/10) since months|
+|`AXP.OS`|💡 removed OnePlus 7T (hotdogb) request as there was [no feedback](https://github.com/AXP-OS/issue-tracker/issues/10) since months|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-07-15](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-07-15)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v41.8.14-23_84181400](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/41.8.14-23_84181400)|
 
