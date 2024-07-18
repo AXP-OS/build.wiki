@@ -27,7 +27,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |Google Pixel 4a (sunfish)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a13)|99%* covered|
 |Google Pixel 6a (bluejay)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a13)|99%* covered|
 |Google Pixel 7a (lynx)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a13)|99%* covered|
-|Google Pixel 7 pro (cheetah)|[WIP-2024-07-17_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-17_cheetah_a13)|99%* covered|
+|Google Pixel 7 pro (cheetah)|[WIP-2024-07-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_cheetah_a13)|99%* covered|
 |OnePlus 6T (fajita)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a13)|99%* covered|
 |OnePlus 7T pro (hotdog)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a13)|99%* covered|
 |Samsung J5 Pro (j5y17lte)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a10)|99%* covered|
