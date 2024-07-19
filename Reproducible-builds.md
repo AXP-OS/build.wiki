@@ -128,6 +128,7 @@ as all this is quite new and has a tons of dependencies it might be not 100% fin
 Current known issues:
 - **marked with `90%`**: missing [scripted DOS patches](https://github.com/sfX-android/automation_scripts/blob/1bc1c14868d7ac63562ac0fc7c16d3df434ffd6c/roles/axp/common/tasks/git_push.yml#L30-L34) `device/<vendor>/<model>` (fixed already, should cover all devices with August update)
 - **all devices**: missing `vendor/divested` (reason: this is not a repo on its own but created by DivestOS during the patch process)
+- **all devices**: missing info about the link between `vendor/firmware/CarrierSettings/` and `vendor/divested-carriersettings` (they get copied by the automation process to the final location)
 - **all devices**: missing `vendor/google/XXX` (reason: still investigating a good way to solve, will likely be pushed to code.binbash.rocks to avoid DMCA shit)
 - **all devices**: all kernel repos will be redundantly re-uploaded for every tag (reason: there is no filter yet). thats why you see a oneplus kernel with a sunfish tag etc. this is more cosmetic but must be fixed
 
