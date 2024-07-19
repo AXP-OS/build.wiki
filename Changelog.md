@@ -26,11 +26,11 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |Device|Manifest|State|
 |-|-|-|
 |Google Pixel 4a (sunfish)|[WIP-2024-07-19_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-07-19_sunfish_a13)|99%* covered|
-|Google Pixel 6a (bluejay)|[2024-07-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_bluejay_a13)|99%* covered|
-|Google Pixel 7a (lynx)|[2024-07-18_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_lynx_a13)|99%* covered|
-|Google Pixel 7 pro (cheetah)|[2024-07-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_cheetah_a13)|99%* covered|
-|OnePlus 6T (fajita)|[2024-07-19_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-07-19_fajita_a13)|99%* covered|
-|OnePlus 7T pro (hotdog)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a13)|99%* covered|
+|Google Pixel 6a (bluejay)|[2024-07-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_bluejay_a13)|90%* covered|
+|Google Pixel 7a (lynx)|[2024-07-18_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_lynx_a13)|90%* covered|
+|Google Pixel 7 pro (cheetah)|[2024-07-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_cheetah_a13)|90%* covered|
+|OnePlus 6T (fajita)|[2024-07-19_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-07-19_fajita_a13)|90%* covered|
+|OnePlus 7T pro (hotdog)|[2024-07-19_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-07-19_hotdog_a13)|90%* covered|
 |Samsung J5 Pro (j5y17lte)|[WIP](https://github.com/AXP-OS/manifest/blob/2024-07-17_WIP_a10)|99%* covered|
 
 _(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic. Full reproducible support coming soon._
