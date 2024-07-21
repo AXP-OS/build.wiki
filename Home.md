@@ -46,7 +46,7 @@
 
 ## Troubleshooting
 
-- microG / Push Notifications: [here](Fix-Push-Notifications)
+- microG / Push Notifications: [here](Possible-fixes-for-stubborn-apps)
 - Logs: [Guide](Grab-Logs)
 
 # For developers / builders
