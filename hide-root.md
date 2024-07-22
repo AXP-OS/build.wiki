@@ -1,10 +1,10 @@
 # About
 
-Some applications have very strict requirements before they will work. This affects mostly **_banking_** apps but also some _**company**_ apps etc.
+Some applications have very strict requirements before they will work. This affects mostly **_banking_** apps but also some _**company**_ apps or apps from your government, etc.
 
 The main culprit here is to follow the topics here briefly, really. step by step. If you miss a single step all will fail and of course there is no guarantee it works for all apps - while it does for many.
 
-Such an app causing issues because of device checks are named "_trouble-app_" in the next topics.
+Such an app causing issues because of device checks is named "_trouble-app_" in the next topics.
 
 ### Background
 
