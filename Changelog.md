@@ -1,7 +1,6 @@
 # About
 
-This lists the **most notable** changes in AXP.OS since January 2024.<br/>
-Older changes can be reviewed [here](https://github.com/AXP-OS/build/commits/axp/) and [here](https://divestos.org/pages/news).
+This lists the **most notable** changes in AXP.OS <br/>
 
 - 🪩 = OS change
 - 🎁 = app update/change
