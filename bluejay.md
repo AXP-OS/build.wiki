@@ -1,5 +1,11 @@
 # Installation guide: Google Pixel 6a
 
+## Support level
+
+verified & tested: **by the AXP team**
+
+Read here about the details/impacts: [click](support-levels)
+
 ## Firmware
 
 AXP.OS for the Google Pixel 6a includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
