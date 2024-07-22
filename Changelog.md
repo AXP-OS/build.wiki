@@ -19,6 +19,10 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🪩 added missing upgrade Magisk hint for older devices (Android 10 and lower)|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-07-15](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-07-15)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v41.8.14-23_84181400](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/41.8.14-23_84181400)|
+|`AXP.OS`|✨ WIP: Google Pixel 6 - oriole (community [request](https://github.com/AXP-OS/issue-tracker/issues/12))|
+|`AXP.OS`|✨ WIP: Sony xz2 compact - apollo (community [request](https://github.com/AXP-OS/issue-tracker/issues/13))|
+|`AXP.OS`|✨ WIP: LG G4 - h815 ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
+
 
 ### Patches / Reproducible builds
 
@@ -56,7 +60,7 @@ _(*) please read the known issues in the [Final note](https://github.com/AXP-OS/
 |`AXP.OS`|💡 AXP.OS _changelog_ added (this page) and set in Updater and release info|
 |`AXP.OS`|💡 All _kernels_ have been forked for [reproducible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds) and showing patching results via git|
 |`AXP.OS`|💡 Any _origin repository_ (LOS/AOSP) which has been patched got forked for [reproducible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds) and showing patching results via git|
-|`AXP.OS`|✨ device added: [lynx](https://github.com/AXP-OS/build/wiki/lynx)|
+|`AXP.OS`|✨ device added: Google Pixel 7a ([lynx](https://github.com/AXP-OS/build/wiki/lynx))|
 
 > [!IMPORTANT]
 > 💡 check the new documentation regarding reproducible builds [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) 💡
@@ -92,7 +96,7 @@ postponed due to heavy internal restructuring
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-04)|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-04-18](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-04-18) and added to supported devices|
 |`AXP.OS`|🎁 _AuroraStore_ updated to [v4.4.3](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
-|`AXP.OS`|✨ devices added: [bluejay](https://github.com/AXP-OS/build/wiki/bluejay), [cheetah](https://github.com/AXP-OS/build/wiki/cheetah)|
+|`AXP.OS`|✨ devices added: Google Pixel 6a ([bluejay](https://github.com/AXP-OS/build/wiki/bluejay)), Google Pixel 7 pro ([cheetah](https://github.com/AXP-OS/build/wiki/cheetah))|
 
 ## 2024 - March
 
@@ -115,7 +119,7 @@ postponed due to heavy internal restructuring
 |-|-|
 |`ASB patch level`|🪩 [2024-01-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-01)|
-|`AXP.OS`|✨ device added: [sunfish](https://github.com/AXP-OS/build/wiki/sunfish)|
+|`AXP.OS`|✨ device added: Google Pixel 4a ([sunfish](https://github.com/AXP-OS/build/wiki/sunfish))|
 
 ## 2023
 
