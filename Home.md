@@ -18,6 +18,7 @@
 ### Google
 
 - [Google Pixel 4a](sunfish)
+- [Google Pixel 6](oriole)
 - [Google Pixel 6a](bluejay)
 - [Google Pixel 7a](lynx)
 - [Google Pixel 7 Pro](cheetah)
