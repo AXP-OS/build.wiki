@@ -1,6 +1,6 @@
 # About
 
-AXP.OS will update the Play Store during its regular OS builds but if you do not want to wait you can update the play store manually as well.
+AXP.OS will ship the latest (stable) Play Store during its regular OS builds but if you do not want to wait you can update the play store manually as well.
 
 ## download & install prebuilts
  
@@ -10,7 +10,7 @@ AXP.OS will update the Play Store during its regular OS builds but if you do not
 - install it via e.g. `adb install Phonesky_AXP-OS-signed.apk`
 - verify the version via `App info`
 
-note: you can install only the `-signed` variants as these are signed with the AXP.OS key. any other Play Store (e.g. downloaded elsewhere) will be rejected and not installed.
+note: you can install only the `-signed` variants on AXP.OS as these are signed with the AXP.OS key. any other Play Store (e.g. downloaded elsewhere) will be rejected and can't be installed on AXP.OS. If you want to use this Play Store version on any other OS you are in general free to use the signed or unsigned variant - while it is strongly recommended using the signed one.
 
 ## _building_ Play Store
 
@@ -18,11 +18,31 @@ This is for OS builders/developers only and shows the simple process of providin
 
 ### Requirements
 
-See https://github.com/AXP-OS/microg-phonesky-iap-support/blob/axp/README.md
+See https://github.com/AXP-OS/packages_apps_phonesky/blob/axp/README.md
 
-### Process
+### Automatic (CI/CD)
 
-1. grab the patcher repo: `git clone https://github.com/AXP-OS/microg-phonesky-iap-support phonesky`
+New builds will be created when there is a new version available. The check for this happens once per week.
+
+The implementation is [here](https://github.com/AXP-OS/packages_apps_phonesky/blob/axp/.github/workflows/main.yml) and will basically:
+
+1. download latest play store APK
+1. patch the play store
+1. sign the resulting APK
+1. commit the differences to the main repo
+1. scan the resulting (signed + unsigned) APKs by VirusTotal
+1. create a pre-release including the VirusTotal link results
+
+Additional manual tasks:
+
+Once in a while the AXP.OS Team will take one of these pre-releases and tests them. 
+If that wents fine a pre-release will be set as a regular release.
+
+### Manual process (legacy)
+
+this is left here for historical reasons since the CI/CD approach was fully working
+
+1. grab the patcher repo: `git clone https://github.com/AXP-OS/packages_apps_phonesky/ phonesky`
 1. Get the latest Google Play Store release from a trustworthy source. Ensure it is:
     - `Android 5+` and
     - `universal`
@@ -34,10 +54,10 @@ See https://github.com/AXP-OS/microg-phonesky-iap-support/blob/axp/README.md
     - tap through settings
     - check if you can update an app
     - check if you can install an app
-1. If all checks went fine upload the created `_zipaligned` APK as a new release to https://github.com/AXP-OS/microg-phonesky-iap-support/releases
+1. If all checks went fine upload the created `_zipaligned` APK as a new release to https://github.com/AXP-OS/packages_apps_phonesky/releases
     - add the virustotal result link from step 3 to the release page
     - scan the patched Phonesky APK with [virustotal.com](https://www.virustotal.com/) and add that result link to the release page, too
-    - add and commit the patch diff to the microg-phonesky-iap-support repo 
+    - add and commit the patch diff to the [phonesky repo](https://github.com/AXP-OS/packages_apps_phonesky/)
 1. Add the release version in [extendrom](https://github.com/sfX-android/android_vendor_extendrom/blob/main/repo/packages.txt) 
 
 ### Troubleshooting
