@@ -4,7 +4,7 @@ Some applications have very strict requirements before they will work. This affe
 
 The main culprit here is to follow the topics here briefly, really. step by step. If you miss a single step all will fail and of course there is no guarantee it works for all apps - while it does for many.
 
-Such an app causing issues because of device checks is named "_trouble-app_" in the next topics.
+Note: such an app causing issues because of device checks is named "_trouble-app_" in the next topics.
 
 ### Background
 
