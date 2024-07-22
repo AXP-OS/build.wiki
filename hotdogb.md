@@ -7,6 +7,16 @@ Ensure you have a backup of all your data and proceed only if you are aware of t
 
 If you would like to help getting this stable soon then report any issues found in the [support chan](https://github.com/AXP-OS/build/wiki#support).
 
+## Support level
+
+This device is **community supported**. 
+
+That means:
+- AXP.OS was successfully build on the AXP infrastructure and its build systems
+- AXP.OS apps and the OS are properly signed with AXP keys and can therefore be verified as with regular AXP builds
+- the AXP.OS team cannot test or verify functionality of the OS, apps or any promoted features
+- the whole state (including bootloader lock where applicable) is based on user reports
+- limited support might apply as there is no way to re-produce issues (bug reports can still be opened though)
 
 ## Firmware
 
