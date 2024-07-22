@@ -38,3 +38,9 @@ Ensure you have the following activated in microG settings:
 - Allow apps to find accounts (will fix Whatsapp and others apps cannot find the google account)
 
 If you still get this message also check the next topic here: [Possible fixes for stubborn apps](https://github.com/AXP-OS/build/wiki/Possible-fixes-for-stubborn-apps) topic.
+
+## will my Banking / strict app work with AXP.OS?
+
+It depends. Many apps will check for a custom OS and/or root and so might fail to start. 
+
+If that happens there are 2 options you can try to make them work, read about them [here](hide-root)
