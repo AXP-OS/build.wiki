@@ -1,5 +1,11 @@
 # Installation guide: Samsung J5 - 2017 (j5y17lte)
 
+## Support level
+
+verified & tested: **by the AXP team**
+
+Read here about the details/impacts: [click](support-levels)
+
 ## Firmware
 
 AXP.OS for the Samsung J5 does **not** include any firmware so you need to **manually upgrade** as described . Skipping this step might result in unexpected behavior and problems later on.
