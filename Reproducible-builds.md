@@ -126,11 +126,11 @@ time .repo/manifests/build_lynx_a13_axp.sh
 as all this is quite new and has a tons of dependencies it might be not 100% finished at the time of writing and if you encounter any issues when creating a reproducible build let us know please!
 
 Current known issues:
-- **marked with `90%`**: missing [scripted DOS patches](https://github.com/sfX-android/automation_scripts/blob/1bc1c14868d7ac63562ac0fc7c16d3df434ffd6c/roles/axp/common/tasks/git_push.yml#L30-L34) `device/<vendor>/<model>` (fixed already, should cover all devices with August update)
-- **all devices**: missing `vendor/divested` (reason: this is not a repo on its own but created by DivestOS during the patch process)
-- **all devices**: missing info about the link between `vendor/firmware/CarrierSettings/` and `vendor/divested-carriersettings` (they get copied by the automation process to the final location)
-- **all devices**: missing `vendor/google/XXX` (reason: still investigating a good way to solve, will likely be pushed to code.binbash.rocks to avoid DMCA shit)
-- **all devices**: all kernel repos will be redundantly re-uploaded for every tag (reason: there is no filter yet). thats why you see a oneplus kernel with a sunfish tag etc. this is more cosmetic but must be fixed
+- **marked with `90%`**: missing [scripted DOS patches](https://github.com/sfX-android/automation_scripts/blob/1bc1c14868d7ac63562ac0fc7c16d3df434ffd6c/roles/axp/common/tasks/git_push.yml#L30-L34) `device/<vendor>/<model>` (reason: scripted changes were simply not covered before. newer releases will cover these)
+- **marked with `90%`**: missing `vendor/<vendor>/XXX` (reason: there was no proper handling before. newer releases will push to [axp.os-private](https://code.binbash.rocks:8443/AXP.OS))
+- **marked with `90%`**: all kernel+device repos will be redundantly re-pushed for every tag for every device (reason: there was no git push filter before. newer releases will push only their own kernel and device repos)
+- **marked with `99%`**: missing `vendor/divested` (reason: this is not a repo on its own but created by DivestOS during the patch process)
+- **marked with `99%`**: missing info about the link between `vendor/firmware/CarrierSettings/` and `vendor/divested-carriersettings` (they get copied by the automation process to the final location)
 
 [^scripts]: https://github.com/Divested-Mobile/DivestOS-Build/tree/master/Scripts/LineageOS-20.0/CVE_Patchers
 [^kernel_patches]: https://gitlab.com/divested-mobile/kernel_patches
