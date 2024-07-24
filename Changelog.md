@@ -36,7 +36,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |Google Pixel 7 pro (cheetah)|[2024-07-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-07-18_cheetah_a13)|90%* covered|
 |OnePlus 6T (fajita)|[2024-07-19_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-07-19_fajita_a13)|90%* covered|
 |OnePlus 7T pro (hotdog)|[2024-07-19_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-07-19_hotdog_a13)|90%* covered|
-|Samsung J5 Pro (j5y17lte)|[2024-07-22_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-07-22_j5y17lte_a10)|99%* covered|
+|Samsung J5 Pro (j5y17lte)|[2024-07-22_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-07-22_j5y17lte_a10)|90%* covered|
 
 _(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic. Full reproducible support coming soon._
 
