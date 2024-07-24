@@ -41,11 +41,14 @@ This fingerprint is unique for each device AXP.OS build for but won't change dur
 Here are both ones for *bluejay*:
 
 ~~~
-BOOTLOADER minimal ID                                                                                                                                                                                                
-        TBD                                                                                                                                                                                                     
-                                                                                                                                                                                                                     
-BOOTLOADER full ID:                                                                                                                                                                                                  
-        TBD
+BOOTLOADER minimal ID                                                                                                                                                                                                                                                                          
+        79FECCD3                                                                                                                                                                                                                                                                               
+                                                                                                                                                                                                                                                                                               
+BOOTLOADER full ID:                                                                                                                                                                                                                                                                            
+        79FECCD3369768D4                                                                                                                                                                                                                                                                       
+        F3022E3750232668                                                                                                                                                                                                                                                                       
+        D64B7F43C90C33C6                                                                                                                                                                                                                                                                       
+        5BB74BCA6DE6CD1E
 ~~~
 
 _**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
