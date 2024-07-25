@@ -11,7 +11,7 @@
 - [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
 
 **Note:** 
-- no support by PM/DM, see here [why](https://maid.binbash.rocks/support.html)
+- no support by PM/DM, see here [why](https://dm.binbash.rocks)
 
 ## Installation guides
 
