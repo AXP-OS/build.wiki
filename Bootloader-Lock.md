@@ -70,7 +70,7 @@ The problem: **such low-level recovery tools are not available for all devices!!
 ### :warning: TL;DR: do NOT(!!) disable OEM unlock :warning:
 
 - there is ZERO security or any other benefit in doing so
-- it can turn your device into a paperweight - in an IRREVERSIBLE way*
+- it can even turn your device into a paperweight - i.e in an IRREVERSIBLE way*
 
 *) see topic: _Bricked O_o_
 
