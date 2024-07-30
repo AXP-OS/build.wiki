@@ -57,9 +57,22 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 
 ## OEM unlock option
 
-The above does not mention one additional step: _disabling OEM unlock in developer options_. For a reason. I mean you CAN uncheck that option now that all is running fine **but** you don't get any more security tbh.
+The above does not mention an additional possible step: _disabling OEM unlock in developer options_. For a reason. You _can_ uncheck that option now that all is running fine **but** you don't get any more security win or any other benefit. On the other site deactivating this will close the door to unbrick your device when in trouble!
 
-The reason is if you keep it checked an attacker is able to unlock your device but it WILL format the encryption keys when done. that means no way to access your data anyways. If you want to avoid even that then feel free to uncheck OEM unlock in developer settings as well but then a brick will require low level recovery tools to bring your device back to life.
+If you keep it checked an attacker is able to unlock your device in fastboot - but it WILL _**format the encryption keys + wipe your data**_ when doing so. That means: **there is no way to access your data anyways**. So simply keep it **enabled**, you can sleep well doing so!
+
+If you **_really_** want to avoid even that then uncheck OEM unlock in developer settings as well but then a brick will require _low-level recovery tools_ to bring your device back to life in case of a brick.
+
+The problem: **such low-level recovery tools are not available for all devices!!**
+
+*) also see topic: _Bricked O_o_
+
+### :warning: TL;DR: do NOT(!!) disable OEM unlock :warning:
+
+- there is ZERO security or any other benefit in doing so
+- it can turn your device into a paperweight - in an IRREVERSIBLE way*
+
+*) see topic: _Bricked O_o_
 
 ## Magisk
 
@@ -73,6 +86,8 @@ You can use all standard root functions, magisk hide, zygisk, systemless-hosts-l
 
 Always keep an eye on the above "Checklist" topic! If you change/do something mentioned there you will brick your device with a snap of a finger.
 
+### when OEM unlock is ENABLED (default)
+
 Android does not boot anymore because you flashed a newer version of Magisk or changed something within the protected partitions:
 
 1. boot recovery
@@ -82,3 +97,26 @@ recovery does not load bc you flashed another recovery:
 
 1. wait for the next OTA and it will be fixed automatically
 1. or unlock + flash AXP.OS + re-lock the bootloader again (this will FORMAT the userdata partition!)
+
+Other bricks:
+
+1. boot into fastboot
+1. unlock the bootloader (_**note: this will wipe all your data!**_)
+1. flash AXP.OS again (follow the regular install guide for your device)
+
+### when OEM unlock is DISABLED (you never should do so..)
+
+While it is possible to disable OEM unlock in Android settings it is not recommended. See the above topic: _OEM unlock option_ for details. Also there are situations where you cannot unlock your bootloader even though you have not disabled this option. In both cases read on.
+
+#### A/B device
+
+1. first thing to try: force power off (us the specific key combo, usually power+voldown or volup or take out the battery if removable)
+1. now wait 2 min
+1. now let it bootloop 7 times 
+1. it should switch to the other slot and **_might_** boot (depends on the type of brick)
+1. if that does not work use a low-level recovery tool*
+1. if there is no low-level recovery tool: buy a new phone
+
+depends on what exactly caused the brick. 
+
+*) some devices (e.g. OnePlus, LG, ..) have a so called _EDL/QDL mode_ which can unbrick a device no matter what. actually these are almost impossible to hard-brick. Google Pixels on the other site do **not** have such a mode and so will for sure be gone forever if that happens.
