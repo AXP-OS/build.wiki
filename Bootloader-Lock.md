@@ -86,37 +86,50 @@ You can use all standard root functions, magisk hide, zygisk, systemless-hosts-l
 
 Always keep an eye on the above "Checklist" topic! If you change/do something mentioned there you will brick your device with a snap of a finger.
 
-### when OEM unlock is ENABLED (default)
+### bootloader locked/unlocked & OEM unlock=ON (default)
 
-Android does not boot anymore because you flashed a newer version of Magisk or changed something within the protected partitions:
+Android does not boot anymore (e.g. because you installed a "bad" Magisk module or changed something within the protected partitions):
 
 1. boot recovery
 1. flash the current AXP.OS version (`adb sideload ...`) or a later release and reboot
 
-recovery does not load bc you flashed another recovery:
+Recovery does not load bc you flashed another recovery:
 
 1. wait for the next OTA and it will be fixed automatically
-1. or unlock + flash AXP.OS + re-lock the bootloader again (this will FORMAT the userdata partition!)
+1. or if you do not want to wait:
+    - boot into fastboot
+    - _if bl is locked:_ unlock (_**note: this will wipe all your data!**_) 
+    - flash AXP.OS
+    - _optional/depends on device:_ re-lock the bootloader again
 
-Other bricks:
+Any other bricks:
 
 1. boot into fastboot
-1. unlock the bootloader (_**note: this will wipe all your data!**_)
+1. _if bl is locked:_ unlock the bootloader (_**note: this will wipe all your data!**_)
 1. flash AXP.OS again (follow the regular install guide for your device)
 
-### when OEM unlock is DISABLED (you never should do so..)
+### bootloader locked & OEM unlock=DISABLED
 
 While it is possible to disable OEM unlock in Android settings it is not recommended. See the above topic: _OEM unlock option_ for details. Also there are situations where you cannot unlock your bootloader even though you have not disabled this option. In both cases read on.
+
+#### non-A/B device
+
+1. use a low-level recovery tool* to flash a STOCK image (_be sure to use the same Android version though to make things easier for the next steps and avoid barriers like ARB etc_)
+1. if there is no low-level recovery tool: buy a new phone
 
 #### A/B device
 
 1. first thing to try: force power off (us the specific key combo, usually power+voldown or volup or take out the battery if removable)
 1. now wait 2 min
 1. now let it bootloop 7 times 
-1. it should switch to the other slot and **_might_** boot (depends on the type of brick)
-1. if that does not work use a low-level recovery tool*
+1. it should switch to the other slot and **_might_** boot (depends on what _exactly_ caused the brick)
+1. use a low-level recovery tool* to flash a STOCK image (_be sure to use the same Android version though to make things easier for the next steps and avoid barriers like ARB etc_)
 1. if there is no low-level recovery tool: buy a new phone
 
-depends on what exactly caused the brick. 
+*) _some devices (e.g. OnePlus, LG, ..) have a so called _EDL/QDL mode_ which can unbrick a device no matter what. actually these are almost impossible to hard-brick. Google Pixels on the other site do **not** have such a mode and so will for sure be gone forever if that happens._
 
-*) some devices (e.g. OnePlus, LG, ..) have a so called _EDL/QDL mode_ which can unbrick a device no matter what. actually these are almost impossible to hard-brick. Google Pixels on the other site do **not** have such a mode and so will for sure be gone forever if that happens.
+_Examples for those tools:_
+- bkerler [EDL tool](https://github.com/bkerler/edl)
+- Oneplus MSM tool (e.g. for: [fajita](https://xdaforums.com/t/op6t-latest-10-3-8-collection-of-unbrick-tools.3914746/) or [hotdog](https://xdaforums.com/t/op7tpro-oos-hd01aa-hd01ba-unbrick-tool-to-restore-your-device-to-oxygenos.4002909/))
+- LG QFIL tool (e.g. for: [H815](https://xdaforums.com/t/guide-proper-h815-unbrick-through-qfil-files-included.3709212/))
+- Samsung [Heimdall tool](https://github.com/Benjamin-Dobell/Heimdall) (included in [mAid Linux](https://maid.binbash.rocks/))
