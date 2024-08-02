@@ -33,9 +33,9 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes** (**untested**!)
+Supported: **!! UNKNOWN !!**
 
-Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
+Follow [Bootloader-Lock](Bootloader-Lock) to lock your device (again this is not tested nor known to work at all on this device! you are alone here and doing that on your own risk!)
 
 ### Fingerprint information
 
