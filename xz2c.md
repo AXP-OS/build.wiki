@@ -33,7 +33,32 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **no**
+Supported: **yes** (**untested**!)
+
+Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
+
+### Fingerprint information
+
+On boot you will see a fingerprint or "ID" which ensures the AVB signing key used is trusted.
+<br/>Some devices print a [minimal ID of 8 chars](https://source.android.com/docs/security/features/verifiedboot/boot-flow#locked-devices-with-custom-root-of-trust), while others print the whole digest. For more details and example pictures see [here](https://source.android.com/docs/security/features/verifiedboot/boot-flow).
+
+This fingerprint is unique for each device AXP.OS build for but won't change during updates (without a notice at least).
+
+Here are both ones for your device:
+
+~~~
+BOOTLOADER minimal ID
+        F0C96BB5
+
+BOOTLOADER full ID:
+        F0C96BB5DA92C431
+        9AF4342BD78F42B0
+        A2BEBF994BD522D2
+        4CE56D14469905D7
+~~~
+
+_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
+
 
 ## XDA thread
 
