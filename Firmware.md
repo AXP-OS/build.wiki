@@ -27,7 +27,7 @@ Instructions:
 
 For flashing the firmware you can use e.g. [mAid](https://maid.binbash.rocks/) which has all required tools ready-to-use included.
 
-- Recommended flashing tool: Xperia Flashtool
+- Recommended flashing tool: _Xperia Flashtool_
 - Recommended firmware: **52.1.A.3.49** or later
 
 Unfortunately we do not own that device so we cannot provide a step-by-step guide but you can use the LineageOS wiki as guidance: [here](https://wiki.lineageos.org/devices/xz2c/install/)
