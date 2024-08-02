@@ -25,7 +25,7 @@ This step needs to be done only once.
 
 ### installing AXP.OS
 
-- [Install_non-A/B](Installation-on-Non-A‐B-devices)
+See: [Install_A/B](Installation-on-A‐B-devices)
 
 ## Setup AXP.OS
 
