@@ -17,7 +17,7 @@ Read here about the details/impacts: [click](support-levels)
 
 AXP.OS for the Sony Xperia XZ2 Compact does **not** include any firmware so you need to **manually upgrade** as described . Skipping this step might result in unexpected behavior and problems later on.
 
-- [firmware-guide](https://github.com/AXP-OS/build/wiki/Firmware#sony-xz2c)
+- [firmware-guide](https://github.com/AXP-OS/build/wiki/Firmware#sony-xperia-xz2-compact-xz2c)
 
 This step needs to be done only once.
 
