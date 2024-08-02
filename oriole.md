@@ -27,7 +27,7 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes** (**untested**!)
+Supported: **yes** (reported as working)
 
 Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
 
