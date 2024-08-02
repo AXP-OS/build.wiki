@@ -32,6 +32,7 @@ Main page: [all devices](https://leech.binbash.rocks:8008/TWRP/)
 - Oneplus 6T [(download)](https://leech.binbash.rocks:8008/TWRP/fajita/) known issues + source: [here](https://github.com/AXP-OS/android_device_oneplus_fajita/blob/twrp-a12)
 - Oneplus 7T pro [(download)](https://leech.binbash.rocks:8008/TWRP/hotdog/) known issues + source: [here](https://github.com/AXP-OS/android_device_oneplus_hotdog/tree/twrp-a12)
 - Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/TWRP/j5y17lte/) known issues + source: [here](https://github.com/AXP-OS/device_samsung_j5y17lte/tree/android-10.0_twrp)
+- Sony Xperia XZ2 Compact [(download)](https://www.dhsfileserver.de/ftp/MartinX3/Xperia%20XZ2%20Compact/android_11/twrp/sodp/)
 
 #### Usage (official TWRP or not)
 
