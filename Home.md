@@ -23,7 +23,6 @@
 - [Google Pixel 7a](lynx)
 - [Google Pixel 7 Pro](cheetah)
 
-
 ### OnePlus
 
 - [OnePlus 6T](fajita)
@@ -33,6 +32,10 @@
 ### Samsung
 
 - [Samsung J5 2017](j5y17lte)
+
+### Sony
+
+- [Sony Xperia XZ2 Compact](xz2c)
 
 ## General usage guides
 
