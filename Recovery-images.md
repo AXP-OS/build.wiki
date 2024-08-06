@@ -16,19 +16,21 @@ That being said there is one **exception** to this rule: If there is a factory i
 Sometimes it is required to boot into a more advanced recovery and while not supported you can check my own TWRP builds or the latest official ones:
 
 #### Official TWRP builds
-(often older and well - official)
+_(often older and well - official)_
 
 Main page: [all devices](https://twrp.me/Devices/)
 
+- LG G4 (h815,h815_usu, ...) [(download)](https://twrp.me/lg/lgg4.html)
 - Oneplus 6T [(download)](https://twrp.me/oneplus/oneplus6t.html)
 - Oneplus 7T [(download)](https://twrp.me/oneplus/oneplus7t.html)
 - Oneplus 7T pro [(download)](https://twrp.me/oneplus/oneplus7tpro.html)
 
 #### Unofficial TWRP builds
-(often newer, more features, often more bugfixes - but unofficial)
+_(often newer, more features, often more bugfixes - but unofficial)_
 
 Main page: [all devices](https://leech.binbash.rocks:8008/TWRP/)
 
+- LG G4 (h815,h815_usu, ...) [(download)](https://leech.binbash.rocks:8008/TWRP/g4/) known issues + source: [here](https://xdaforums.com/t/recovery-official-f500-ls991-h81x-us991-vs986-n-o-p-twrp-2020-06-22.3442424/)
 - Oneplus 6T [(download)](https://leech.binbash.rocks:8008/TWRP/fajita/) known issues + source: [here](https://github.com/AXP-OS/android_device_oneplus_fajita/blob/twrp-a12)
 - Oneplus 7T pro [(download)](https://leech.binbash.rocks:8008/TWRP/hotdog/) known issues + source: [here](https://github.com/AXP-OS/android_device_oneplus_hotdog/tree/twrp-a12)
 - Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/TWRP/j5y17lte/) known issues + source: [here](https://github.com/AXP-OS/device_samsung_j5y17lte/tree/android-10.0_twrp)
