@@ -85,6 +85,45 @@ adb pull [DEVICE-BOOT-DEBUG-PATH]/boot_debug/selinux.txt   (don't worry if that 
 ~~~~
 4. share the log(s) you pulled by a paste service (see [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)) or create /attach it to [an issue](https://github.com/AXP-OS/issue-tracker/issues)
 
+# Recovery logs (TWRP)
+
+## minimal (recovery.log)
+
+1. Boot in TWRP and connect an USB cable to your device
+1. Re-produce the issue you have
+1. Menu: Advanced
+1. Menu: Copy Log
+1. Click Home button and go to Menu: Mount
+1. Ensure MTP is enabled (button at the bottom)
+1. Open the file explorer on your PC and go to Sdcard
+1. open the file "recovery.log" in a text editor
+1. share the log (see next topic)
+
+Alternative approach:
+1. Boot in TWRP and connect an USB cable to your device
+1. Re-produce the issue you have
+1. Execute on your PC: `adb pull /tmp/recovery.log`
+1. share the log (see next topic)
+
+## full
+
+1. Boot TWRP and connect an USB cable to your device
+1. Re-produce the issue you have
+1. Then on your PC (requires ADB installed! Check FAQ #3 of this post!!):
+```
+adb shell
+dmesg > /tmp/dmesg.txt
+logcat -d -b all > /tmp/logcat.txt
+cat /proc/last_kmsg > /tmp/kmsg.txt
+exit
+adb pull /tmp/logcat.txt
+adb pull /tmp/kmsg.txt
+adb pull /tmp/recovery.log
+adb pull /tmp/dmesg.txt
+```
+4. Open all logs one by one with a text editor like wordpad or similar and paste
+5. share the log (see next topic)
+
 # Share logs
 
 When sharing logs or longer texts it is recommended a so-called "paste service". This is useful to keep a forum / chat readable for everyone and it dramatically helps a developer to read the log without saving tons of log files on their phones/PC's.
