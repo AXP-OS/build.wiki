@@ -13,6 +13,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |-|-|
 |`ASB patch level`|🪩 [2024-08-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-08)|
+|`AXP.OS`|🪩 [Boot debug](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_BOOT_DEBUG) fixed for devices using `/mnt/vendor/persist`|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-08-18](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-08-18)|
 |`AXP.OS`|✨ Testers needed: Google Pixel 6 - oriole (community [request](https://github.com/AXP-OS/issue-tracker/issues/12))|
 |`AXP.OS`|✨ WIP: Sony xz2 compact - apollo (community [request](https://github.com/AXP-OS/issue-tracker/issues/13))|
