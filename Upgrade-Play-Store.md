@@ -2,7 +2,9 @@
 
 AXP.OS will ship the latest (stable) Play Store during its regular OS builds but if you do not want to wait you can update the play store manually as well.
 
-## Download & install (AXP.OS users)
+# Download & install
+
+## AXP.OS users
  
 - browse to the [Release page](https://github.com/AXP-OS/packages_apps_phonesky/releases)
 - expand "Assets" at the release you want to install
@@ -12,7 +14,7 @@ AXP.OS will ship the latest (stable) Play Store during its regular OS builds but
 
 note: you can install only the `-signed` variants on AXP.OS as these are signed with the AXP.OS key. any other Play Store (e.g. downloaded elsewhere) will be rejected and can't be installed on AXP.OS. 
 
-## Download & install (non-AXP.OS users)
+## non-AXP.OS users
 
 If you want to use this Play Store version on any other OS then AXP.OS you are in general free to use the signed or unsigned variant - while it is strongly recommended using the signed one. 
 
@@ -20,7 +22,12 @@ The process is slightly different then though, please follow the [README](https:
 
 In general that should work fine while it is not tested nor supported by AXP.OS.
 
-## _building_ Play Store
+## disable failing "Update Google Play services" notification
+
+see: [here](https://github.com/AXP-OS/build/wiki/Google-Play-store-notifications)
+
+
+# _building_ Play Store (devs only)
 
 This is for OS builders/developers only and shows the simple process of providing a new Google Play Store release which is compatible (i.e patched) with microG.
 
