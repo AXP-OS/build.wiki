@@ -1,10 +1,10 @@
-# "Update Google Play services" notification
+# Updating "Google Play services"
 
 Google play will try to update the Google Play services which is not possible on a microG enabled device (i.e. AXP.OS or any other OS using microG instead of using the Google implementation).
 
 There is no way to _disable_ these checks other than to deactivate the Play store (or modify the closed source code) whenever not needed but what you can do instead is at least hide the notifications for these failed attempts.
 
-## disable failing "Update Google Play services" notification
+## disable "Update Google Play services" notifications
 
 find the notification in the drop down:
 
