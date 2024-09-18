@@ -10,6 +10,7 @@ That being said there is one **exception** to this rule: If there is a factory i
 
 - OnePlus 7T [(download)](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
 - Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
+- Sony Xperia XZ2 Compact [(download)](https://leech.binbash.rocks:8008/axp/xz2c/recovery/)
 
 ### TWRP
 
