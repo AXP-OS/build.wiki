@@ -131,7 +131,7 @@ Current known issues:
 - **marked with `90%`**: all kernel+device repos will be redundantly re-pushed for every tag for every device (reason: there was no git push filter before. newer releases will push only their own kernel and device repos)
 - **marked with `99%`**: missing `vendor/divested` (reason: this is not a repo on its own but created by DivestOS during the patch process)
 - **marked with `99%`**: missing info about the link between `vendor/firmware/CarrierSettings/` and `vendor/divested-carriersettings` (they get copied by the automation process to the final location)
-- **marked with `99%`**: wrong replacement for `remote=` in the manifest (newer releases will cover this properly)
+- **marked with `99%`**: wrong replacements for `remote=` in the manifest (needs further investigation)
 
 [^scripts]: https://github.com/Divested-Mobile/DivestOS-Build/tree/master/Scripts/LineageOS-20.0/CVE_Patchers
 [^kernel_patches]: https://gitlab.com/divested-mobile/kernel_patches
