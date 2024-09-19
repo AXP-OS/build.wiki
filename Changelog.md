@@ -14,6 +14,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`ASB patch level`|🪩 [2024-09-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-09)|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-09-16](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-09-16)|
+|`AXP.OS`|🎁 _Play Store_ updated to [v42.6.23-23_84262300](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/42.6.23-23_84262300)|
 |`AXP.OS`|✨ Testers needed: Google Pixel 6 - oriole (community [request](https://github.com/AXP-OS/issue-tracker/issues/12))|
 |`AXP.OS`|✨ Testers needed: Sony xz2 compact - apollo (community [request](https://github.com/AXP-OS/issue-tracker/issues/13))|
 |`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
