@@ -7,6 +7,35 @@ This lists the **most notable** changes in AXP.OS <br/>
 - 💡 = general info
 - ✨ = new device
 
+## WIP: 2024 - September
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|🪩 [2024-09-05](https://divestos.org/pages/patch_counts)|
+|`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-09)|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-09-16](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-09-16)|
+|`AXP.OS`|✨ Testers needed: Google Pixel 6 - oriole (community [request](https://github.com/AXP-OS/issue-tracker/issues/12))|
+|`AXP.OS`|✨ Testers needed: Sony xz2 compact - apollo (community [request](https://github.com/AXP-OS/issue-tracker/issues/13))|
+|`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
+|`AXP.OS`|✨ WIP: LG G4 - h815 ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
+
+
+### Patches / Reproducible builds
+
+see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
+
+|Device|Manifest|State|
+|-|-|-|
+|Google Pixel 4a (sunfish)|[2024-08-23_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-08-23_sunfish_a13)|99%* covered|
+|Google Pixel 6a (bluejay)|[2024-08-23_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-08-23_bluejay_a13)|99%* covered|
+|Google Pixel 7a (lynx)|[2024-08-23_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-08-23_lynx_a13)|99%* covered|
+|Google Pixel 7 pro (cheetah)|[2024-08-23_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-08-23_cheetah_a13)|99%* covered|
+|OnePlus 6T (fajita)|[2024-08-26_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-08-26_fajita_a13)|99%* covered|
+|OnePlus 7T pro (hotdog)|[2024-08-26_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-08-26_hotdog_a13)|99%* covered|
+|Samsung J5 Pro (j5y17lte)|[2024-08-24_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-08-24_j5y17lte_a10)|99%* covered|
+
+_(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic. Full reproducible support coming soon._
+
 ## 2024 - August
 
 |Section|Comment|
