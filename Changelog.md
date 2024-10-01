@@ -7,7 +7,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 - 💡 = general info
 - ✨ = new device
 
-## WIP: 2024 - September
+## 2024 - September
 
 |Section|Comment|
 |-|-|
