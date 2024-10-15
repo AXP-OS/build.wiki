@@ -7,6 +7,46 @@ This lists the **most notable** changes in AXP.OS <br/>
 - 💡 = general info
 - ✨ = new device
 
+
+## WIP: 2024 - October
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|🪩 [2024-10-05](https://divestos.org/pages/patch_counts)|
+|`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-10)|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-10-13](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-10-13)|
+|`AXP.OS`|🎁 _Play Store_ updated to [v43.1.19-23_84311900](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.1.19-23_84311900)|
+|`AXP.OS`|🎁 _AuroraStore_ updated to [v4.6.2](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
+|`AXP.OS`|🎁 _F-Droid_ updated to [v1.21.0](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
+|`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.0](https://github.com/topjohnwu/Magisk/releases/tag/v28.0)|
+|`AXP.OS`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
+|`AXP.OS`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
+|`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
+|`AXP.OS`|✨ WIP: LG G4 (h815) ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
+
+> [!IMPORTANT]
+> 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.3.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.3.240913) due to the [location bug](https://github.com/microg/GmsCore/issues/2564)
+
+### Patches / Reproducible builds
+
+see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
+
+|Device|Manifest|State|
+|-|-|-|
+|Google Pixel 4a (sunfish)|[2024-10-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_sunfish_a13)|99%* covered|
+|Google Pixel 6a (bluejay)|[2024-10-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_bluejay_a13)|99%* covered|
+|Google Pixel 7a (lynx)|[2024-10-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_lynx_a13)|99%* covered|
+|Google Pixel 7 pro (cheetah)|[2024-10-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_cheetah_a13)|99%* covered|
+|OnePlus 6T (fajita)|[2024-10-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_fajita_a13)|99%* covered|
+|OnePlus 7T pro (hotdog)|[2024-10-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_hotdog_a13)|99%* covered|
+|OnePlus 7T pro (hotdogb)|[2024-10-WIP_hotdogb_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_hotdogb_a13)|99%* covered|
+|Samsung J5 Pro (j5y17lte)|[2024-10-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_j5y17lte_a10)|99%* covered|
+|Sony XZ2 compact (xz2c)|[2024-10-WIP_xz2c_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_xz2c_a13)|99%* covered|
+
+_(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic. Full reproducible support coming soon._
+
+
+
 ## 2024 - September
 
 |Section|Comment|
