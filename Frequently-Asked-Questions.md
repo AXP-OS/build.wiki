@@ -44,3 +44,10 @@ If you still get this message also check the next topic here: [Possible fixes fo
 It depends. Many apps will check for a custom OS and/or root and so might fail to start. 
 
 If that happens there are 2 options you can try to make them work, read about them [here](hide-root)
+
+## can you recommend any apps?
+
+no but here are some great lists containing FOSS alternative apps:
+
+- https://github.com/tycrek/degoogle (discontinued since Aug 2024, but still a huge list)
+- https://github.com/pluja/awesome-privacy
