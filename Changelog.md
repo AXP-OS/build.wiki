@@ -18,14 +18,15 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.1.19-23_84311900](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.1.19-23_84311900)|
 |`AXP.OS`|🎁 _AuroraStore_ updated to [v4.6.2](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
 |`AXP.OS`|🎁 _F-Droid_ updated to [v1.21.0](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
-|`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.0](https://github.com/topjohnwu/Magisk/releases/tag/v28.0)|
 |`AXP.OS`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`AXP.OS`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 |`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 |`AXP.OS`|✨ WIP: LG G4 (h815) ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
 
 > [!IMPORTANT]
-> 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.3.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.3.240913) due to the [location bug](https://github.com/microg/GmsCore/issues/2564)
+> - 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.3.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.3.240913) due to the [location bug](https://github.com/microg/GmsCore/issues/2564)
+> - 💡 Note: _Magisk_ has NOT been upgraded to [v28.0](https://github.com/topjohnwu/Magisk/releases/tag/v28.0) due to the [stub.apk bug](https://github.com/topjohnwu/Magisk/issues/8474) which requires a new Magisk build
+
 
 ### Patches / Reproducible builds
 
@@ -35,7 +36,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |-|-|-|
 |Google Pixel 4a (sunfish)|[2024-10-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_sunfish_a13)|99%* covered|
 |Google Pixel 6a (bluejay)|[2024-10-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_bluejay_a13)|99%* covered|
-|Google Pixel 7a (lynx)|[2024-10-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_lynx_a13)|99%* covered|
+|Google Pixel 7a (lynx)|[2024-10-21_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-10-21_lynx_a13)|99%* covered|
 |Google Pixel 7 pro (cheetah)|[2024-10-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_cheetah_a13)|99%* covered|
 |OnePlus 6T (fajita)|[2024-10-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_fajita_a13)|99%* covered|
 |OnePlus 7T pro (hotdog)|[2024-10-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-10-WIP_hotdog_a13)|99%* covered|
