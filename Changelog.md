@@ -14,7 +14,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |-|-|
 |`ASB patch level`|🪩 [2024-10-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-10)|
-|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-10-13](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-10-13)|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024-10-20](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024-10-20)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.1.19-23_84311900](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.1.19-23_84311900)|
 |`AXP.OS`|🎁 _AuroraStore_ updated to [v4.6.2](https://gitlab.com/AuroraOSS/AuroraStore/blob/HEAD/CHANGELOG)|
 |`AXP.OS`|🎁 _F-Droid_ updated to [v1.21.0](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
