@@ -10,6 +10,15 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 ## WIP: 2024 - October
 
+💡🥁 **IMPORTANT** 🥁 💡
+
+- Google Pixel 4a (sunfish)
+- Google Pixel 6 (oriole)
+
+will contain a big change regarding the reserved partition size. 
+usually this shouldn't be a problem and you won't see any difference as the dynamic partition handling should just take care of everything. 
+Nevertheless and especially because I cannot **test** builds on these devices ensure you have a full backup of all important data **before** applying the October update!
+
 |Section|Comment|
 |-|-|
 |`ASB patch level`|🪩 [2024-10-05](https://divestos.org/pages/patch_counts)|
