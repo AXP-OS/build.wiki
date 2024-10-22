@@ -15,7 +15,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 - Google Pixel 4a (sunfish)
 - Google Pixel 6 (oriole)
 
-will contain a big change regarding the reserved partition size. 
+will contain a big change regarding the [reserved partition size](https://github.com/AXP-OS/android_device_google_gs101/commit/fe1741650f5635e05726d678ffeca2ad790995fb). 
 usually this shouldn't be a problem and you won't see any difference as the dynamic partition handling should just take care of everything. 
 Nevertheless and especially because I cannot **test** builds on these devices ensure you have a full backup of all important data **before** applying the October update!
 
