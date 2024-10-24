@@ -1,8 +1,6 @@
 # :warning:  WIP / UNFINISHED :warning: 
 
-the whole implementation is currently WIP so might change anytime or has issues atm
-
-Note: while ramping up this big change not all devices will be covered in the June update 
+the whole implementation is currently WIP so might change anytime or has issues atm.
 
 # About
 
