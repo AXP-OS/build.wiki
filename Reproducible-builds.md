@@ -1,6 +1,6 @@
 # :warning:  WIP / UNFINISHED :warning: 
 
-the whole implementation is currently WIP so might change anytime or has issues atm.
+the whole implementation is currently WIP so might change anytime or has issues atm. Likely all remaining issues will be solved with the November 2024 builds though.
 
 # About
 
