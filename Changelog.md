@@ -14,6 +14,8 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`ASB patch level`|🪩 [2024-11-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-11)|
 |`AXP.OS`|🪩 fixed wrong `remote` tags in [reproducible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds)|
+|`AXP.OS`|🪩 added *pseudo* repo [vendor/divested](https://github.com/AXP-OS/vendor_divested) to reflect what the divest scripts do|
+|`AXP.OS`|🪩 added repo [vendor/divested-carriersettings](https://code.binbash.rocks:8443/AXP.OS/vendor_divested-carriersettings) (requires to login) which was handled by Ansible before|
 |`AXP.OS`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 |`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 |`AXP.OS`|✨ WIP: LG G4 (h815) ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
@@ -23,21 +25,27 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 ### Patches / Reproducible builds
 
+> [!IMPORTANT]
+> 💡 This aims to be the first builds which will be **100%** reproducible. All previous releases had some minor issues which got sorted finally.
+>
+> 💡 So starting with the November releases **you will be able to do 100% identical builds on your own** :tada: 
+
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|State|
-|-|-|-|
-|Google Pixel 4a (sunfish)|[2024-11-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_sunfish_a13)|99%* covered|
-|Google Pixel 6a (bluejay)|[2024-11-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_bluejay_a13)|99%* covered|
-|Google Pixel 7a (lynx)|[2024-11-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_lynx_a13)|99%* covered|
-|Google Pixel 7 pro (cheetah)|[2024-11-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_cheetah_a13)|99%* covered|
-|OnePlus 6T (fajita)|[2024-11-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_fajita_a13)|99%* covered|
-|OnePlus 7T pro (hotdog)|[2024-11-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_hotdog_a13)|99%* covered|
-|OnePlus 7T pro (hotdogb)|[2024-11-WIP_hotdogb_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_hotdogb_a13)|99%* covered|
-|Samsung J5 Pro (j5y17lte)|[2024-11-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_j5y17lte_a10)|99%* covered|
-|Sony XZ2 compact (xz2c)|[2024-11-WIP_xz2c_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_xz2c_a13)|99%* covered|
+|Device|Manifest|
+|-|-|
+|Google Pixel 4a (sunfish)|[2024-11-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_sunfish_a13)|
+|Google Pixel 6a (bluejay)|[2024-11-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_bluejay_a13)|
+|Google Pixel 7a (lynx)|[2024-11-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_lynx_a13)|
+|Google Pixel 7 pro (cheetah)|[2024-11-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_cheetah_a13)|
+|OnePlus 6T (fajita)|[2024-11-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_fajita_a13)|
+|OnePlus 7T pro (hotdog)|[2024-11-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_hotdog_a13)|
+|OnePlus 7T pro (hotdogb)|[2024-11-WIP_hotdogb_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_hotdogb_a13)|
+|Samsung J5 Pro (j5y17lte)|[2024-11-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_j5y17lte_a10)|
+|Sony XZ2 compact (xz2c)|[2024-11-WIP_xz2c_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_xz2c_a13)|
 
-_(*) please read the known issues in the [Final note](https://github.com/AXP-OS/build/wiki/Reproducible-builds#final-note) topic. Full reproducible support coming soon._
+
+
 
 
 
