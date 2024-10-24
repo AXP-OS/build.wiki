@@ -14,7 +14,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`ASB patch level`|🪩 [2024-11-05](https://divestos.org/pages/patch_counts)|
 |`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-11)|
 |`AXP.OS`|🪩 fixed wrong `remote` tags in [reproducible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds)|
-|`AXP.OS`|🪩 added *pseudo* repo [vendor/divested](https://github.com/AXP-OS/vendor_divested) to reflect what the divest scripts do|
+|`AXP.OS`|🪩 added *pseudo* repo [vendor/divested](https://code.binbash.rocks:8443/AXP.OS/vendor_divested) (requires to login) to track what the divest scripts do|
 |`AXP.OS`|🪩 added repo [vendor/divested-carriersettings](https://code.binbash.rocks:8443/AXP.OS/vendor_divested-carriersettings) (requires to login) which was handled by Ansible before|
 |`AXP.OS`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 |`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
