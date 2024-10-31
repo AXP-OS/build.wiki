@@ -7,7 +7,14 @@ Main checklist tasks (copy template for the issue tracker):
 ~~~
 ## current implementation state of this device request
 
-_This is a status page for information purposes only and will be updated by the AXP.OS team on an ongoing basis._
+:tada: **Congratulations!**
+Your device request has been accepted after an initial (rough) check. This means that the standard process for introducing this device into AXP.OS will now begin. The following overview shows the current status. Please avoid asking for any ETA's (Estimated Time of Arrival).
+
+_Please note: Even if this does not happen often, it may turn out during this process that a device CANNOT be included after all. This may be for technical reasons, but may also be due to a lack of co-operation on the part of the requester._
+
+**This is a status page for information purposes only and will be updated by the AXP.OS team on an ongoing basis.**
+
+**There is no action required from your site unless you get contacted.**
 
 - [ ] update [AXP.OS manifest](https://github.com/AXP-OS/manifest)
 - [ ] setup [vendor/firmware](https://code.binbash.rocks:8443/AXP.OS/vendor_firmware)
