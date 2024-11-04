@@ -1,6 +1,6 @@
 # :warning:  BETA :warning: 
 
-This device (and the whole page you are currently reading) is currently in beta phase and so **things might not work properly or fail.** In particular this includes the need to reset the device and/or you might **loose any data** during the process.
+This device (and the whole page you are currently reading) is currently in beta phase and so **things might not work properly or completely fail.** In particular this includes the need to reset the device and/or you might **loose any data** during the process.
 
 Ensure you have **a full backup** of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
 
