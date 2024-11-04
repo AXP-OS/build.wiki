@@ -1,4 +1,4 @@
-# :warning:  BETA :warning: 
+# :warning: THIS DEVICE IS BETA :warning: 
 
 This device (and the whole page you are currently reading) is currently in beta phase and so **things might not work properly or completely fail.** In particular this includes the need to reset the device and/or you might **loose any data** during the process.
 
