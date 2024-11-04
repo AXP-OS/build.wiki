@@ -17,7 +17,9 @@ Read here about the details/impacts: [click](support-levels)
 
 AXP.OS for the Samsung S5 does **not** include any firmware so you need to **manually upgrade** as described . Skipping this step might result in unexpected behavior and problems later on.
 
-- [firmware-guide](https://github.com/AXP-OS/build/wiki/Firmware)
+Required firmware/bootloader: Android **6.0.1**
+
+- [firmware-guide](https://github.com/AXP-OS/build/wiki/Firmware#samsung---generic)
 
 This step needs to be done only once.
 
