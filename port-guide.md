@@ -40,12 +40,13 @@ _Please note: Even if this does not happen often, it may turn out during this pr
 copy snippet for :warning: BETA:warning:  wiki entries
 
 ~~~
-# :warning:  BETA :warning: 
+# :warning: THIS DEVICE IS IN BETA :warning: 
 
-This version is currently in beta phase and so things might not work properly.
-Ensure you have a backup of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
+This device (and the whole page you are currently reading) is currently in beta phase and so **things might not work properly or completely fail.** In particular this includes the need to reset the device and/or you might **loose any data** during the process.
 
-If you would like to help getting this stable soon then report any issues found in the [support chan](https://github.com/AXP-OS/build/wiki#support).
+Ensure you have **a full backup** of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
+
+If you would like to help getting this **stable** soon then report any issues found in the [support channel](https://github.com/AXP-OS/build/wiki#support).
 ~~~
 
 
