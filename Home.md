@@ -32,6 +32,7 @@
 ### Samsung
 
 - [Samsung J5 2017](j5y17lte)
+- [Samsung S5](klte)
 
 ### Sony
 
