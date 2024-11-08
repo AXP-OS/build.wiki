@@ -8,7 +8,7 @@ For debugging you need to have adb up and running. If you have trouble with that
 
 1. `adb shell`
 1. `logcat -c -b all` (this will print nothing - it will just clear the log buffer)
-1. now reproduce the issue. when the issue occurres immediately do this:
+1. now reproduce the issue. when the issue occurs immediately do this afterwards
    - `logcat -b all -d -D > /sdcard/Download/logcat.txt`
 1. grab the log:
    - `adb pull /sdcard/Download/logcat.txt`
