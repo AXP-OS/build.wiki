@@ -6,6 +6,7 @@ For debugging you need to have adb up and running. If you have trouble with that
 
 ### specific issue (e.g. app crashes etc)
 
+1. `adb shell`
 1. `logcat -c -b all` (this will print nothing - it will just clear the log buffer)
 1. now reproduce the issue. when the issue occurres immediately do this:
    - `logcat -b all -d -D > /sdcard/Download/logcat.txt`
@@ -16,6 +17,7 @@ For debugging you need to have adb up and running. If you have trouble with that
 
 ### unspecific / general issue
 
+1. `adb shell`
 1. `logcat -b all -d -D > /sdcard/Download/logcat.txt`
 1. grab the log:
    - `adb pull /sdcard/Download/logcat.txt`
@@ -36,6 +38,7 @@ This sets the buffer in your terminal to the max possible which is needed due to
 
 ### specific issue (e.g. app crashes etc)
 
+1. `adb shell`
 1. `logcat -c -b all` (this will print nothing - it will just clear the log buffer)
 1. now reproduce the issue. when the issue occurres immediately do this:
    - `logcat -b all -d -D`
@@ -45,6 +48,7 @@ This sets the buffer in your terminal to the max possible which is needed due to
 
 ### unspecific / general issue
 
+1. `adb shell`
 1. `logcat -b all -d -D`
 1. grab the log by copying the whole console output (yea u might need to scroll a lot up...)
 1. upload the log, see topic [Share logs](https://github.com/AXP-OS/build/wiki/Grab-Logs#Share-logs)
