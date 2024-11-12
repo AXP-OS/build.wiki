@@ -6,6 +6,11 @@ verified & tested: **by the AXP community**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues
+
+- DivestOS: [sunfish](https://divestos.org/pages/broken#sunfish) | [general](https://divestos.org/pages/broken)
+- AXP.OS: N/A
+
 ## Firmware
 
 AXP.OS for the Google Pixel 4a includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
