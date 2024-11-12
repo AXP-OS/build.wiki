@@ -9,7 +9,7 @@ Read here about the details/impacts: [click](support-levels)
 ### Known issues
 
 - DivestOS: [fajita](https://divestos.org/pages/broken#op6-common) | [general](https://divestos.org/pages/broken)
-- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues)
+- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
 
 ## Firmware
 
