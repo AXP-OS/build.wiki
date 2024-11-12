@@ -13,6 +13,11 @@ verified & tested: **by the AXP community**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues
+
+- DivestOS: [xz2c](https://divestos.org/pages/broken#xz2c) | [general](https://divestos.org/pages/broken)
+- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
+
 ## Firmware
 
 AXP.OS for the Sony Xperia XZ2 Compact does **not** include any firmware so you need to **manually upgrade** as described . Skipping this step might result in unexpected behavior and problems later on.
