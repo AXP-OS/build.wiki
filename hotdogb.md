@@ -13,6 +13,11 @@ verified & tested: **by the AXP community**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues
+
+- DivestOS: [hotdogb](https://divestos.org/pages/broken#op7-common) | [general](https://divestos.org/pages/broken)
+- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
+
 ## Firmware
 
 AXP.OS for this device includes latest bootloader and modem firmware so there is no need to do anything but flashing AXP.OS.
