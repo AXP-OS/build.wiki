@@ -6,6 +6,11 @@ verified & tested: **by the AXP team**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues
+
+- DivestOS: [cheetah](https://divestos.org/pages/broken#cheetah) | [general](https://divestos.org/pages/broken)
+- AXP.OS: N/A
+
 ## Firmware
 
 AXP.OS for the Google Pixel 7 Pro includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
