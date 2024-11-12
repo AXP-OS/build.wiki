@@ -13,6 +13,11 @@ verified & tested: **by the AXP community**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues
+
+- DivestOS: [oriole](https://divestos.org/pages/broken#oriole) | [general](https://divestos.org/pages/broken)
+- AXP.OS: N/A
+
 ## Firmware
 
 AXP.OS for the Google Pixel 6 includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
