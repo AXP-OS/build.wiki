@@ -19,6 +19,7 @@ Read here about the details/impacts: [click](support-levels)
 - DivestOS: [here](https://divestos.org/pages/broken#klte)
 - AXP.OS:
     - no Wireguard kernel support (kernel is too old)
+    - [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
 
 ## Firmware
 
