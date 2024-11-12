@@ -6,6 +6,11 @@ verified & tested: **by the AXP team**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues
+
+- DivestOS: [fajita](https://divestos.org/pages/broken#fajita) | [general](https://divestos.org/pages/broken)
+- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues)
+
 ## Firmware
 
 AXP.OS for the OnePlus 6T includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
