@@ -14,6 +14,12 @@ verified & tested: **by the AXP community**
 
 Read here about the details/impacts: [click](support-levels)
 
+### Known issues for this device
+
+- DivestOS: [here](https://divestos.org/pages/broken#klte)
+- AXP.OS:
+    - no Wireguard kernel support (kernel is too old)
+
 ## Firmware
 
 AXP.OS for the Samsung S5 does **not** include any firmware so you need to **manually upgrade** as described . Skipping this step might result in unexpected behavior and problems later on.
