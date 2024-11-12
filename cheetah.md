@@ -9,7 +9,7 @@ Read here about the details/impacts: [click](support-levels)
 ### Known issues
 
 - DivestOS: [cheetah](https://divestos.org/pages/broken#cheetah) | [general](https://divestos.org/pages/broken)
-- AXP.OS: N/A
+- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
 
 ## Firmware
 
