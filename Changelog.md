@@ -23,6 +23,11 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 |`AXP.OS`|✨ WIP: LG G4 (h815) ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
 
+> [!IMPORTANT]
+> - 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913) as its release happened just now and we need further testings if the [location bug](https://github.com/microg/GmsCore/issues/2564) is really fixed
+> - 💡 Note: _Magisk_ has NOT been upgraded to [v28.0](https://github.com/topjohnwu/Magisk/releases/tag/v28.0) due to the [stub.apk bug](https://github.com/topjohnwu/Magisk/issues/8474) which requires a new Magisk build
+
+
 ### Patches / Reproducible builds
 
 > [!IMPORTANT]
