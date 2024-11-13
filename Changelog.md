@@ -36,8 +36,8 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |-|-|
 |Google Pixel 4a (sunfish)|[2024-11-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_sunfish_a13)|
 |Google Pixel 6a (bluejay)|[2024-11-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_bluejay_a13)|
-|Google Pixel 7a (lynx)|[2024-11-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_lynx_a13)|
-|Google Pixel 7 pro (cheetah)|[2024-11-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_cheetah_a13)|
+|Google Pixel 7a (lynx)|[2024-11-13_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-11-13_lynx_a13)|
+|Google Pixel 7 pro (cheetah)|[2024-11-13_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-11-13_cheetah_a13)|
 |OnePlus 6T (fajita)|[2024-11-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_fajita_a13)|
 |OnePlus 7T pro (hotdog)|[2024-11-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_hotdog_a13)|
 |OnePlus 7T pro (hotdogb)|[2024-11-WIP_hotdogb_a13](https://github.com/AXP-OS/manifest/blob/2024-11-WIP_hotdogb_a13)|
