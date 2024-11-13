@@ -51,3 +51,7 @@ no but here are some great lists containing FOSS alternative apps:
 
 - https://github.com/tycrek/degoogle (discontinued since Aug 2024, but still a huge list)
 - https://github.com/pluja/awesome-privacy
+
+## Google Play services update?
+
+If you using Google play it might want updating the Google play services. Please see here for details and changes: [Google System Updates](https://support.google.com/product-documentation/answer/14343500?hl=en)
