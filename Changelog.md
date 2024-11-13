@@ -20,14 +20,18 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.11.12](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.11.12)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.5.26-23_84352600](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.5.26-23_84352600)|
 |`AXP.OS`|🎁 _F-Droid_ updated to [v1.21.1](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
-|`AXP.OS`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
-|`AXP.OS`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
-|`AXP.OS`|✨ WIP: LG G4 (h815) ([state](https://github.com/AXP-OS/issue-tracker/issues/5))|
 
 > [!IMPORTANT]
 > - 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913) as its release happened just now and we need further testings if the [location bug](https://github.com/microg/GmsCore/issues/2564) is really fixed
 > - 💡 Note: _Magisk_ has NOT been upgraded to [v28.0](https://github.com/topjohnwu/Magisk/releases/tag/v28.0) due to the [stub.apk bug](https://github.com/topjohnwu/Magisk/issues/8474) which requires a new Magisk build
 
+### Missing testers
+
+|Device|Comment|
+|-|-|
+|`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
+|`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
+|`hotdogb`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 
 ### Patches / Reproducible builds
 
