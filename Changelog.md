@@ -7,6 +7,14 @@ This lists the **most notable** changes in AXP.OS <br/>
 - 💡 = general info
 - ✨ = new device
 
+## Missing testers
+
+|Device|Comment|
+|-|-|
+|`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
+|`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
+|`hotdogb`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
+
 ## WIP: 2024 - November
 
 |Section|Comment|
@@ -24,14 +32,6 @@ This lists the **most notable** changes in AXP.OS <br/>
 > [!IMPORTANT]
 > - 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913) as its release happened just now and we need further testings if the [location bug](https://github.com/microg/GmsCore/issues/2564) is really fixed
 > - 💡 Note: _Magisk_ has NOT been upgraded to [v28.0](https://github.com/topjohnwu/Magisk/releases/tag/v28.0) due to the [stub.apk bug](https://github.com/topjohnwu/Magisk/issues/8474) which requires a new Magisk build
-
-### Missing testers
-
-|Device|Comment|
-|-|-|
-|`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
-|`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
-|`hotdogb`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 
 ### Patches / Reproducible builds
 
