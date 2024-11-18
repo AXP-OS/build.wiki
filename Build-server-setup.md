@@ -13,7 +13,7 @@
 - Ubuntu 22.04 VM running on [Proxmox VE](https://www.proxmox.com/)
 - no public access (access is granted via a VPN connection + SSH pubkey-only)
 
-# Proxmox VE setup
+## Proxmox VE setup
 
 - Full Disk Encryption via LUKS on all partitions
 - Secure Boot enforced (LUKS unlock on boot is NOT handled using TPM! i.e. an unlock must happen manually for enhanced security)
