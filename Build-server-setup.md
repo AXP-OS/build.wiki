@@ -1,6 +1,6 @@
 # System
 
-* **CPU:** 40-core Intel Xeon Gold 5412U (-MCP-) **speed:** 2100 MHz
+* **CPU:** 40-core Intel Xeon Gold 5412U (-MCP-) **speed:** 2100 MHz - 3900 MHz
 * **Mem:** 60 GB
 * **Storage:** 3.45 TiB (~1 TiB on SSD)
 
