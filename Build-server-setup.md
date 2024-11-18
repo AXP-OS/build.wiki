@@ -24,16 +24,17 @@
 some examples (last updated: **2024-11-18**) for AXP.OS builds which are covering the following specs:
 
 - clean builds (i.e. emptied `out/`)
-- calculated only build time (i.e. w/o preparation like git reset/sync etc and w/o post-tasks like release, git push etc)
 - using fast SSD storage for Android sources and `out/`
 
-|Android version|Average build time|
-|-|-|
-|Android 9|~18-22 minutes|
-|Android 10|~25-35 minutes|
-|Android 11|~20-25 minutes|
-|Android 12|N/A|
-|Android 13|~35-45 minutes|
-|Android 14|no current results. previously: ~60-80 minutes*|
+|Android version|Pure build time (^1)|Full build run (^2)|
+|-|-|-|
+|Android 9|~18-22 minutes|N/A|
+|Android 10|~25-35 minutes|~42 minutes|
+|Android 11|~20-25 minutes|~36 minutes|
+|Android 12|N/A|N/A|
+|Android 13|~35-45 minutes|~60-80 minutes|
+|Android 14|no current results. previously(^3) : ~60-90 minutes|N/A|
 
-(*) _old server setup with less cores, RAM and slower storage_
+- _(^1): Pure build time: calculated only build time (i.e. **w/o** preparation like git reset/sync etc and **w/o** post-tasks like release, git push etc)_
+- _(^2): Full build run: calculated whole build run (i.e. **with** preparation like git reset/sync etc and **with** all post-tasks like release, git push etc)_
+- _(^3): old server setup with less cores, RAM and slower storage_
