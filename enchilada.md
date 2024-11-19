@@ -33,7 +33,7 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes, untested**
+Supported: **yes, untested** :warning: 
 
 Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
 
