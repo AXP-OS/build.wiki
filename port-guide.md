@@ -235,8 +235,8 @@ the following is needed only when you want to overwrite the [global common varia
 
 ~~~
 [ROM][A>>>ANDROIDVERSION<<<][OFFICIAL][microG][hardened][>>>CODENAME<<<] AXP.OS >>>LOSVERSION<<<
-
-
+~~~
+~~~
 [HEADING=1][CENTER][IMG]https://avatars.githubusercontent.com/u/139685517?s=200&v=4[/IMG][/CENTER][/HEADING]
 [HEADING=1][CENTER]AXP.OS (short for "Advanced XPerience OS")[/CENTER][/HEADING]
 [HEADING=1][CENTER]is a more private and more secure aftermarket mobile operating system based on [URL='https://divestos.org/']DivestOS[/URL].[/CENTER][/HEADING]
