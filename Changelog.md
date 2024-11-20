@@ -11,9 +11,11 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 |Device|Comment|
 |-|-|
+|`enchilada`|✨ Testers needed: Oneplus 6 (enchilada) - community [request](https://github.com/AXP-OS/issue-tracker/issues/23)|
+|`hotdogb`|✨ Testers needed: Oneplus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 |`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
-|`hotdogb`|✨ Testers needed: OnePlus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
+
 
 ## WIP: 2024 - November
 
@@ -51,6 +53,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |OnePlus 6T (fajita)|[2024-11-14_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-11-14_fajita_a13)|
 |OnePlus 7T pro (hotdog)|[2024-11-18_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-11-18_hotdog_a13)|
 |Samsung J5 Pro (j5y17lte)|[2024-11-19_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-11-19_j5y17lte_a10)|
+|Samsung S5 (klte)|[2024-11-20_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-11-20_klte_a11)|
 
 ## 2024 - October
 
