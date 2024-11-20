@@ -61,7 +61,8 @@ copy snippet for community testers
 ```
 ## Tested AXP.OS core features
 
-- [ ] current ASB patch (`Android Settings -> Info/About -> Android Version` and `Kernel version` must be current and have `dos.pXXX` set)
+- [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
+- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `dos.pXXX` inside the version string)
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
