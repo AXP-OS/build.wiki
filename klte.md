@@ -54,7 +54,7 @@ Supported: **no**
 
 ## XDA thread
 
-see [here](https://xdaforums.com/TBD)
+see [here](https://xdaforums.com/t/rom-a11-official-microg-hardened-klte-axp-os-18-1.4703947/)
 
 ## Debugging
 
