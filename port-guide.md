@@ -244,9 +244,9 @@ the following is needed only when you want to overwrite the [global common varia
 So what the.. is [B][I]that[/I][/B] now?
 
 [I]AXP.OS is nothing for the average user! You really have to know what you are doing as it comes with several features which can EASILY brick your device.
-Not just that but if you get infected by malware it can cause serious damage to the whole system, your privacy, expose contacts, and cause serious other trouble.
+Not just that but if you get infected by malware it can cause serious damage to the whole system, your privacy, expose contacts, and cause serious other trouble. This is not directly related to AXP.OS, but since AXP.OS offers a lot of freedom, you also have a high degree of personal responsibility.
 
-If you know what you do though, not clicking on every dubious attachment of an Email, not downloading APKs from random websites, think before act and keeping AXP.OS updated, then go on.
+If you know what you do though, not clicking on every dubious attachment of an Email, not downloading APK's from random websites, think before act and keeping AXP.OS updated, then go on.
 
 The main goal of AXP.OS is to provide a security and privacy oriented OS, but trying to keep the balance between these two things and advanced functionality.[/I]
 
