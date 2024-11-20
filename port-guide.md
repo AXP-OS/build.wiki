@@ -49,6 +49,35 @@ Ensure you have **a full backup** of all your data and proceed only if you are a
 If you would like to help getting this **stable** soon then report any issues found in the [support channel](https://github.com/AXP-OS/build/wiki#support).
 ~~~
 
+copy snippet for community testers
+
+```
+1. copy the following snippet
+2. add a new comment with that snippet as content
+3. save it
+4. go through that list and set a checkmark what you had tested
+```
+
+```
+## Tested AXP.OS core features
+
+- [ ] current ASB patch (`Android Settings -> Info/About -> Android Version`)
+- [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
+- [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
+- [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
+- [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
+- [ ] [microG](https://microg.org/) included (signature spoofing must be explicitly enabled)
+- [ ] current [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included
+- [ ] Enable WireGuard VPN Kernel module (`Wireguard App -> grant root -> enable kernel support in settings`)
+- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
+- [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki#installation-guides))
+- [ ] Home Launcher Neo Launcher included
+- [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find molly, nailyk, threema, futo_org`)
+- [ ] AuroraStore App included
+- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki#installation-guides))
+- [ ] OTA update
+
+```
 
 
 # Requirements
