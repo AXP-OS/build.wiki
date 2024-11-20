@@ -17,7 +17,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 
 
-## WIP: 2024 - November
+## 2024 - November
 
 |Section|Comment|
 |-|-|
@@ -30,6 +30,8 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.11.12](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.11.12)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.5.26-23_84352600](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.5.26-23_84352600)|
 |`AXP.OS`|🎁 _F-Droid_ updated to [v1.21.1](https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md)|
+|`AXP.OS`|✨ device added: Samsung S5 ([klte](https://github.com/AXP-OS/build/wiki/klte))|
+
 
 > [!IMPORTANT]
 > - 💡 Note: _MicroG_ has NOT been upgraded to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913) as its release happened just now and we need further testings if the [location bug](https://github.com/microg/GmsCore/issues/2564) is really fixed
