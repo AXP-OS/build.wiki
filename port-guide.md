@@ -251,19 +251,21 @@ If you know what you do though, not clicking on every dubious attachment of an E
 The main goal of AXP.OS is to provide a security and privacy oriented OS, but trying to keep the balance between these two things and advanced functionality.[/I]
 
 
-Read all about [B]AXP.OS[/B] on its [URL='https://axp.binbash.rocks']homepage[/URL]
+Read all about [B]AXP.OS[/B] on its [URL='https://axpos.org']homepage[/URL]
 
 [/CENTER]
-[HEADING=1][CENTER][B]Installation Guide:[/B] [URL='https://github.com/AXP-OS/build/wiki/sunfish']here[/URL][/CENTER][/HEADING]
+[HEADING=1][CENTER][B]Installation Guide:[/B] [URL='https://github.com/AXP-OS/build/wiki/<<REPLACE-WITH-CODENAME>>']here[/URL][/CENTER][/HEADING]
 [HEADING=1][CENTER]-> skip that ^^^ and you WILL fail <-[/CENTER][/HEADING]
-[HEADING=1][CENTER][B]Download:[/B] [URL='https://axp.binbash.rocks/dl.html']there[/URL][/CENTER][/HEADING]
+[HEADING=1][CENTER][B]Download:[/B] [URL='https://axpos.org/dl.html']there[/URL][/CENTER][/HEADING]
 [HEADING=1][CENTER][/CENTER][/HEADING]
 [HEADING=1][CENTER]Support:[/CENTER][/HEADING]
 [HEADING=2][CENTER]via this thread and [URL='https://github.com/AXP-OS/build/wiki#support']here[/URL][/CENTER][/HEADING]
 
 [HEADING=2][B]Sources[/B][/HEADING]
-- base [URL='https://github.com/LineageOS/android/tree/lineage-20.0']manifest[/URL] (LineageOS)
--  AXP.OS [URL='https://github.com/AXP-OS/manifest/blob/axp-a13/axp.xml']manifest[/URL] (extends the LOS one)
+- LineageOS [URL='https://github.com/LineageOS/android/tree/lineage-<<REPLACE-WITH-DEVICE-VERSION>>']manifest[/URL]
+- AXP.OS [URL='https://github.com/AXP-OS/manifest/blob/axp-a<<REPLACE-WITH-DEVICE-VERSION>>/axp.xml']manifest[/URL] (extends the LOS one, including the related kernel [source](https://github.com/LineageOS/<<REPLACE-WITH-DEVICE-KERNEL>>))
+- Note: AXP.OS supports fully [re-producible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds)
+
  
 [HEADING=2]Credits[/HEADING]
 - LineageOS project
