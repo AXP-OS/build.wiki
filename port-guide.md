@@ -55,7 +55,7 @@ copy snippet for community testers
 1. copy the following snippet
 2. add a new comment with that snippet as content
 3. save it
-4. go through that list and set a checkmark what you had tested
+4. go through the list and tick each item you have tested
 ```
 
 ```
@@ -66,7 +66,7 @@ copy snippet for community testers
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
 - [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
-- [ ] [microG](https://microg.org/) included (signature spoofing must be explicitly enabled)
+- [ ] microG included (`microG Settings -> Selftest -> ensure all checkboxes are ticked`)
 - [ ] current [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included
 - [ ] Enable WireGuard VPN Kernel module (`Wireguard App -> grant root -> enable kernel support in settings`)
 - [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
