@@ -52,6 +52,8 @@ If you would like to help getting this **stable** soon then report any issues fo
 copy snippet for community testers
 
 ```
+Testing feedback required:
+
 1. copy the following snippet
 2. add a new comment with that snippet as content
 3. save it
