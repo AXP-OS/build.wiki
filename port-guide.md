@@ -75,7 +75,7 @@ copy snippet for community testers
 - [ ] Home Launcher Neo Launcher included
 - [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find molly, nailyk, threema, futo_org`)
 - [ ] AuroraStore App included
-- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki#installation-guides))
+- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki#installation-guides). Add the output in a comment)
 - [ ] OTA update
 
 ```
