@@ -16,6 +16,34 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 
+## [WIP] 2024 - December
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|🪩 [2024-12-05](https://divestos.org/pages/patch_counts)|
+|`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-12)|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.03](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.03)|
+|`AXP.OS`|🎁 _Play Store_ updated to [v43.7.20-23_84372000](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.7.20-23_84372000)|
+|`AXP.OS`|🎁 _microG_ updated to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913)|
+|`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.1](https://github.com/topjohnwu/Magisk/releases/tag/v28.1)|
+
+> [!IMPORTANT]
+> - 💡 Note: _MicroG_ has received a big change. You will be prompted to choose a location provider once while [positon](https://github.com/microg/GmsCore/issues/2636) is suggested by them. It can be changed at any time later of course.
+
+### Patches / Reproducible builds
+
+see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
+
+|Device|Manifest|
+|-|-|
+|Google Pixel 4a (sunfish)|[2024-12-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_sunfish_a13)|
+|Google Pixel 6a (bluejay)|[2024-12-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_bluejay_a13)|
+|Google Pixel 7a (lynx)|[2024-12-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_lynx_a13)|
+|Google Pixel 7 pro (cheetah)|[2024-12-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_cheetah_a13)|
+|OnePlus 6T (fajita)|[2024-12-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_fajita_a13)|
+|OnePlus 7T pro (hotdog)|[2024-12-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_hotdog_a13)|
+|Samsung J5 Pro (j5y17lte)|[2024-12-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_j5y17lte_a10)|
+|Samsung S5 (klte)|[2024-12-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_klte_a11)|
 
 ## 2024 - November
 
