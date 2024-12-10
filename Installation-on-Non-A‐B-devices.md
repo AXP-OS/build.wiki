@@ -23,18 +23,9 @@ When you are 100% sure that you're on the latest supported firmware and never fl
 
  - use your recovery as usual to flash AXP.OS (once) and you're done
 
-## AXP.OS already installed / Upgrade AXP.OS
+## Update AXP.OS
 
-All AXP.OS releases support OTA (Over The Air) updates so there is no need for manually downloading / flashing once you have AXP.OS running. In case of trouble you can also use the recovery to sideload an update though.
-
-1. always watch the Changelog page for important hints and news
-1. always watch the automation channel, too
-1. if you don't want to wait for the regular updater check, open Android Settings -> Updater -> 3 dots menu -> Check for updates
-1. IMPORTANT: before actually installing you should unhide Magisk if it is currently hidden!*
-
-
-*) If you don't it is possible that the system gets confused and the Magisk icon disappears after the update. If that happens you have to reboot. If it still does not show up install the official Magisk apk and hide it again. Ensure you remove any leftovers of the previously hidden Magisk (i.e open the App drawer and search for your previously chosen magisk app name)
-
+See [Updating AXP.OS](Updating)
 
 ## Note
 
