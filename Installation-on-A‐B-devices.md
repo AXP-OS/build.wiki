@@ -22,10 +22,9 @@ When you are not sure or it is the very first time flashing AXP.OS:
 1. start sideload and flash AXP.OS again (`adb sideload AXP.OS.zip`)
 1. boot into system / AXP.OS
 
-## AXP.OS already installed / Upgrade AXP.OS
+## Update AXP.OS
 
-- flash via OTA (`System -> Settings -> Updater`) 
-- or via recovery (`adb sideload AXP.OS.zip` - taken from https://leech.binbash.rocks:8008/axp/ `-> your device <-`/)
+See [Updating AXP.OS](Updating)
 
 ## Note
 
