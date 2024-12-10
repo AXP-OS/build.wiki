@@ -30,16 +30,29 @@ If the signature is invalid or the file is corrupt you will see a warning in the
 
 ### Via Updater
 
+_Note: during the local update process the zip validation happens identically as written above._
+
 1. [download](https://axpos.org/dl.html) the latest release for your device (_for Pixels: choose "OS zip"_)
 1. open `Android Settings -> Updater -> 3 dots menu -> Local update` and select the downloaded zip
 1. follow the instructions and ensure you do not miss the hint above regarding Magisk
 
 ### Via ADB / recovery
 
+_Note: as long as you use the recommended AXP.OS recovery and not a custom recovery it will also check for a valid signature and if the zip is tampered or not. This is one of the reasons why the AXP.OS recovery is highly recommended and should be used always._
+
 1. [download](https://axpos.org/dl.html) the latest release for your device (_for Pixels: choose "OS zip"_)
 1. reboot your device into recovery and select `Apply update -> Apply from ADB`
 1. use `adb sideload AXP.OS.zip` to flash the update
 
-### Via fastboot
+### Via fastboot (last resort)
 
-If there is a factory zip for your device available you can use this one to flash it via fastboot like described in the Installation guide of your device **but beware**: you will loose all your apps and settings as it will factory reset. If there is a need for a flashable one without factory reset [let us know](https://github.com/AXP-OS/build/wiki#support).
+> [!WARNING]
+> This method skips any validations and will fully overwrite an existing system without any further checks (other then obvious one like if the device is matching etc).
+>
+> It is highly recommend to check if the checksum hash is valid before flashing such a factory zip and compare it not just with the one from the download site but also from the [automation channel](https://github.com/AXP-OS/build/wiki#for-users).
+
+If there is a factory zip for your device available you can use this one to flash it via fastboot like described in the Installation guide of your device **but beware**: 
+
+:warning: you will loose all your apps and settings as it will factory reset. :warning: 
+
+If there is a need for a flashable one without factory reset [let us know](https://github.com/AXP-OS/build/wiki#support).
