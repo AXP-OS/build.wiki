@@ -23,11 +23,9 @@ This is also why a factory image will **not** be generated _regularly_ and so ar
 1. reboot into AXP.OS. If it takes more than 10 minutes to boot then something is wrong. Do not let it sit for more than 10 minutes!
 1. if [applicable](https://axp.binbash.rocks/dl.html) (see: _"Relockable"_ state there): [bootloader re-lock](https://github.com/AXP-OS/build/wiki/Bootloader-Lock). The AXP.OS factory image contains the AXP.OS signing key already which gets flashed automatically so there is no need to do any extra steps other then locking the bootloader again.
 
-## Upgrade AXP.OS
+## Update AXP.OS
 
-- flash via OTA (`System -> Settings -> Updater`) 
-- or via recovery (`adb sideload AXP.OS.zip` - taken from https://leech.binbash.rocks:8008/axp/ -> your device <- so **not** the `factory` one)
-
+See [Updating AXP.OS](Updating)
 
 ## Note
 
