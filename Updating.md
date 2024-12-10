@@ -1,6 +1,10 @@
 # Updating AXP.OS
 
+## Via the integrated Updater (recommended)
+
 All AXP.OS devices support OTA ([Over The Air](https://source.android.com/docs/core/ota)) updates so there is no need for manually downloading / flashing once you have AXP.OS running. In case of trouble you can also use the recovery to sideload an update though.
+
+_Updates via OTA or adb sideload will keep all your data and self-installed apps._
 
 Here the major steps for updating your system:
 
@@ -8,6 +12,10 @@ Here the major steps for updating your system:
 1. always watch the [automation channel](https://github.com/AXP-OS/build/wiki#for-users), too - major impacts will be announced here first
 1. if you don't want to wait for the regular updater check, open `Android Settings -> Updater -> Press the circled arrow to check for updates`
 1. **IMPORTANT**: before actually _installing_ (on non-A/B devices) or at latest before _rebooting_ (on A/B devices) you should **unhide** Magisk if it is currently hidden!*
+
+The process of an OTA will validate the download before it offers to actually start an _installation_. 
+That means you can install updates only if the downloaded zip is **not tampered** and only when it is signed by a **known and valid signature** (i.e. signed by an [AXP.OS key](https://github.com/sfX-android/update_verifier/) which must be also valid for this device).
+If the signature is invalid or the file is corrupt you will see a warning in the Updater app, you cannot install the update and the downloaded file gets removed automatically.
 
 > [!IMPORTANT]
 > *) _If you don't it is possible that the system gets confused and the Magisk icon disappears after the update. If that happens:_
@@ -22,8 +30,16 @@ Here the major steps for updating your system:
 
 ### Via Updater
 
-1. pen `Android Settings -> Updater -> 3 dots menu
+1. [download](https://axpos.org/dl.html) the latest release for your device (_for Pixels: choose "OS zip"_)
+1. open `Android Settings -> Updater -> 3 dots menu -> Local update` and select the downloaded zip
+1. follow the instructions and ensure you do not miss the hint above regarding Magisk
 
 ### Via ADB / recovery
 
-- or via recovery (`adb sideload AXP.OS.zip` - taken from https://leech.binbash.rocks:8008/axp/ -> your device <- so **not** the `factory` one)
+1. [download](https://axpos.org/dl.html) the latest release for your device (_for Pixels: choose "OS zip"_)
+1. reboot your device into recovery and select `Apply update -> Apply from ADB`
+1. use `adb sideload AXP.OS.zip` to flash the update
+
+### Via fastboot
+
+If there is a factory zip for your device available you can use this one to flash it via fastboot like described in the Installation guide of your device **but beware**: you will loose all your apps and settings as it will factory reset. If there is a need for a flashable one without factory reset [let us know](https://github.com/AXP-OS/build/wiki#support).
