@@ -91,6 +91,19 @@ This means the app must explicitly requests signature spoofing and you might nee
 
 If you do **not** want to use any google service simply **disable** the Google Play app and do not enable Signature spoofing support for Google Play. If you **want** to use it, read on.
 
+#### Play Store Service handling by microG
+
+There is also a quite new option within microG settings named "Play Store services" which allows to handle:
+
+- Answer license verification request
+- Google Play billing
+
+This might or might not work for your apps. So before enabling Google Play this might be worth a try?!
+
+#### Native Play Store
+
+If the above does not work for you or you do not trust its state of implementation (as said its quite new) you can use the native Play Store.
+
 AXP.OS comes with a patched Google Play store based on the great work of [Nanolx](https://gitlab.com/Nanolx/microg-phonesky-iap-support) but [greatly enhanced](https://github.com/AXP-OS/packages_apps_phonesky) to support more recent Android versions, latest Play store release and more bug-free (i.e. no crashes).
 
 1. Ensure signature spoofing is enabled in developer options (see above)
@@ -99,11 +112,10 @@ AXP.OS comes with a patched Google Play store based on the great work of [Nanolx
 
 ![https://github.com/sfX-android/android_vendor_extendrom/raw/main/wiki/sigspoof/](https://github.com/sfX-android/android_vendor_extendrom/raw/main/wiki/sigspoof/07-app-permission-manual-enablement.png)
 
-You can disable/enable spoofing support or the app itself at any time later (if your apps do not run any licence checks in the background to function properly..).
+_You can disable/enable spoofing support or the app itself at any time later (if your apps do not run any licence checks in the background to function properly..)._
 
-4. disable Play protect (in Google Play -> Settings -> Play protect -> untick scanning apps)
-
-Next: follow the microG topic to make the Play Store work.
+4. disable Play protect (`start Google Play -> 3 dots at top right -> Play protect -> settings wheel -> untick "Scan apps with Play Protect"`)
+5. **Next:** follow the microG topic otherwise Google Play won't even start/work properly.
 
 ### microG 
 
@@ -113,13 +125,14 @@ microG simulates and implements the existence of the Google framework required t
 1. open the microG settings app -> Self-Check:
    - touch "System grants signature spoofing permission" -> you get a prompt to allow signature spoofing
    - scroll down and find any entry with a missing check mark and touch it to enable it. at the end all must have a checkmark (Phonesky might be unchecked if you do not want to use the Google Play Store)
-1. In order to make Push notifications work enable in the same microG settings app:
+1. Google Play requires this, otherwise it will not work properly:
    - Google device registration
+1. In order to make Push notifications work enable:
    - Cloud Messaging
 
 Now you're set and Push notifications and all other supported microG features should work (take a look at the [FAQ](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions) for any issues).
 
-Some apps require you to be installed by the google play store to work properly but no worries: you can simply disable the play store as soon as you are finished (depends on the app, e.g. if the app checks a license you might need to keep it enabled)!
+Some apps require you to be installed by the google play store to work properly but no worries: you can simply deactivate the play store as soon as you are finished (depends on the app, e.g. if the app checks a license you might need to keep it enabled)!
 
 ## Follow DOS's best practices
 
