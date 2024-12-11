@@ -31,10 +31,10 @@ Aurora comes with the corresponding Aurora Service:
 1. touch "Permissions"
 1. grant access
 1. open Aurora
-1. set "Aurora Service" at the "Installer" page
-1. follow the rest of the initial config wizard and grant permission as requested
+1. follow the initial config wizard and grant permission as requested
 1. once logged in (anonymous or real) choose "Blacklist manager" from the left menu
 1. select the apps from the [above list](Setup#exclude-apps-from-updating)
+1. Recommended: In "Updates" choose "Do not auto-update apps". This avoids that you install apps automatically which MUST be installed via Play Store. If you are 100% sure you do not or if you simply do not use Google Play its totally safe setting it to auto-update of course
 
 While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
 
@@ -42,12 +42,27 @@ While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/bu
 
 1. Settings -> Repositories
 1. Enable those you want, at least "DivestOS Official" should be kept enabled
+1. Move (long press, drag&drop) the "DivestOS Official" repo at top! Otherwise you will not get current updates for Mull/Mulch etc
 1. Settings -> "Manage installed apps" and search for any of the apps from the [above list](Setup#exclude-apps-from-updating):
    - when selected an app use the 3 dot menu from top right
    - select "Ignore all updates"
    - repeat that step for all the mentioned apps
 
 While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
+
+## Recommended Apps
+
+A personal excerpt of recommended apps:
+
+1. Malware scanner - Hypatia ([F-Droid](https://f-droid.org/en/packages/us.spotco.malwarescanner/))
+1. Keyboard - FlorisBoard ([F-Droid](https://f-droid.org/packages/dev.patrickgold.florisboard))
+1. Speech2Text - Say Board ([F-Droid](https://f-droid.org/packages/com.elishaazaria.sayboard/))
+1. SmartWatch etc - GadgetBridge ([F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/))
+
+For the rest checkout
+- https://divestos.org/pages/recommended_apps
+- https://github.com/pluja/awesome-privacy
+- https://github.com/tycrek/degoogle (not updated anymore since August 2024 but still a good one)
 
 # Optional: Activate Google support
 
@@ -74,7 +89,7 @@ This means the app must explicitly requests signature spoofing and you might nee
 
 ### Google Play store
 
-If you do **not** want to use any google service simply disable the Google Play app and do not enable Signature spoofing support for Google Play. If you **want** to use it, read on.
+If you do **not** want to use any google service simply **disable** the Google Play app and do not enable Signature spoofing support for Google Play. If you **want** to use it, read on.
 
 AXP.OS comes with a patched Google Play store based on the great work of [Nanolx](https://gitlab.com/Nanolx/microg-phonesky-iap-support) but [greatly enhanced](https://github.com/AXP-OS/packages_apps_phonesky) to support more recent Android versions, latest Play store release and more bug-free (i.e. no crashes).
 
@@ -85,6 +100,8 @@ AXP.OS comes with a patched Google Play store based on the great work of [Nanolx
 ![https://github.com/sfX-android/android_vendor_extendrom/raw/main/wiki/sigspoof/](https://github.com/sfX-android/android_vendor_extendrom/raw/main/wiki/sigspoof/07-app-permission-manual-enablement.png)
 
 You can disable/enable spoofing support or the app itself at any time later (if your apps do not run any licence checks in the background to function properly..).
+
+4. disable Play protect (in Google Play -> Settings -> Play protect -> untick scanning apps)
 
 Next: follow the microG topic to make the Play Store work.
 
