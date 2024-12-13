@@ -4,8 +4,8 @@ AXP.OS will force-encrypt every device automatically on first boot. If you are a
 
 These are the encryption methods and their state:
 
-* **Full Disk Encryption (FDE):** `not supported` (weither by AXP.OS nor Android)
-* **Inline Crypto Engine (ICE):** `not supported*` since Android 11, always check if you can upgrade to FBEv1 or FBEv2 though as ICE is not maintained for many devices anymore
+* **Full Disk Encryption (FDE):** `not supported*` and even removed in recent Android releases
+* **Inline Crypto Engine (ICE):** `not supported*`, always check if you can upgrade to FBEv1 or FBEv2 though as ICE is not maintained for many devices anymore
 * **File Based Encryption v1 (FBEv1):** `supported`, always check if you can upgrade to FBEv2 though
 * **File Based Encryption v2 (FBEv2):** `supported`, if possible: get it!
 
@@ -22,7 +22,7 @@ references:
 
 # Migrating from FDE
 
-AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first.
+In general AXP.OS will **not** support FDE and so you have to move to FBE v1 or v2 first. There might be exceptions on a per device decision but you shouldn't bet on it.
 
 Quick wrap-up is: 
 - remove any FDE references within your device tree(s) (e.g. `TARGET_HW_DISK_ENCRYPTION` or `TARGET_LEGACY_HW_DISK_ENCRYPTION`)
