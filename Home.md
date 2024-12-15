@@ -23,6 +23,10 @@
 - [Google Pixel 7a](lynx)
 - [Google Pixel 7 Pro](cheetah)
 
+### LG
+
+- [h815 / h815 UsU](g4)
+
 ### OnePlus
 
 - [OnePlus 6](enchilada)
