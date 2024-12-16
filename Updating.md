@@ -49,7 +49,7 @@ _Note: as long as you use the recommended AXP.OS recovery and not a custom recov
 > [!WARNING]
 > This method skips any validations and will fully overwrite an existing system without any further checks (other then obvious one like if the device is matching etc).
 >
-> It is highly recommend to check if the checksum hash is valid before flashing such a factory zip and compare it not just with the one from the download site but also from the [automation channel](https://github.com/AXP-OS/build/wiki#for-users).
+> It is highly recommended to check if the checksum hash is valid before flashing such a factory zip and compare it not just with the one from the download site but also from the [automation channel](https://github.com/AXP-OS/build/wiki#for-users).
 
 If there is a factory zip for your device available you can use this one to flash it via fastboot like described in the Installation guide of your device **but beware**: 
 
