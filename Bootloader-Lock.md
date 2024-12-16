@@ -57,11 +57,15 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 
 ## OEM unlock option
 
-The above does not mention an additional possible step: _disabling OEM unlock in developer options_. For a reason. You _can_ uncheck that option now that all is running fine **but** you don't get any more security win or any other benefit. On the other site deactivating this will close the door to unbrick your device when in trouble!
+:bell: _Note: the following was possible in builds made before 2024-12-16. The toggle has been removed because people still used it regardless of any warnings._ :bell:
+
+***
+
+The above does not mention an additional possible step: _disabling OEM unlock in developer options_. For a reason. You _can_ uncheck that option now that all is running fine **but** you do **NOT** get any more security win **or any other (real) benefit**! On the other site deactivating this will close the door to unbrick your device when in trouble!
 
 If you keep it checked an attacker is able to unlock your device in fastboot - but it WILL _**format the encryption keys + wipe your data**_ when doing so. That means: **there is no way to access your data anyways**. So simply keep it **enabled**, you can sleep well doing so!
 
-If you **_really_** want to avoid even that then uncheck OEM unlock in developer settings as well but then a brick will require _low-level recovery tools_ to bring your device back to life in case of a brick.
+If you **_really_** want to avoid even that then uncheck OEM unlock in developer settings (_see note above. removed in builds since 2024-12-16_) as well but then a brick will require _low-level recovery tools_ to bring your device back to life in case of a brick.
 
 The problem: **such low-level recovery tools are not available for all devices!!**
 
