@@ -18,6 +18,8 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 ## [WIP] 2024 - December
 
+
+
 |Section|Comment|
 |-|-|
 |`ASB patch level`|🪩 [2024-12-05](https://divestos.org/pages/patch_counts)|
@@ -26,9 +28,11 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.7.20-23_84372000](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.7.20-23_84372000)|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913)|
 |`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.1](https://github.com/topjohnwu/Magisk/releases/tag/v28.1)|
+|`AXP.OS`|🪩 [signature spoofing](https://github.com/sfX-android/android_vendor_extendrom/issues/48) fix :warning: **WIP** :warning: _(new builds for existing releases have been started on 2024-12-18)_|
 
 > [!IMPORTANT]
-> - 💡 Note: _MicroG_ has received a big change. You will be prompted to choose a location provider once while [positon](https://github.com/microg/GmsCore/issues/2636) is suggested by them. It can be changed at any time later of course.
+> - 💡 _MicroG_ has received a big change. You will be prompted to choose a location provider once while [positon](https://github.com/microg/GmsCore/issues/2636) is suggested by them. It can be changed at any time later of course.
+> - 💡 A change made by Google required to adapt the [Advanced Signature Spoofing](https://github.com/AXP-OS/build/wiki/Setup#global-signature-spoofing-toggle) patches coming with AXP.OS. All supported devices will receive that fix asap while it will take a while making the adaption itself. Due to the fact that AXP.OS does not use the LineageOS patches for signature spoofing we cannot just use the available ones.
 
 ### Patches / Reproducible builds
 
