@@ -28,7 +28,15 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.7.20-23_84372000](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.7.20-23_84372000)|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913)|
 |`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.1](https://github.com/topjohnwu/Magisk/releases/tag/v28.1)|
-|`AXP.OS`|🪩 [signature spoofing](https://github.com/sfX-android/android_vendor_extendrom/issues/48) fix :warning: **WIP** :warning: _(new builds for existing releases have been started on 2024-12-18)_|
+
+:warning: **The following was added with builds starting from 2024-12-18** :warning: _(new builds for existing releases have been started on 2024-12-18)_
+
+|Section|Comment|
+|-|-|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.17](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.17)|
+|`AXP.OS`|🪩 removed `OEM Unlock` toggle from [developer options](https://github.com/AXP-OS/build/wiki/Bootloader-Lock#oem-unlock-option) to avoid bricks by those wo do not read or understand the impacts (or both)|
+|`AXP.OS`|🎁 _microG_ updated to [v0.3.5.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.5.240913)|
+|`AXP.OS`|🪩 [signature spoofing](https://github.com/sfX-android/android_vendor_extendrom/issues/48) fix|
 
 > [!IMPORTANT]
 > - 💡 _MicroG_ has received a big change. You will be prompted to choose a location provider once while [positon](https://github.com/microg/GmsCore/issues/2636) is suggested by them. It can be changed at any time later of course.
