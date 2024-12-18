@@ -79,7 +79,7 @@ Testing feedback required:
 - [ ] AuroraStore App included
 - [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki#installation-guides). Add the output in a comment)
 - [ ] OTA update
-- [ ] OEM unlock option is **NOT** shown in developer options
+- [ ] `OEM unlock` option is **NOT** shown in developer options
 ```
 
 
