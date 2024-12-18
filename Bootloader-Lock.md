@@ -57,11 +57,14 @@ backup all your data. I am serious -> EVERYTHING. Your userdata partition will b
 
 ## OEM unlock option
 
-:bell: _Note: the following was possible in builds made before 2024-12-16. The toggle has been removed because people still used it regardless of any warnings._ :bell:
+> [!IMPORTANT]
+> :bell: _Note: the following was possible in builds made before 2024-12-16. The toggle has been removed because people still used it regardless of any warnings._ :bell:
+>
+> _Even though it is possible to bypass that removal (as AXP.OS comes rooted by default) it is (still) strongly recommended **not touching** it. Really **keep your hands off**._
 
 ***
 
-The above does not mention an additional possible step: _disabling OEM unlock in developer options_. For a reason. You _can_ uncheck that option now that all is running fine **but** you do **NOT** get any more security win **or any other (real) benefit**! On the other site deactivating this will close the door to unbrick your device when in trouble!
+The above locking process does not mention an additional possible step: _disabling OEM unlock in developer options_. For a reason. You _can_ uncheck that option now that all is running fine **but** you do **NOT** get any more security win **or any other (real) benefit**! On the other site deactivating this will close the door to unbrick your device when in trouble!
 
 If you keep it checked an attacker is able to unlock your device in fastboot - but it WILL _**format the encryption keys + wipe your data**_ when doing so. That means: **there is no way to access your data anyways**. So simply keep it **enabled**, you can sleep well doing so!
 
