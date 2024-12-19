@@ -49,11 +49,11 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |Device|Manifest|
 |-|-|
 |Google Pixel 4a (sunfish)|[2024-12-10_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_sunfish_a13)|
-|Google Pixel 6a (bluejay)|[2024-12-09_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_bluejay_a13)|
-|Google Pixel 7a (lynx)|[2024-12-09_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_lynx_a13)|
-|Google Pixel 7 pro (cheetah)|[2024-12-09_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_cheetah_a13)|
-|OnePlus 6T (fajita)|[2024-12-10_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_fajita_a13)|
-|OnePlus 7T pro (hotdog)|[2024-12-09_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_hotdog_a13)|
+|Google Pixel 6a (bluejay)|[2024-12-09_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_bluejay_a13) / [2024-12-18_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_bluejay_a13)|
+|Google Pixel 7a (lynx)|[2024-12-09_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_lynx_a13) / [2024-12-19_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-19_lynx_a13)|
+|Google Pixel 7 pro (cheetah)|[2024-12-09_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_cheetah_a13) / [2024-12-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_cheetah_a13)|
+|OnePlus 6T (fajita)|[2024-12-10_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_fajita_a13) / [2024-12-18_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_fajita_a13)|
+|OnePlus 7T pro (hotdog)|[2024-12-09_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_hotdog_a13) / [2024-12-18_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_hotdog_a13)|
 |Samsung J5 Pro (j5y17lte)|[2024-12-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_j5y17lte_a10)|
 |Samsung S5 (klte)|[2024-12-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_klte_a11)|
 
