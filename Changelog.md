@@ -46,15 +46,15 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|
+|Device|Manifest & Release date|
 |-|-|
-|Google Pixel 4a (sunfish)|[2024-12-10_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_sunfish_a13)|
+|Google Pixel 4a (sunfish)|[2024-12-10_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_sunfish_a13) / [2024-12-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_sunfish_a13)|
 |Google Pixel 6a (bluejay)|[2024-12-09_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_bluejay_a13) / [2024-12-18_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_bluejay_a13)|
 |Google Pixel 7a (lynx)|[2024-12-09_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_lynx_a13) / [2024-12-19_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-19_lynx_a13)|
 |Google Pixel 7 pro (cheetah)|[2024-12-09_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_cheetah_a13) / [2024-12-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_cheetah_a13)|
 |OnePlus 6T (fajita)|[2024-12-10_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_fajita_a13) / [2024-12-18_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_fajita_a13)|
 |OnePlus 7T pro (hotdog)|[2024-12-09_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_hotdog_a13) / [2024-12-18_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_hotdog_a13)|
-|Samsung J5 Pro (j5y17lte)|[2024-12-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_j5y17lte_a10)|
+|Samsung J5 Pro (j5y17lte)|[2024-12-19_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-12-19_j5y17lte_a10)|
 |Samsung S5 (klte)|[2024-12-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_klte_a11)|
 
 ## 2024 - November
@@ -86,7 +86,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|
+|Device|Manifest & Release date|
 |-|-|
 |Google Pixel 4a (sunfish)|[2024-11-18_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-11-18_sunfish_a13)|
 |Google Pixel 6a (bluejay)|[2024-11-13_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-11-13_bluejay_a13)|
@@ -128,7 +128,7 @@ Nevertheless and especially because I cannot **test** builds on this device ensu
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|State|
+|Device|Manifest & Release date|State|
 |-|-|-|
 |Google Pixel 4a (sunfish)|[2024-10-23_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-10-23_sunfish_a13)|99%* covered|
 |Google Pixel 6a (bluejay)|[2024-10-21_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-10-21_bluejay_a13)|99%* covered|
@@ -163,7 +163,7 @@ _(*) please read the known issues in the [Final note](https://github.com/AXP-OS/
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|State|
+|Device|Manifest & Release date|State|
 |-|-|-|
 |Google Pixel 4a (sunfish)|[2024-09-19_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-09-19_sunfish_a13)|99%* covered|
 |Google Pixel 6a (bluejay)|[2024-09-30_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-09-30_bluejay_a13)|99%* covered|
@@ -195,7 +195,7 @@ Note:  _Play Store was not updated (yet) due to bootloop issues_
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|State|
+|Device|Manifest & Release date|State|
 |-|-|-|
 |Google Pixel 4a (sunfish)|[2024-08-23_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-08-23_sunfish_a13)|99%* covered|
 |Google Pixel 6a (bluejay)|[2024-08-23_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-08-23_bluejay_a13)|99%* covered|
@@ -228,7 +228,7 @@ _(*) please read the known issues in the [Final note](https://github.com/AXP-OS/
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest|State|
+|Device|Manifest & Release date|State|
 |-|-|-|
 |Google Pixel 4a (sunfish)|[2024-07-24_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-07-24_sunfish_a13)|90%* covered, covers build 2024-07-**22**|
 |Google Pixel 6 (oriole)|[2024-07-25_oriole_a13](https://github.com/AXP-OS/manifest/blob/2024-07-25_oriole_a13)|90%* covered|
@@ -272,7 +272,7 @@ _(***) if you cannot see the "anonymous login" option clear the app storage (not
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
-|Device|Manifest|State|
+|Device|Manifest & Release date|State|
 |-|-|-|
 |Google Pixel 4a (sunfish)|[2024-06-24_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-06-24_sunfish_a13)|90%* covered|
 |Google Pixel 6a (bluejay)|N/A|planned for next update|
