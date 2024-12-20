@@ -263,9 +263,8 @@ Read all about [B]AXP.OS[/B] on its [URL='https://axpos.org']homepage[/URL]
 
 [HEADING=2][B]Sources[/B][/HEADING]
 - LineageOS [URL='https://github.com/LineageOS/android/tree/lineage-<<REPLACE-WITH-DEVICE-VERSION>>']manifest[/URL]
-- AXP.OS [URL='https://github.com/AXP-OS/manifest/blob/axp-a<<REPLACE-WITH-DEVICE-VERSION>>/axp.xml']manifest[/URL] (extends the LOS one, including the related kernel [source](https://github.com/LineageOS/<<REPLACE-WITH-DEVICE-KERNEL>>))
-- Note: AXP.OS supports fully [re-producible builds](https://github.com/AXP-OS/build/wiki/Reproducible-builds)
-
+- AXP.OS [URL='https://github.com/AXP-OS/manifest/blob/axp-a<<REPLACE-WITH-DEVICE-VERSION>>/axp.xml']manifest[/URL] (extends the LOS one, including the related related kernel [URL='https://<<REPLACE-WITH-DEVICE-KERNEL>>']source[/URL])
+- Note: AXP.OS supports fully [URL='https://github.com/AXP-OS/build/wiki/Reproducible-builds']re-producible builds[/URL]
  
 [HEADING=2]Credits[/HEADING]
 - LineageOS project
