@@ -55,6 +55,9 @@ While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/bu
 A personal excerpt of recommended apps:
 
 1. Malware scanner - Hypatia ([F-Droid](https://f-droid.org/en/packages/us.spotco.malwarescanner/))
+   - for scheduling you can install the (non FOSS) App "[Automate](https://play.google.com/store/apps/details?id=com.llamalab.automate)" and add my flows: 
+   - [Database Updater](https://llamalab.com/automate/community/flows/49534)
+    - [Scan Scheduler](https://llamalab.com/automate/community/flows/49535)
 1. Keyboard - FlorisBoard ([F-Droid](https://f-droid.org/packages/dev.patrickgold.florisboard))
 1. Speech2Text - Say Board ([F-Droid](https://f-droid.org/packages/com.elishaazaria.sayboard/))
 1. SmartWatch etc - GadgetBridge ([F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/))
