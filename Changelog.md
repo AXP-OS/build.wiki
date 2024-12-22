@@ -16,7 +16,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 
-## [WIP] 2024 - December
+## 2024 - December
 
 
 
