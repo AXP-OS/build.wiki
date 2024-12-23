@@ -27,7 +27,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.03](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.03)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v43.7.20-23_84372000](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.7.20-23_84372000)|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913)|
-|`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.1](https://github.com/topjohnwu/Magisk/releases/tag/v28.1) except for **klte**|
+|`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.1](https://github.com/topjohnwu/Magisk/releases/tag/v28.1)|
 
 :warning: **The following was added with builds starting from 2024-12-18** :warning: _(new builds for existing releases have been started on 2024-12-18)_
 
@@ -57,7 +57,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |OnePlus 6T (fajita)|[2024-12-10_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_fajita_a13) / [2024-12-18_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_fajita_a13)|
 |OnePlus 7T pro (hotdog)|[2024-12-09_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_hotdog_a13) / [2024-12-18_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_hotdog_a13)|
 |Samsung J5 Pro (j5y17lte)|[2024-12-19_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-12-19_j5y17lte_a10)|
-|Samsung S5 (klte)|[2024-12-22_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-22_klte_a11)|
+|Samsung S5 (klte)|[2024-12-22_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-22_klte_a11) (Magisk v27.0) / [2024-12-23_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-23_klte_a11) (Magisk v28.1)|
 
 ## 2024 - November
 
