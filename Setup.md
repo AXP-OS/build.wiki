@@ -50,6 +50,18 @@ While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/bu
 
 While on it keep an eye on the [Push-Notifications](https://github.com/AXP-OS/build/wiki/Fix-Push-Notifications) topic as this is something you might run into as well when using some apps.
 
+## Setup external MicroSD card
+
+If your device supports an external sdcard you might get prompted to choose how to use it, either as portable storage or adoptable to extend your internal storage. While the latter sounds promising it is totally unsupported and not maintained anymore.
+
+Things which can happen when using adoptable storage (non-exclusive list):
+- App icons disappear
+- whole apps disappear
+- boot loops
+
+TL;DR
+- set it up as **portable** storage
+
 ## Recommended Apps
 
 A personal excerpt of recommended apps:
