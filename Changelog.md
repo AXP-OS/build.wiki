@@ -11,7 +11,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 State: 2024-12-30
 
-Since the "over and out" statement (from one day to the other) of Divest OS it was unclear if and how AXP.OS will continue.
+Since the hard "over and out" cut (from one day to the other) of Divest OS it was unclear if and how AXP.OS will continue.
 
 Main challenges which needs to be solved:
 
@@ -23,11 +23,11 @@ Main challenges which needs to be solved:
 - no help from Divest OS is to be expected (no answers received since the official statement)
 
 The kernel patching is essential for an ongoing enhanced security. This part has been checked quickly and it seems to be solvable. Automation is the key though 
-and it already has been started to work on that topic. From what is known currently it should be possible to achieve continuing this part and even automate all or whole parts at least. As the process has just been started with it is unclear what challenges are behind the next corner though.
+and it already has been [started to work](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/cve) on that topic. From what is known currently it *should* be possible to achieve continuing this part and even automate all or whole parts at least. As the process has just been started with it is unclear what challenges are behind the next corner though.
 
-The ASB patching process was and is already part in other projects (e.g. still patching eOS pie) offered by the author and it should be easy to extend this to the AXP.OS project.
+The ASB patching process was and is already part in other projects (e.g. still patching eOS pie) offered by the author and it should be easy to extend this to the AXP.OS project. [ref](https://github.com/sfX-android/automation_scripts/blob/71f195d9c98d8e9a01e361b0032f0f375002e661/roles/eos/g4/tasks/patch_a9.yml#L38)
 
-Hypatia has been forked already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been automated to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though.
+Hypatia has been [forked](https://github.com/AXP-OS/packages_apps_hypatia) already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been [automated](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/hypatiadb) to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though.
 
 
 ## Missing testers
