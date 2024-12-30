@@ -22,6 +22,7 @@ Ensure you set these on the ignore list for F-Droid and Aurora (see next topics)
 1. see [First-time](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-app-not-installed) setup
 1. and [additional-setup](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-requires-additional-setup-on-start) message
 1. follow [this advice](https://github.com/AXP-OS/build/wiki/Bootloader-Lock#magisk) (if you locked your bootloader)
+1. when using apps detecting root (e.g. banking apps) follow this [guide](https://github.com/AXP-OS/build/wiki/hide-root)
 
 ## Setup Aurora
 
