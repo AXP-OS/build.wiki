@@ -31,8 +31,9 @@ Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
 
 ### Fingerprint information
 
-On boot you will see a fingerprint or "ID" which ensures the AVB signing key used is trusted.
-<br/>Some devices print a [minimal ID of 8 chars](https://source.android.com/docs/security/features/verifiedboot/boot-flow#locked-devices-with-custom-root-of-trust), while others print the whole digest. For more details and example pictures see [here](https://source.android.com/docs/security/features/verifiedboot/boot-flow).
+Some devices print a [minimal ID of 8 chars](https://source.android.com/docs/security/features/verifiedboot/boot-flow#locked-devices-with-custom-root-of-trust), while others print the whole digest. For more details and example pictures see [here](https://source.android.com/docs/security/features/verifiedboot/boot-flow).
+
+This device (sunfish) does **not** print any of these ID's though, nevertheless it has been added here for completeness.
 
 This fingerprint is unique for each device AXP.OS build for but won't change during updates (without a notice at least).
 
