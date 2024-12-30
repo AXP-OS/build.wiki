@@ -7,6 +7,29 @@ This lists the **most notable** changes in AXP.OS <br/>
 - 💡 = general info
 - ✨ = new device
 
+# DivestOS EOL (2024-12-23)
+
+State: 2024-12-30
+
+Since the "over and out" statement (from one day to the other) of Divest OS it was unclear if and how AXP.OS will continue.
+
+Main challenges which needs to be solved:
+
+- automating CVE kernel patcher
+- automating the ASB patching process
+- Hypatia (more a personal thing)
+    - creating a forked hypatia app
+    - automating signature db updates
+- no help from Divest OS is to be expected (no answers received since the official statement)
+
+The kernel patching is essential for an ongoing enhanced security. This part has been checked quickly and it seems to be solvable. Automation is the key though 
+and it already has been started to work on that topic. From what is known currently it should be possible to achieve continuing this part and even automate all or whole parts at least. As the process has just been started with it is unclear what challenges are behind the next corner though.
+
+The ASB patching process was and is already part in other projects (e.g. still patching eOS pie) offered by the author and it should be easy to extend this to the AXP.OS project.
+
+Hypatia has been forked already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been automated to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though.
+
+
 ## Missing testers
 
 |Device|Comment|
