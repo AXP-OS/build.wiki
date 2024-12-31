@@ -34,14 +34,21 @@ Hypatia has been [forked](https://github.com/AXP-OS/packages_apps_hypatia) alrea
 
 |Device|Comment|
 |-|-|
-|`enchilada`|✨ Testers needed: Oneplus 6 (enchilada) - community [request](https://github.com/AXP-OS/issue-tracker/issues/23)|
 |`hotdogb`|✨ Testers needed: Oneplus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 |`oriole`|✨ Testers needed: Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`xz2c`|✨ Testers needed: Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 
+## [WIP] 2025 - January
+
+> [!IMPORTANT]
+> If you haven't read the Divest EOL statement, please do so: [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|🪩 [2025-01-05](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en)|
+|`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
+
 ## 2024 - December
-
-
 
 |Section|Comment|
 |-|-|
