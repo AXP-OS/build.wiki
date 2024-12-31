@@ -20,6 +20,7 @@ Main challenges which needs to be solved:
 - Hypatia (more a personal thing)
     - creating a forked hypatia app
     - automating signature db updates
+- Webview replacement / automating Mulch patching
 - no help from Divest OS is to be expected (no answers received since the official statement)
 
 The kernel patching is essential for an ongoing enhanced security. This part has been checked quickly and it seems to be solvable. Automation is the key though 
