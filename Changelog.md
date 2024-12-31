@@ -9,7 +9,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 # DivestOS EOL (2024-12-23)
 
-State: 2024-12-30
+State: 2024-12-31
 
 Since the hard "over and out" cut ([source](https://divestos.org/pages/news#end)) of Divest OS it was unclear if and how AXP.OS will continue.
 
