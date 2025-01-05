@@ -1,13 +1,5 @@
 # Installation guide: Oneplus 6
 
-# :warning: THIS DEVICE IS IN BETA :warning: 
-
-This device (and the whole page you are currently reading) is currently in beta phase and so **things might not work properly or completely fail.** In particular this includes the need to reset the device and/or you might **loose any data** during the process.
-
-Ensure you have **a full backup** of all your data and proceed only if you are aware of the risk of data loss and unexpected behavior.
-
-If you would like to help getting this **stable** soon then report any issues found in the [support channel](https://github.com/AXP-OS/build/wiki#support).
-
 ## Support level
 
 verified & tested: **by the AXP community**
@@ -33,7 +25,7 @@ Follow [Setup](Setup)
 
 ## Re-locking the bootloader
 
-Supported: **yes, untested** :warning: 
+Supported: **yes** (tested)
 
 Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
 
