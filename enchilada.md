@@ -39,7 +39,14 @@ This fingerprint is unique for each device AXP.OS build for but won't change dur
 Here are both ones for *enchilada*:
 
 ~~~
-TBD
+BOOTLOADER minimal ID
+        3026966C
+
+BOOTLOADER full ID:
+        3026966C854EB5EB
+        2D1CF437BA2F38A0
+        657F8DE88A1751E7
+        B73D9BA0B28D6196
 ~~~
 
 _**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
