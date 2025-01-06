@@ -16,7 +16,7 @@ Since the hard "over and out" cut ([source](https://divestos.org/pages/news#end)
 Main challenges which need to be solved:
 
 - [ ] automating CVE kernel patcher
-- [ ] automating the ASB patching process
+- [x] automating the ASB patching process
 - [ ] Hypatia (more a personal thing)
     - [x] creating a forked hypatia app
     - [ ] automating signature db updates
