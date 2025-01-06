@@ -28,7 +28,7 @@ Main challenges which need to be solved:
 The **kernel patching** is essential for an ongoing enhanced security. This part has been checked quickly and it seems to be solvable. Automation is the key though 
 and it already has been [started to work](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/cve) on that topic. From what is known currently it *should* be possible to achieve continuing this part and even automate all or whole parts at least. As the process has just been started with it is unclear what challenges are behind the next corner though.
 
-The **ASB patching** process was and is already part in other projects (e.g. still patching eOS pie) offered by the author and it should be easy to extend this to the AXP.OS project ([ref](https://github.com/sfX-android/automation_scripts/blob/71f195d9c98d8e9a01e361b0032f0f375002e661/roles/eos/g4/tasks/patch_a9.yml#L38)).
+The **ASB patching** process has been adapted and implemented via Ansible.
 
 **Hypatia** has been [forked](https://github.com/AXP-OS/packages_apps_hypatia) already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been [automated](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/hypatiadb) to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though. In any case it is planned to make it available via F-Droid.
 
