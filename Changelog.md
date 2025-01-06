@@ -18,7 +18,7 @@ Main challenges which need to be solved:
 - [ ] automating CVE kernel patcher
 - [ ] automating the ASB patching process
 - [ ] Hypatia (more a personal thing)
-    - [ ] creating a forked hypatia app
+    - [x] creating a forked hypatia app
     - [ ] automating signature db updates
     - [ ] F-Droid release
 - [ ] Webview replacement / automating Mulch patching
