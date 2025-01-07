@@ -7,7 +7,6 @@
 ## Support
 
 - via the device specific thread on XDA developers
-- [Matrix (since 2025-01)](https://matrix.to/#/#axp.os:binbash.rocks) (not bridged atm, dedicated to AXP.OS)
 - [Telegram](https://t.me/sfX_Android)
 - [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
 
