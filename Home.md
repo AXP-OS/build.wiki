@@ -4,8 +4,8 @@
 
 - AXP.OS [features](https://github.com/AXP-OS/build/wiki/Features)
 - AXP.OS [changelogs](https://github.com/AXP-OS/build/wiki/Changelog)
-- **Stay informed!**
-   - AXP.OS release notifications: [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks) or [Telegram](http://t.me/sfX_ci)
+- **Stay informed!** <br/>It is **HIGHLY** recommended to join the following channel as important release information, issues, unexpected upgrade pre-cautions etc will be send here first:
+   - AXP.OS release notifications: [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks) (recommended) or [Telegram](http://t.me/sfX_ci)
 
 ## Support
 
