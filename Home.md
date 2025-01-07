@@ -7,8 +7,8 @@
 ## Support
 
 - via the device specific thread on XDA developers
+- [Matrix (recommended!)](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
 - [Telegram](https://t.me/sfX_Android)
-- [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
 
 **Note:** 
 - no support by PM/DM, see here [why](https://dm.binbash.rocks)
