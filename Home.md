@@ -1,14 +1,19 @@
 # For users
 
+## Most wanted
+
 - AXP.OS [features](https://github.com/AXP-OS/build/wiki/Features)
 - AXP.OS [changelogs](https://github.com/AXP-OS/build/wiki/Changelog)
-- **Stay informed!** -> AXP.OS release notifications [Telegram](http://t.me/sfX_ci), [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks)
+- **Stay informed!**
+   - AXP.OS release notifications: [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks) or [Telegram](http://t.me/sfX_ci)
 
 ## Support
 
-- via the device specific thread on XDA developers
-- [Matrix (recommended!)](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (bridged to Telegram, no TG account required)
-- [Telegram](https://t.me/sfX_Android)
+1. via XDA developers forum (see the device's wiki page for a link)
+1. and/or [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (_recommended_)
+1. and/or [Telegram](https://t.me/sfX_Android)
+
+A bridge between Matrix and Telegram has been setup so you need either a TG account or a Matrix account whatever you prefer most.
 
 **Note:** 
 - no support by PM/DM, see here [why](https://dm.binbash.rocks)
