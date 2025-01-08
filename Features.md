@@ -2,7 +2,7 @@
 
 ## Note
 
-_Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.html), see the EOL notice for Divest and its impact on AXP.OS [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)._
+_Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.html), see the EOL notice for Divest and its impact on AXP.OS [here](Divest_EOL)._
 
 ## General
 
