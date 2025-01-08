@@ -1,8 +1,14 @@
 # Current list of AXP.OS features
 
+## Note
+
+_Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.html), see the EOL notice for Divest and its impact on AXP.OS [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)._
+
 ## General
 
-* based on [DivestOS](https://divestos.org/) including graphene's hardened malloc
+### Regular builds
+
+* Using Graphene's hardened malloc
 * OTA updates
 * always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)
 * hardened and focussing on [security and privacy](https://divestos.org/pages/technical_details#changes)
@@ -26,3 +32,7 @@
 * extended list of F-Droid repositories ([1](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/molly.xml),[2](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/nailyk.xml),[3](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/threema.xml),[4](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/futo_org.xml))
 * [AuroraStore](https://f-droid.org/de/packages/com.aurora.store/) included
 * reproducible builds - see the [details](https://github.com/AXP-OS/build/wiki/Reproducible-builds)
+
+### SLIM builds
+
+- coming soon
