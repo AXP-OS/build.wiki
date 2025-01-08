@@ -9,30 +9,7 @@ This lists the **most notable** changes in AXP.OS <br/>
 
 # DivestOS EOL (2024-12-23)
 
-State: `2025-01-06`
-
-Since the hard "over and out" cut ([source](https://divestos.org/pages/news#end)) of Divest OS it was unclear if and how AXP.OS will continue.
-
-Main challenges which need to be solved:
-
-- [ ] automating CVE kernel patcher
-- [x] automating the ASB patching process
-- [ ] Hypatia (more a personal thing)
-    - [x] creating a forked hypatia app
-    - [ ] automating signature db updates
-    - [ ] F-Droid release
-- [ ] Webview replacement / automating Mulch patching
-    - [ ] F-Droid release (undecided if)
-- unfortunately I cannot reach the Divest OS dev since the official statement which would make several tasks way easier..
-
-The **kernel patching** is essential for an ongoing enhanced security. This part has been checked quickly and it seems to be solvable. Automation is the key though 
-and it already has been [started to work](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/cve) on that topic. From what is known currently it *should* be possible to achieve continuing this part and even automate all or whole parts at least. As the process has just been started with it is unclear what challenges are behind the next corner though.
-
-The **ASB patching** process has been adapted and [implemented](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/tasks/main.yml#L38-L41) via Ansible.
-
-**Hypatia** has been [forked](https://github.com/AXP-OS/packages_apps_hypatia) already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been [automated](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/hypatiadb) to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though. In any case it is planned to make it available via F-Droid.
-
-**Webview** will be continued and work on that also has been [started](https://code.binbash.rocks:8443/AXP.OS/webview_mulch).
+this has moved to: [Divest_EOL](Divest_EOL)
 
 ## Missing testers
 
