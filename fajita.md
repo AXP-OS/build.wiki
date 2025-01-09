@@ -57,13 +57,13 @@ BOOTLOADER full ID:
 #### SLIM build
 
 ```
-BOOTLOADER minimal ID                                                                                                                                                                                                                                                                                                                                       
-        C8EF5154                                                                                                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                                                                                                                            
-BOOTLOADER full ID:                                                                                                                                                                                                                                                                                                                                         
-        C8EF5154E9AE5440                                                                                                                                                                                                                                                                                                                                    
-        357F2A2A9428CC57                                                                                                                                                                                                                                                                                                                                    
-        431645033AA00CB8                                                                                                                                                                                                                                                                                                                                    
+BOOTLOADER minimal ID
+        C8EF5154
+
+BOOTLOADER full ID:
+        C8EF5154E9AE5440
+        357F2A2A9428CC57
+        431645033AA00CB8
         C5B81955AC658B71
 ```
 
