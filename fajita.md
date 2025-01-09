@@ -37,9 +37,13 @@ On boot you will see a fingerprint or "ID" which ensures the AVB signing key use
 
 This fingerprint is unique for each device AXP.OS build for but won't change during updates (without a notice at least).
 
-Here are both ones for *fajita*:
+Here are both ones for *fajita*.
 
-~~~
+_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
+
+#### Regular build
+
+```
 BOOTLOADER minimal ID
         D2F1C2BF
 
@@ -48,9 +52,20 @@ BOOTLOADER full ID:
         C85AD14082122EB2
         DFD99615D390050C
         DFA799F625681731
-~~~
+```
 
-_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
+#### SLIM build
+
+```
+BOOTLOADER minimal ID                                                                                                                                                                                                                                                                                                                                       
+        C8EF5154                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                            
+BOOTLOADER full ID:                                                                                                                                                                                                                                                                                                                                         
+        C8EF5154E9AE5440                                                                                                                                                                                                                                                                                                                                    
+        357F2A2A9428CC57                                                                                                                                                                                                                                                                                                                                    
+        431645033AA00CB8                                                                                                                                                                                                                                                                                                                                    
+        C5B81955AC658B71
+```
 
 ## XDA thread
 
