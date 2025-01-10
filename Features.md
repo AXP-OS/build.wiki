@@ -44,10 +44,9 @@ The _regular_ one is still the main flavor and so default on new devices but use
 |Current and MicroG compatible [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included<br/>(**must be explicitly enabled**)|**X**|¹|
 |WireGuard VPN [Kernel module](https://www.wireguard.com/compilation)|**X**|²|
 |Pre-rooted (Magisk) by [EXTENDROM_PREROOT_BOOT](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PREROOT_BOOT) - Bootloader re-lock compatible<br/>(**must be explicitly enabled and activated first**)|**X**||
-|Basic support for [Widevine DRM](https://developers.google.com/widevine/drm/overview) (i.e. no SafetyNet support)|**X**||
-|Home replacement of Trebuchet by [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher)|**X**||
+|Basic (i.e. w/o SafetyNet) support for [Widevine DRM](https://developers.google.com/widevine/drm/overview)|**X**||
 |Supporting a FULL(!) app & settings [backup & restore](https://github.com/AXP-OS/build/wiki/Backup-and-Restore)|**X**||
-|Advanced _Usability Support_ by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES)<br/>_(Magisk, MicrogGmsCore, GsfProxy, Phonesky, NeoLauncher)_|**X**||
+|Advanced _Usability Support_ by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES)<br/>_(Magisk, MicrogGmsCore, GsfProxy, Phonesky, [NeoLauncher](https://github.com/NeoApplications/Neo-Launcher))_|**X**||
 
 - ¹ while not supported (and not possible on bootloader-locked devices) you can flash MicroG as in LineageOS.<br/>AXP.OS [Phonesky](https://github.com/AXP-OS/packages_apps_phonesky/releases) can be installed manually (via a custom recovery: place it in `/system/priv-app/Phonesky/`).<br/>Regardless if using the MicroG FakeStore or AXP.OS Phonesky you need to follow [the setup guide](Setup#optional-activate-google-support)) as well.
 - ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to _activate_ it
