@@ -11,13 +11,13 @@ The "Regular" one is still the main flavor and so default on new devices but use
 
 |Feature|Regular|Slim|
 |-|-|-|
-|Using Graphene's hardened malloc|**X**|**X**|
-|OTA updates|**X**|**X**|
+|Using Graphene's [hardened malloc](https://github.com/GrapheneOS/hardened_malloc)|**X**|**X**|
+|OTA (Over The Air) updates|**X**|**X**|
 |Always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)|**X**|**X**|
 |Hardened and focusing on [security and privacy](https://divestos.org/pages/technical_details#changes)|**X**|**X**|
 |Extra _Privacy_ by extensive deblobbing and privacy-focused settings ([details](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/axp.vars.j2))|**X**|**X**|
 |SELinux enforced|**X**|**X**|
-|Encryption enforced|**X**|**X**|
+|Data encryption enforced|**X**|**X**|
 |Signed (by [AXP.OS keys](https://github.com/sfX-android/update_verifier))|**X**|**X**|
 |Increased key size + hash (8192 / sha512) for signing keys wherever possible<br/>_(incl. adjustments in recovery and OTA Updater)_|**X**|**X**|
 |Advanced boot debug log ([EXTENDROM_BOOT_DEBUG](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_BOOT_DEBUG))|**X**|**X**|
