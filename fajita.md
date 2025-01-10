@@ -6,6 +6,11 @@ verified & tested: **by the AXP team**
 
 Read here about the details/impacts: [click](support-levels)
 
+## Variants
+
+- [x] Regular
+- [x] Features#slim-builds
+
 ### Known issues
 
 - DivestOS: [fajita](https://divestos.org/pages/broken#op6-common) | [general](https://divestos.org/pages/broken)
