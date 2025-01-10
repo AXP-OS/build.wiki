@@ -1,3 +1,13 @@
+# :warning: Requires a re-write :warning: 
+
+SeedVault is not recommended anymore
+- does not backport features nor bugfixes to older Android versions
+- had many backup issues
+- had many restore issues
+- misses important features like clean-up etc
+
+Recommended: `root + NeoBackup [+ RoundSync for remote-backups]`
+
 # About
 
 AXP.OS comes with the current OpenSource standard backup application [SeedVault](https://github.com/seedvault-app/seedvault). It uses internal Android APIs to backup and restore your data and does not require root at all (while root is available in AXP.OS of course).
