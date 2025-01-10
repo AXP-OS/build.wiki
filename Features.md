@@ -60,9 +60,9 @@ The _Main focus_ column is a bit vague or better said subjective as all OS claim
 |OS|Main(!) focus|Pro|Contra|
 |-|-|-|-|
 |[LineageOS](http://www.lineageos.org/)|Usability|wide range of supported devices, _very high_ usability|no focus on privacy + security, only latest 3 major releases supported|
-|[CalyxOS](https://calyxos.org/)|Usability + Privacy|wide range of supported devices, _high_ usability|no focus on security|
+|[CalyxOS](https://calyxos.org/)|Usability, Privacy|wide range of supported devices, _high_ usability|no focus on security|
 |[GrapheneOS](http://grapheneos.org/)|Security|best in class focus on security, _good_ usability|no focus on privacy, Google Pixel devices only, usually does not support older Android versions|
-|[/e/ OS](https://e.foundation/e-os/)|Usability|wide range of supported devices, _very high_ usability|no focus on security, does not support devices with older Android versions, late ASB patches|
+|[/e/ OS](https://e.foundation/e-os/)|Usability, Privacy|wide range of supported devices, _very high_ usability|no focus on security, does not support devices with older Android versions, late ASB patches|
 |[AXP.OS](https://axpos.org/)|Usability, Security, Privacy|best balance between Usability, Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported|
 |[AXP.OS-Slim](https://axpos.org/)|Security, Privacy|Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported, reduced usability compared to the regular flavor|
 
