@@ -9,7 +9,7 @@ Read here about the details/impacts: [click](support-levels)
 ## Variants
 
 - [x] Regular
-- [x] Features#slim-builds
+- [x] [Slim](Features#slim-builds)
 
 ### Known issues
 
