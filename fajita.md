@@ -6,10 +6,19 @@ verified & tested: **by the AXP team**
 
 Read here about the details/impacts: [click](support-levels)
 
-## Variants
+## Flavors
+
+The following [flavors](AOS‐Flavors) are available for this device.<br/>
+
+> [!IMPORTANT]
+> _there is no cross-flashing nor migrating between variants supported - for various reasons (including the worst case: bricking your device)._
 
 - [x] Regular
-- [x] [Slim](Features#slim-builds)
+- [x] Slim
+
+If there is a flavor missing you can request it via a [FR request](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/new/choose).
+
+If you want to switch between flavors you have to follow [flavors](AOS‐Flavors).
 
 ### Known issues
 
