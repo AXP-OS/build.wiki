@@ -21,7 +21,7 @@ The "Regular" one is still the main flavor and so default on new devices but use
 |OTA (Over The Air) updates|**X**|**X**|
 |Always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)|**X**|**X**|
 |Hardened and focusing on [security and privacy](https://divestos.org/pages/technical_details#changes)|**X**|**X**|
-|Extra _Privacy_ by extensive deblobbing and privacy-focused settings ([details](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/axp.vars.j2))|**X**|**X**|
+|Extra _Privacy_ by extensive deblobbing and privacy-focused settings ([details](https://github.com/AXP-OS/build/blob/axp/Scripts/Common/Deblob.sh), [config](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/axp.vars.j2))|**X**|**X**|
 |SELinux enforced|**X**|**X**|
 |Data encryption enforced|**X**|**X**|
 |Signed (by [AXP.OS keys](https://github.com/sfX-android/update_verifier))|**X**|**X**|
@@ -46,8 +46,32 @@ The "Regular" one is still the main flavor and so default on new devices but use
 - ¹ while not supported (and not possible on bootloader-locked devices) you can flash MicroG as in LineageOS.<br/>AXP.OS [Phonesky](https://github.com/AXP-OS/packages_apps_phonesky/releases) can be installed manually (via a custom recovery: place it in `/system/priv-app/Phonesky/`).<br/>Regardless if using the MicroG FakeStore or AXP.OS Phonesky you need to follow [the setup guide](Setup#optional-activate-google-support)) as well.
 - ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to _activate_ it
 
-## OS comparison
+## Simplified OS comparison
 
-|OS|Target audience|Slim|
-|-|-|-|
-|LineageOS||
+The following is just a simplified comparison between some popular custom OS and is meant to give a short **overview** only (there are dozens of detailed comparisons available elsewhere).
+
+The _Main focus_ column is a bit vague or better said subjective as all OS claim to be all of these 3: User-friendly, secure and privacy-friendly. Just some doing it more intensive than others.
+
+|OS|Main(!) focus|Pro|Contra|
+|-|-|-|-|
+|LineageOS|Usability|wide range of supported devices, _very high_ usability|no focus on privacy + security, only latest 3 major releases supported|
+|CalyxOS|Usability + Privacy|wide range of supported devices, _high_ usability|no focus on security|
+|GrapheneOS|Security|best in class focus on security, _good_ usability|no focus on privacy, Google Pixel devices only, usually does not support older Android versions|
+|/e/ OS|Usability|wide range of supported devices, _very high_ usability|no focus on security, does not support devices with older Android versions, late ASB patches|
+|AXP.OS|Usability, Security, Privacy|best balance between Usability, Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported|
+|AXP.OS-Slim|Security, Privacy|Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported, reduced usability compared to the regular flavor|
+
+Privacy examples:
+- reducing/disabling Call-Home functions
+- reducing/removing Google dependencies
+- deblobbing of proprietary parts
+
+Usability examples:
+- allow or even include custom extensions (e.g. MicroG)
+- pre-configurations
+- including certain Apps
+
+Security examples:
+- quick ASB patching
+- (CVE related) Kernel patching
+- intensive hardening (e.g. malloc replacement)
