@@ -1,4 +1,4 @@
-# Current list of AXP.OS features
+# AXP.OS features
 
 ## About
 
