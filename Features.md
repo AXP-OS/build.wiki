@@ -1,6 +1,12 @@
 # Current list of AXP.OS features
 
-## Note
+## About
+
+AXP.OS is a more private and more secure aftermarket mobile operating system based on AOSP & LineageOS.
+
+The main goal of this project is providing the balance between a **privacy-focused**, **secure** while still **usable** Operating System.
+
+### Divest Notice
 
 _Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.html), see the EOL notice for Divest and its impact on AXP.OS [here](Divest_EOL)._
 
@@ -11,7 +17,7 @@ The "Regular" one is still the main flavor and so default on new devices but use
 
 |Feature|Regular|Slim|
 |-|-|-|
-|Using Graphene's [hardened malloc](https://github.com/GrapheneOS/hardened_malloc)|**X**|**X**|
+|Using Graphene's [hardened malloc](https://github.com/GrapheneOS/hardened_malloc) ([comparison](https://github.com/struct/isoalloc/blob/master/SECURITY_COMPARISON.MD))|**X**|**X**|
 |OTA (Over The Air) updates|**X**|**X**|
 |Always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)|**X**|**X**|
 |Hardened and focusing on [security and privacy](https://divestos.org/pages/technical_details#changes)|**X**|**X**|
@@ -39,3 +45,9 @@ The "Regular" one is still the main flavor and so default on new devices but use
 
 - ¹ while not supported (and not possible on bootloader-locked devices) you can flash MicroG as in LineageOS.<br/>AXP.OS [Phonesky](https://github.com/AXP-OS/packages_apps_phonesky/releases) can be installed manually (via a custom recovery: place it in `/system/priv-app/Phonesky/`).<br/>Regardless if using the MicroG FakeStore or AXP.OS Phonesky you need to follow [the setup guide](Setup#optional-activate-google-support)) as well.
 - ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to _activate_ it
+
+## OS comparison
+
+|OS|Target audience|Slim|
+|-|-|-|
+|LineageOS||
