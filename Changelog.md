@@ -28,6 +28,7 @@ this has moved to: [Divest_EOL](Divest_EOL)
 |-|-|
 |`ASB patch level`|🪩 [2025-01-05](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en)|
 |`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
+|`AXP.OS`|🪩 introducing AXP.OS [flavors](AOS‐Flavors), i.e. adding a "slim" variant of AXP.OS|
 
 ## 2024 - December
 
