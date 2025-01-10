@@ -38,4 +38,4 @@ The "Regular" one is still the main flavor and so default on new devices but use
 |Super _Privacy_ by even more extensive deblobbing and privacy-focused settings ([details](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/axpslim.vars.j2))<br/>(while reducing usability)||**X**|
 
 - ¹ while not supported (and not possible on bootloader-locked devices) you can flash MicroG as in LineageOS.<br/>AXP.OS [Phonesky](https://github.com/AXP-OS/packages_apps_phonesky/releases) can be installed manually (via a custom recovery: place it in `/system/priv-app/Phonesky/`).<br/>Regardless if using the MicroG FakeStore or AXP.OS Phonesky you need to follow [the setup guide](Setup#optional-activate-google-support)) as well.
-- ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to activate them
+- ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to _activate_ it
