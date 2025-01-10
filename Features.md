@@ -50,16 +50,16 @@ The "Regular" one is still the main flavor and so default on new devices but use
 
 The following is just a simplified comparison between some popular custom OS and is meant to give a short **overview** only (there are dozens of detailed comparisons available elsewhere).
 
-The _Main focus_ column is a bit vague or better said subjective as all OS claim to be all of these 3: User-friendly, secure and privacy-friendly. Just some doing it more intensive than others.
+The _Main focus_ column is a bit vague or better said subjective as all OS claim to be all of these 3: user-friendly, secure and privacy-friendly. Just some doing it more intensive than others.
 
 |OS|Main(!) focus|Pro|Contra|
 |-|-|-|-|
-|LineageOS|Usability|wide range of supported devices, _very high_ usability|no focus on privacy + security, only latest 3 major releases supported|
-|CalyxOS|Usability + Privacy|wide range of supported devices, _high_ usability|no focus on security|
-|GrapheneOS|Security|best in class focus on security, _good_ usability|no focus on privacy, Google Pixel devices only, usually does not support older Android versions|
-|/e/ OS|Usability|wide range of supported devices, _very high_ usability|no focus on security, does not support devices with older Android versions, late ASB patches|
-|AXP.OS|Usability, Security, Privacy|best balance between Usability, Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported|
-|AXP.OS-Slim|Security, Privacy|Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported, reduced usability compared to the regular flavor|
+|[LineageOS](http://www.lineageos.org/)|Usability|wide range of supported devices, _very high_ usability|no focus on privacy + security, only latest 3 major releases supported|
+|[CalyxOS](https://calyxos.org/)|Usability + Privacy|wide range of supported devices, _high_ usability|no focus on security|
+|[GrapheneOS](http://grapheneos.org/)|Security|best in class focus on security, _good_ usability|no focus on privacy, Google Pixel devices only, usually does not support older Android versions|
+|[/e/ OS](https://e.foundation/e-os/)|Usability|wide range of supported devices, _very high_ usability|no focus on security, does not support devices with older Android versions, late ASB patches|
+|[AXP.OS](https://axpos.org/)|Usability, Security, Privacy|best balance between Usability, Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported|
+|[AXP.OS-Slim](https://axpos.org/)|Security, Privacy|Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported, reduced usability compared to the regular flavor|
 
 Privacy examples:
 - reducing/disabling Call-Home functions
@@ -72,6 +72,6 @@ Usability examples:
 - including certain Apps
 
 Security examples:
-- quick ASB patching
+- fast ASB patching
 - (CVE related) Kernel patching
 - intensive hardening (e.g. malloc replacement)
