@@ -4,14 +4,20 @@
 
 AXP.OS is a more private and more secure aftermarket mobile operating system based on AOSP & LineageOS.
 
-The main goal of this project is providing the balance between a **privacy-focused**, **secure** while still **usable** Operating System.
+The main goal of this project is providing the balance between a **privacy-focused**, **secure** while still **usable** Operating System - even for advanced users.
+
+The _regular_ flavor of AXP.OS comes pre-rooted which is a major difference between many (if not all) other custom OS and requires to read the documentation properly and acting wisely (i.e. not installing APKs from random sources, open every link in mails you get, etc). While the OS comes pre-rooted it is not _active_ at all and requires to _actively install_ the Magisk companion app + run the requirements installer once to make it usable first. That means if you do not need root you can simply skip that step and there will be no `su` binary available at all.
+
+The _slim_ flavor on the other site does **not** come pre-rooted while it has drawbacks regarding usability and is not that intensively tested as the _regular_ one.
+
+**If you are not sure which one to choose, use the _regular_ build or ask in the support channel.**
 
 ### Divest Notice
 
 _Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.html), see the EOL notice for Divest and its impact on AXP.OS [here](Divest_EOL)._
 
 Due to this AXP.OS started in 2025 offering different [flavors](AOS‐Flavors).<br/>
-The "Regular" one is still the main flavor and so default on new devices but users [can request](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/new/choose) a "Slim" variant which gives a "Divest-like" experience.
+The _regular_ one is still the main flavor and so default on new devices but users [can request](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/new/choose) a _slim_ variant which gives a "Divest-like" experience.
 
 ## Feature comparison
 
@@ -37,7 +43,7 @@ The "Regular" one is still the main flavor and so default on new devices but use
 |[MicroG](https://microg.org/) included<br/>(**requires to explicitly enable signature spoofing**)|**X**|¹|
 |Current and MicroG compatible [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included<br/>(**must be explicitly enabled**)|**X**|¹|
 |WireGuard VPN [Kernel module](https://www.wireguard.com/compilation)|**X**|²|
-|Pre-rooted (Magisk) by [EXTENDROM_PREROOT_BOOT](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PREROOT_BOOT) - Bootloader re-lock compatible|**X**||
+|Pre-rooted (Magisk) by [EXTENDROM_PREROOT_BOOT](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PREROOT_BOOT) - Bootloader re-lock compatible<br/>(**must be explicitly enabled and activated first**)|**X**||
 |Basic support for [Widevine DRM](https://developers.google.com/widevine/drm/overview) (i.e. no SafetyNet support)|**X**||
 |Home replacement of Trebuchet by [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher)|**X**||
 |Supporting a FULL(!) app & settings [backup & restore](https://github.com/AXP-OS/build/wiki/Backup-and-Restore)|**X**||
