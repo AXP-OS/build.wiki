@@ -7,35 +7,35 @@ _Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.htm
 Due to this AXP.OS started in 2025 offering different [flavors](AOS‐Flavors).<br/>
 The "Regular" one is still the main flavor and so default on new devices but users can request a "Slim" variant which gives a "Divest-like" experience.
 
-## General
+## Feature comparison
 
-### Regular builds
+|Feature|Regular|Slim|
+|-|-|-|
+|Using Graphene's hardened malloc|**X**|**X**|
+|OTA updates|**X**|**X**|
+|Always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)|**X**|**X**|
+|Hardened and focusing on [security and privacy](https://divestos.org/pages/technical_details#changes)|**X**|**X**|
+|Extra _Privacy_ by extensive deblobbing and privacy-focused settings|**X**|**X**|
+|SELinux enforced|**X**|**X**|
+|Encryption enforced|**X**|**X**|
+|Signed (by [AXP.OS keys](https://github.com/sfX-android/update_verifier))|**X**|**X**|
+|Increased key size + hash (8192 / sha512) for signing keys wherever possible<br/>_(incl. adjustments in recovery and OTA Updater)_|**X**|**X**|
+|Advanced boot debug log ([EXTENDROM_BOOT_DEBUG](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_BOOT_DEBUG))|**X**|**X**|
+|Advanced Signature spoofing support by [EXTENDROM_SIGNATURE_SPOOFING](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_SIGNATURE_SPOOFING)<br/>(**must be explicitly enabled**)|**X**|**X**|
+|Extra Apps included by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES)<br/>_([F-Droid](https://f-droid.org/), [AuroraStore](https://f-droid.org/de/packages/com.aurora.store/), [FossifyGallery](https://f-droid.org/en/packages/org.fossify.gallery/))_|**X**|**X**|
+|extended list of F-Droid repositories ([1](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/molly.xml),[2](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/nailyk.xml),[3](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/threema.xml),[4](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/futo_org.xml))<br/>(**must be explicitly enabled**)|**X**|**X**|
+|[eSIM](https://github.com/AXP-OS/packages_apps_OpenEUICC) support (A10 and later) for devices supporting euicc<br/>(**must be explicitly enabled**)|**X**|**X**|
+|Re-locking the bootloader on supported devices|**X**|**X**|
+|Reproducible builds - see the [details](https://github.com/AXP-OS/build/wiki/Reproducible-builds)|**X**|**X**|
+|[MicroG](https://microg.org/) included<br/>(**requires to explicitly enable signature spoofing**)|**X**|¹|
+|Current and MicroG compatible [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included<br/>(**must be explicitly enabled**)|**X**|¹|
+|WireGuard VPN [Kernel module](https://www.wireguard.com/compilation)|**X**|²|
+|Pre-rooted (Magisk) by [EXTENDROM_PREROOT_BOOT](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PREROOT_BOOT) - Bootloader re-lock compatible|**X**||
+|Basic support for [Widevine DRM](https://developers.google.com/widevine/drm/overview) (i.e. no SafetyNet support)|**X**||
+|Home replacement of Trebuchet by [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher)|**X**||
+|Supporting a FULL(!) app & settings [backup & restore](https://github.com/AXP-OS/build/wiki/Backup-and-Restore)|**X**||
+|Advanced _Usability Support_ by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES)<br/>_(Magisk, MicrogGmsCore, GsfProxy, Phonesky, NeoLauncher)_|**X**||
+|Super _Privacy_ by even more extensive deblobbing and privacy-focused settings<br/>(while reducing usability)||**X**|
 
-* Using Graphene's hardened malloc
-* OTA updates
-* always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)
-* hardened and focussing on [security and privacy](https://divestos.org/pages/technical_details#changes)
-* SELinux enforced
-* Encryption enforced
-* Signed (by [AXP.OS keys](https://github.com/sfX-android/update_verifier))
-* pre-rooted (Magisk) by [EXTENDROM_PREROOT_BOOT](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PREROOT_BOOT)
-* signature spoofing support by [EXTENDROM_SIGNATURE_SPOOFING](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_SIGNATURE_SPOOFING)
-* including several apps & configurations ([extendrom_package_list](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/defaults/main.yml#L55)) by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES)
-* increased [key size + hash](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/defaults/main.yml#L65-L66) for signing keys wherever possible
-* boot debug log added ([EXTENDROM_BOOT_DEBUG](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_BOOT_DEBUG))
-* increased usability by [device specific](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/axp/common/templates) hand-picked adjustments
-* [microG](https://microg.org/) included (signature spoofing must be explicitly enabled)
-* more current(!) and microG compatible [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included (signature spoofing must be explicitly enabled)
-* WireGuard VPN [Kernel module](https://www.wireguard.com/compilation)
-* basic support for [Widevine DRM](https://developers.google.com/widevine/drm/overview) (i.e. no SafetyNet support)
-* [eSIM](https://github.com/AXP-OS/packages_apps_OpenEUICC) support (A10 and later) for devices supporting euicc
-* supporting a FULL(!) app & settings [backup & restore](https://github.com/AXP-OS/build/wiki/Backup-and-Restore)
-* locking the bootloader on supported devices
-* Home replacement of Trebuchet by [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher)
-* extended list of F-Droid repositories ([1](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/molly.xml),[2](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/nailyk.xml),[3](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/threema.xml),[4](https://github.com/sfX-android/android_vendor_extendrom/blob/main/fdroid_repos/futo_org.xml))
-* [AuroraStore](https://f-droid.org/de/packages/com.aurora.store/) included
-* reproducible builds - see the [details](https://github.com/AXP-OS/build/wiki/Reproducible-builds)
-
-### Slim builds
-
-- coming soon
+- ¹ while not supported (and not possible on bootloader-locked devices) you can flash MicroG as in LineageOS.<br/>AXP.OS [Phonesky](https://github.com/AXP-OS/packages_apps_phonesky/releases) can be installed manually (via a custom recovery: place it in `/system/priv-app/Phonesky/`).<br/>Regardless if using the MicroG FakeStore or AXP.OS Phonesky you need to follow [the setup guide](Setup#optional-activate-google-support)) as well.
+- ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to activate them
