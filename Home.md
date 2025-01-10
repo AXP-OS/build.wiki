@@ -2,8 +2,8 @@
 
 ## Most wanted
 
-- AXP.OS [features](https://github.com/AXP-OS/build/wiki/Features)
-- AXP.OS [changelogs](https://github.com/AXP-OS/build/wiki/Changelog)
+- AXP.OS [features](Features)
+- AXP.OS [changelogs](Changelog)
 - **Stay informed!** <br/>It is **HIGHLY** recommended to join the following channel as important release information, issues, unexpected upgrade pre-cautions etc will be send here first:
    - AXP.OS release notifications: [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks) (_recommended_) or [Telegram](http://t.me/sfX_ci)
 
@@ -56,7 +56,7 @@ A bridge between Matrix and Telegram has been setup so you need either a TG acco
 
 ## Known Issues & FAQ
 
-- Known issues can be found: [here](https://github.com/AXP-OS/issue-tracker/issues)
+- Known issues can be found: [here](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/)
 - The FAQ can be found: [here](Frequently-Asked-Questions)
 
 ## Troubleshooting
