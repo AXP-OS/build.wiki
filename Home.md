@@ -10,10 +10,11 @@
 ## Support
 
 1. via XDA developers forum (see the device's wiki page for a link)
-1. and/or [Matrix](https://matrix.to/#/!UNwgVhLexwNUYKFBoT:matrix.org?via=matrix.org) (_recommended_)
-1. and/or [Telegram](https://t.me/sfX_Android)
+1. and/or [Matrix](https://matrix.to/#/#axp.os:binbash.rocks) (_recommended_)
 
-A bridge between Matrix and Telegram has been setup so you need either a TG account or a Matrix account whatever you prefer most.
+### Legacy 
+
+- [Telegram](https://t.me/sfX_Android)
 
 **Note:** 
 - no support by PM/DM, see here [why](https://dm.binbash.rocks)
