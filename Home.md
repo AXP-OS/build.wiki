@@ -10,7 +10,7 @@
 ## Support
 
 1. via XDA developers forum (see the device's wiki page for a link)
-1. and/or [Matrix](https://matrix.to/#/#axp.os:binbash.rocks) (_recommended_)
+1. and/or Matrix [#AXP.OS:binbash.rocks](https://matrix.to/#/#axp.os:binbash.rocks) (_recommended_)
 
 ### Legacy 
 
