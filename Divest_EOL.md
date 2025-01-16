@@ -16,7 +16,7 @@ Main challenges which need to be solved (not ordered):
     - [ ] F-Droid release
 - [ ] Webview replacement / automating Mulch patching [4]
     - [ ] F-Droid release (undecided if)
-- [ ] Creating a `SLIM` variant targeting Divest OS users (see [#35](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/35)) [5]
+- [x] Creating a `SLIM` variant targeting Divest OS users (see [#35](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/35)) [5]
 - [ ] restructure repo organisation (see [#38](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/38))
 
 unfortunately I cannot reach the Divest OS dev since the official statement which would make several tasks way easier..
