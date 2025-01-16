@@ -2,7 +2,7 @@
 
 AXP.OS comes with a restricted and limited recovery which ensures no one can tamper with your device (as far as possible - as the bootloader cannot be locked on every device).
 
-### AXP.OS recovery
+## AXP.OS recovery
 
 The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists.
 
@@ -19,12 +19,7 @@ That means:
 - when the Updater downloaded a new build it verifies the signature and fails if it is compromised
 - when the AXP.OS recovery loads an update via ADB sideload it verifies the signature and fails if it is compromised
 
-The use of a custom recovery is strongly discouraged as it cannot (will not) verify the build signature.
-
-If you are forced to use a _custom_ recovery:
-1. download the update zip & the corresponding sha512 file
-1. verify the signature manually: with the [update_verifier](https://github.com/sfX-android/update_verifier/)
-1. alternative: verify the sha512 hash of the zip with the one from the Automation channel (not of the download website)
+Read here how and where to find those keys: [build-signatures](Signatures#build-signatures)
 
 #### Note
 
