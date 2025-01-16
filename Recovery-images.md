@@ -23,7 +23,7 @@ Read here how and where to find those keys: [build-signatures](Signatures#build-
 
 #### Note
 
-_AXP.OS comes with its own recovery so if you **flash** a custom recovery it gets overwritten on next update! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and needs to be manually re-flashed afterwards, so causing just trouble at the end._
+_AXP.OS comes with its **own** recovery so if you flash a custom recovery it might gets overwritten on next update (does not apply to devices having a dedicated recovery partition AND when they opt-out from updating the recovery)! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and last but not least in a worst case scenario it can even brick your device if your booloader is locked._
 
 ### TWRP
 
