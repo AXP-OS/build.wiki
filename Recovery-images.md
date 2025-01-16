@@ -12,6 +12,24 @@ That being said there is one **exception** to this rule: If there is a factory i
 - Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
 - Sony Xperia XZ2 Compact [(download)](https://leech.binbash.rocks:8008/axp/xz2c/recovery/)
 
+## Custom recovery
+
+AXP.OS provides OTA (Over The Air) updates which are signed with the releasekey to allow verifying the integrity of an update.
+That means:
+- when the Updater downloaded a new build it verifies the signature and fails if it is compromised
+- when the AXP.OS recovery loads an update via ADB sideload it verifies the signature and fails if it is compromised
+
+The use of a custom recovery is strongly discouraged as it cannot (will not) verify the build signature.
+
+If you are forced to use a _custom_ recovery:
+1. download the update zip & the corresponding sha512 file
+1. verify the signature manually: with the [update_verifier](https://github.com/sfX-android/update_verifier/)
+1. alternative: verify the sha512 hash of the zip with the one from the Automation channel (not of the download website)
+
+#### Note
+
+_AXP.OS comes with its own recovery so if you **flash** a custom recovery it gets overwritten on next update! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and needs to be manually re-flashed afterwards, so causing just trouble at the end._
+
 ### TWRP
 
 Sometimes it is required to boot into a more advanced recovery and while not supported you can check my own TWRP builds or the latest official ones:
@@ -46,7 +64,3 @@ or if that fails:
 fastboot flash recovery twrp.img
 fastboot reboot-recovery # or use the key combo for your device
 ~~~
-
-# Note
-
-_AXP.OS comes with its own recovery so if you **flash** a custom recovery it gets overwritten on next update! Even worse if you own a device which does not have a dedicated recovery partition (e.g. the OnePlus 6T) flashing TWRP will remove Magisk and needs to be manually re-flashed afterwards, so causing just trouble at the end._
