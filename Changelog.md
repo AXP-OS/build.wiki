@@ -22,13 +22,43 @@ this has moved to: [Divest_EOL](Divest_EOL)
 ## [WIP] 2025 - January
 
 > [!IMPORTANT]
-> If you haven't read the Divest EOL statement, please do so: [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)
+> - If you haven't read the Divest EOL statement, please do so: [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)
+> - Due to this and the massive amount of work this brings the January builds will delay and require manual changes by the user 
 
 |Section|Comment|
 |-|-|
 |`ASB patch level`|🪩 [2025-01-05](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en)|
 |`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
 |`AXP.OS`|🪩 introducing AXP.OS [flavors](AOS‐Flavors), i.e. adding a "slim" variant of AXP.OS|
+
+#### :warning: This update requires manual interaction
+
+In order to remove the current outdated Divest F-Droid repositories you have to:
+1. long press the F-Droid icon
+1. choose `App info`
+1. choose `Storage & Cache`
+1. choose `Clear Storage` (_Cache_ is not enough)
+1. open F-Droid and in `Settings` -> `Repositories` check if
+   1. the Divest repos are **gone**
+   1. the following repos must be there (all _disabled_): `Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`
+
+### Patches / Reproducible builds
+
+see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
+
+|Device|Manifest & Release date|
+|-|-|
+|Google Pixel 4a (sunfish)|[2025-01-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_sunfish_a13)|
+|Google Pixel 6a (bluejay)|[2025-01-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_bluejay_a13)|
+|Google Pixel 7a (lynx)|[2025-01-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_lynx_a13)|
+|Google Pixel 7 pro (cheetah)|[2025-01-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_cheetah_a13)|
+|LG G4 (h815)|[2025-01-WIP_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_g4_a11)|
+|OnePlus 6 (enchilada)|[2025-01-WIP_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_enchilada_a13)|
+|OnePlus 6T (fajita)|[2025-01-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_fajita_a13)|
+|OnePlus 7T pro (hotdog)|[2025-01-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_hotdog_a13)|
+|Samsung J5 Pro (j5y17lte)|[2025-01-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_j5y17lte_a10)|
+|Samsung S5 (klte)|[2025-01-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_klte_a11)|
+
 
 ## 2024 - December
 
