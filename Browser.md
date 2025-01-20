@@ -1,0 +1,44 @@
+## About
+
+AXP.OS comes with its own WebView implementation and a default browser both [build](https://code.binbash.rocks:8443/AXP.OS/webview_mulch) by the AXP.OS project.
+
+Since WebView and Browser are _built-in_ they are automatically kept updated with OS updates.<br/> 
+Out-of-Band updates can be installed manually via: [Releases](https://codeberg.org/AXP-OS_releases/webview_mulch/releases).<br/>
+The builds there are properly signed so you can safely use them without trouble on next OTA update. 
+
+_Note: At the moment it is unclear if or when there will be a F-Droid release for any of it._
+
+### Features
+
+- [Chromium](https://www.chromium.org/Home/)-based
+- Security focused (using [Vanadium's](https://github.com/GrapheneOS/Vanadium) patches)
+- Minimizing anti-features
+- While there are some privacy patches applied becoming a "privacy" browser is out of scope
+- See the [README](https://code.binbash.rocks:8443/AXP.OS/webview_mulch) for technical details and all credits
+
+### Recommended settings
+
+Some of these settings may not be available or may already be set depending on browser.
+The cowboy 🤠 emoji is used to denote settings recommended for advanced/less annoyed users.
+
+(Credits to [DivestOS](https://divestos.org/pages/browsers#tuningChromium))
+
+* 🤠 Privacy and security > Clear browsing data > At Startup > Check all boxes below
+* Privacy and security > Safe Browsing > Standard protection
+* 🤠 Privacy and security > Safe Browsing > Enhanced protection, at the cost of potentially reduced privacy
+* Privacy and security > Always use secure connections > Enabled
+* Privacy and security > Cross-origin referrer policy > Disable cross-origin referrer
+* Privacy and security > WebRTC IP handling policy > Disable non-proxied UDP
+* Privacy and security > Send a "Do Not Track" request > Enabled
+* Privacy and security > Preload pages > No preloading
+* 🤠 Privacy and security > Close (all open) tabs on exit > Enabled
+* Site Settings > Motion sensors > Blocked
+* Site Settings > JavaScript JIT > Blocked
+* Site settings > Protected content > Blocked
+* Site settings > Auto-verify > Disabled
+* Navigate to chrome://flags > Darken websites checkbox in themes setting > Enabled > Relaunch
+    * Google services > Help improve Chrome's features and performance > Disabled
+    * Google services > Make searches and browsing better > Disabled
+    * Privacy and security > Ad privacy > Ad topics > Disabled
+    * Privacy and security > Ad privacy > Site-suggested ads > Disabled
+    * Privacy and security > Ad privacy > Ad measurement > Disabled
