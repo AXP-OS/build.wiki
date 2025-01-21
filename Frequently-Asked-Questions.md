@@ -56,3 +56,11 @@ yes/no but here are some great lists containing FOSS alternative apps:
 ## Google Play services update?
 
 If you using Google play it might want updating the Google play services. Please see here for details and changes: [Google System Updates](https://support.google.com/product-documentation/answer/14343500?hl=en)
+
+## Is there a list where the source code is hosted?
+
+1. **main** source code: https://code.binbash.rocks/AXP.OS
+2. **mirror** of 1: https://codeberg.org/AXP-OS/
+3. public **releases**: https://codeberg.org/AXP-OS_releases
+4. public repos: https://code.binbash.rocks/AXP.OS-public
+5. repos used for **reproducible builds**: https://github.com/AXP-OS
