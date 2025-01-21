@@ -1,10 +1,10 @@
 ## About
 
-AXP.OS comes with its own WebView implementation and a default browser both [build](https://code.binbash.rocks:8443/AXP.OS/webview_mulch) by the AXP.OS project.
+AXP.OS comes with its own WebView implementation and a default browser named [AOSmium](https://code.binbash.rocks:8443/AXP.OS/app_aosmium) and build by the AXP.OS project.
 
 Since WebView and Browser are _built-in_ they are automatically kept updated with OS updates.<br/> 
-Out-of-Band updates can be installed manually via: [Releases](https://codeberg.org/AXP-OS_releases/webview_mulch/releases).<br/>
-The builds there are properly signed so you can safely use them without trouble on next OTA update. 
+Out-of-Band updates can be installed manually via: [Releases](https://codeberg.org/AXP-OS_releases/app_aosmium/releases).<br/>
+The builds there are properly signed so you can safely use them without trouble on next OTA update.
 
 _Note: At the moment it is unclear if or when there will be a F-Droid release for any of it._
 
