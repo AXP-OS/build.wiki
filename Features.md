@@ -19,7 +19,7 @@ _Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.htm
 Due to this AXP.OS started in 2025 offering different [flavors](AOS‐Flavors).<br/>
 The _regular_ one is still the main flavor and so default on new devices but users [can request](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/new/choose) a _slim_ variant which gives a "Divest-like" experience.
 
-## Feature comparison
+## Flavor comparison
 
 |Feature|Regular|Slim|
 |-|-|-|
@@ -27,11 +27,12 @@ The _regular_ one is still the main flavor and so default on new devices but use
 |OTA (Over The Air) updates|**X**|**X**|
 |Always current [ASB patches](https://source.android.com/docs/security/bulletin) (backported where necessary)|**X**|**X**|
 |Hardened and focusing on [security and privacy](https://divestos.org/pages/technical_details#changes)|**X**|**X**|
+|Hardened [Browser & WebView](Browser) by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES) |**X**|**X**|
 |Extra _Privacy_ by extensive [deblobbing](https://github.com/AXP-OS/build/blob/axp/Scripts/Common/Deblob.sh) and privacy-focused settings ([config](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/axp.vars.j2))|**X**||
 |Super _Privacy_ by even **more extensive** [deblobbing](https://github.com/AXP-OS/build/blob/axp/Scripts/Common/Deblob.sh) and privacy-focused settings ([config](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/templates/axpslim.vars.j2))<br/>(while reducing usability)||**X**|
 |SELinux enforced|**X**|**X**|
 |Data encryption enforced|**X**|**X**|
-|Signed (by [AXP.OS keys](https://github.com/sfX-android/update_verifier))|**X**|**X**|
+|Signed (by [AXP.OS keys](Signatures))|**X**|**X**|
 |Increased key size + hash (8192 / sha512) for signing keys wherever possible<br/>_(incl. adjustments in recovery and OTA Updater)_|**X**|**X**|
 |Advanced boot debug log ([EXTENDROM_BOOT_DEBUG](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_BOOT_DEBUG))|**X**|**X**|
 |Advanced Signature spoofing support by [EXTENDROM_SIGNATURE_SPOOFING](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_SIGNATURE_SPOOFING)<br/>(**must be explicitly enabled**)|**X**|**X**|
@@ -47,6 +48,7 @@ The _regular_ one is still the main flavor and so default on new devices but use
 |Basic (i.e. w/o SafetyNet) support for [Widevine DRM](https://developers.google.com/widevine/drm/overview)|**X**||
 |Supporting a FULL(!) app & settings [backup & restore](Backup-and-Restore)|**X**||
 |Advanced _Usability Support_ by [EXTENDROM_PACKAGES](https://github.com/sfX-android/android_vendor_extendrom/wiki/EXTENDROM_PACKAGES)<br/>_(Magisk, MicrogGmsCore, GsfProxy, Phonesky, [NeoLauncher](https://github.com/NeoApplications/Neo-Launcher))_|**X**||
+|On **device*** testing before release<br/>_(*for devices marked as "[verified by the AXP Team](support-levels)")_|**X**||
 
 - ¹ while not supported (and not possible on bootloader-locked devices) you can flash MicroG as in LineageOS.<br/>AXP.OS [Phonesky](https://github.com/AXP-OS/packages_apps_phonesky/releases) can be installed manually (via a custom recovery: place it in `/system/priv-app/Phonesky/`).<br/>Regardless if using the MicroG FakeStore or AXP.OS Phonesky you need to follow [the setup guide](Setup#optional-activate-google-support)) as well.
 - ² some kernels have the wireguard patches already included - the Slim flavor will not remove them while you need root to _activate_ it
@@ -64,7 +66,7 @@ The _Main focus_ column is a bit vague or better said subjective as all OS claim
 |[GrapheneOS](http://grapheneos.org/)|Security|best in class focus on security, _good_ usability|no focus on privacy, Google Pixel devices only, usually does not support older Android versions|
 |[/e/ OS](https://e.foundation/e-os/)|Usability, Privacy|wide range of supported devices, _very high_ usability|no focus on security, does not support devices with older Android versions, late ASB patches|
 |[AXP.OS](https://axpos.org/)|Usability, Security, Privacy|best balance between Usability, Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported|
-|[AXP.OS-Slim](https://axpos.org/)|Security, Privacy|Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported, reduced usability compared to the regular flavor|
+|[AXP.OS-slim](https://axpos.org/)|Security, Privacy|Security, Privacy, supports devices with older Android versions|only a subset of LineageOS devices currently supported, reduced usability compared to the regular flavor|
 
 Privacy examples:
 - reducing/disabling Call-Home functions
