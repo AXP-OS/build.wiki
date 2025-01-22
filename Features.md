@@ -57,9 +57,11 @@ The _regular_ one is still the main flavor and so default on new devices but use
 
 The following is just a **simplified** comparison between some popular custom OS and is meant to give a short **overview** only (there are dozens of detailed comparisons available elsewhere).
 
-An example of a detailed comparison (_even though without AXP.OS_) can be found [here](https://eylenburg.github.io/android_comparison.htm).
+Examples of more detailed comparisons (_even though without AXP.OS_) can be found:
+- [here](https://eylenburg.github.io/android_comparison.htm) or
+- [here](https://eylenburg.github.io/old/android_comparison_2024old.htm) (_hint:  AXP.OS was based on Divest until Dec 2024_)
 
-The _Main focus_ column is a bit vague or better said subjective as all OS claim to be all of these 3: user-friendly, secure and privacy-friendly. Just some doing it more intensive than others.
+The _Main(!) focus_ column is a bit vague or better said subjective as all OS claim to be all of these 3: user-friendly, secure and privacy-friendly.<br/>Just some doing it more **intensive** than others.
 
 |OS|Main(!) focus|Pro|Contra|
 |-|-|-|-|
