@@ -17,7 +17,7 @@ The _slim_ flavor on the other site does **not** come pre-rooted while it has dr
 _Up to `Dec 2024` AXP.OS was based on [Divest OS](https://divestos.org/index.html), see the EOL notice for Divest and its impact on AXP.OS [here](Divest_EOL)._
 
 Due to this AXP.OS started in 2025 offering different [flavors](AOS‐Flavors).<br/>
-The _regular_ one is still the main flavor and so default on new devices but users [can request](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/new/choose) a _slim_ variant which gives a "Divest-like" experience.
+The _regular_ one is still the main flavor and so default on new devices but users [can request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/new/choose) a _slim_ variant which gives a "Divest-like" experience.
 
 ## Flavor comparison
 
