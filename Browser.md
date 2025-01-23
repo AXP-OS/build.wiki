@@ -13,6 +13,7 @@ _Note: At the moment it is unclear if or when there will be an F-Droid version f
 ### Features
 
 - [Chromium](https://www.chromium.org/Home/)-based
+- Fork of [Mulch](https://gitlab.com/divested-mobile/mulch) by the Divested Computing Group
 - Security focused (using [Vanadium's](https://github.com/GrapheneOS/Vanadium) patches)
 - Minimizing anti-features
 - While there are some privacy patches applied becoming a "privacy" browser is out of scope
