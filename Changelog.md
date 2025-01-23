@@ -23,13 +23,23 @@ this has moved to: [Divest_EOL](Divest_EOL)
 
 > [!IMPORTANT]
 > - If you haven't read the Divest EOL statement, please do so: [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)
-> - Due to this and the massive amount of work this brings the January builds will delay and require manual changes by the user 
+> - Due to this and the massive amount of work this brings the January builds will delay and require manual changes by the user
+> - Even though good progress has been made there is still an open issue regarding the Kernel patching process. Due to several open questions the builds will not receive any kernel related patches for January. The current plan is to have them implemented with the February releases.
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|🪩 [2025-01-05](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en)|
+|`ASB patch level`|🪩 [2025-01-01](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en) (see above hint why its not **-05**)|
+|`AXP.OS`|🪩 introducing AXP.OS [flavors](AOS‐Flavors), i.e. offering a "slim" variant of AXP.OS|
+|`AXP.OS`|🪩 replaced deprecated Divest blocklist with [Multi PRO by hagezi](https://github.com/hagezi/dns-blocklists?tab=readme-ov-file#ledger-multi-pro---extended-protection-recommended-)|
+|`AXP.OS`|🪩 replaced deprecated Mulch WebView with AOSmium WebView|
+|`AXP.OS`|🪩 removed deprecated Divest F-Droid repositories|
+|`AXP.OS`|🪩 added Cromite as an extra F-Droid repository|
+|`AXP.OS`|🪩 introducing AOSmium Browser - The AXP.OS Browser|
+|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.24](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.24)|
+|`AXP.OS`|🎁 _Play Store_ updated to [v44.5.23-23_84452300](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/44.5.23-23_84452300)|
+|`AXP.OS`|🎁 _microG_ updated to [v0.3.6.244735](https://github.com/microg/GmsCore/releases/tag/v0.3.6.244735)|
 |`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
-|`AXP.OS`|🪩 introducing AXP.OS [flavors](AOS‐Flavors), i.e. adding a "slim" variant of AXP.OS|
+
 
 #### :warning: This update requires manual interaction
 
