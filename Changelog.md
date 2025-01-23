@@ -71,14 +71,14 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
 |Device|Manifest & Release date|
 |-|-|
-|Google Pixel 4a (sunfish)|[2025-01-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_sunfish_a13)|
-|Google Pixel 6a (bluejay)|[2025-01-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_bluejay_a13)|
-|Google Pixel 7a (lynx)|[2025-01-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_lynx_a13)|
-|Google Pixel 7 pro (cheetah)|[2025-01-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_cheetah_a13)|
+|Google Pixel 4a (sunfish)|[2025-01-23_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_sunfish_a13)|
+|Google Pixel 6a (bluejay)|[2025-01-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_bluejay_a13)|
+|Google Pixel 7a (lynx)|[2025-01-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_lynx_a13)|
+|Google Pixel 7 pro (cheetah)|[2025-01-22_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-22_cheetah_a13)|
 |LG G4 (h815)|[2025-01-WIP_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_g4_a11)|
-|OnePlus 6 (enchilada)|[2025-01-WIP_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_enchilada_a13)|
-|OnePlus 6T (fajita)|[2025-01-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_fajita_a13)|
-|OnePlus 7T pro (hotdog)|[2025-01-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_hotdog_a13)|
+|OnePlus 6 (enchilada)|[2025-01-WIP_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_enchilada_a13)|
+|OnePlus 6T (fajita)|[2025-01-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-22_fajita_a13)|
+|OnePlus 7T pro (hotdog)|[2025-01-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_hotdog_a13)|
 |Samsung J5 Pro (j5y17lte)|[2025-01-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_j5y17lte_a10)|
 |Samsung S5 (klte)|[2025-01-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_klte_a11)|
 
