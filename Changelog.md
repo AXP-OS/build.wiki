@@ -7,9 +7,22 @@ This lists the **most notable** changes in AXP.OS <br/>
 - 💡 = general info
 - ✨ = new device
 
-# DivestOS EOL (2024-12-23)
+#### `ASB patch level`
 
-this has moved to: [Divest_EOL](Divest_EOL)
+Each month Google releases an Android Security Bulletin ("ASB") which contains important patches and marked with 2 different patch dates ([details](https://source.android.com/docs/security/bulletin/2025-01-01#Common-questions-and-answers)).
+
+The following explains their meaning for AXP.OS:
+
+|Patch date|STOCK OS|AXP.OS|
+|-|-|-|
+|`YYYY-MM-01`|Android platform fixes|Android platform fixes|
+|`YYYY-MM-05`|Upstream Linux kernel fixes,<br/>Fixes from SOC manufacturers|Upstream Linux kernel fixes<br/>Fixes from SOC manufacturers*|
+
+> [!IMPORTANT]
+> - Fixes from SOC manufacturers can be provided for modern (i.e. still vendor supported) devices only. Many devices get these updates for a short period of time only.
+> - Fixes from SOC manufacturers are always bound to the Android version of the AXP.OS version (_i.e. if AXP.OS is A13 and there are A14 SOC patches they cannot be applied_).
+
+# Most notable changes
 
 ## Missing testers
 
