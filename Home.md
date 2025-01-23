@@ -57,7 +57,7 @@
 
 ## Known Issues & FAQ
 
-- Known issues can be found: [here](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/)
+- Known issues can be found: [here](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/)
 - The FAQ can be found: [here](Frequently-Asked-Questions)
 
 ## Troubleshooting
