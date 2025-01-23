@@ -47,6 +47,7 @@ The following explains their meaning for AXP.OS:
 |`AXP.OS`|🪩 introducing [AOSmium Browser](https://github.com/AXP-OS/build/wiki/Browser) - The AXP.OS Browser|
 |`AXP.OS`|🪩 replaced deprecated Mulch WebView with [AOSmium WebView](https://github.com/AXP-OS/build/wiki/Browser)|
 |`AXP.OS`|🪩 removed deprecated Divest F-Droid repositories|
+|`AXP.OS`|🪩 removed deprecated Divest Apps (_Support, Mull shim_)|
 |`AXP.OS`|🪩 added Cromite as an extra F-Droid repository|
 |`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.24](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.24)|
 |`AXP.OS`|🎁 _Play Store_ updated to [v44.5.23-23_84452300](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/44.5.23-23_84452300)|
