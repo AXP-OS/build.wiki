@@ -72,7 +72,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
 |Device|Manifest & Release date|
 |-|-|
-|Google Pixel 4a (sunfish)|[2025-01-23_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_sunfish_a13)|
+|Google Pixel 4a (sunfish)|[2025-01-24_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_sunfish_a13)|
 |Google Pixel 6a (bluejay)|[2025-01-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_bluejay_a13)|
 |Google Pixel 7a (lynx)|[2025-01-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_lynx_a13)|
 |Google Pixel 7 pro (cheetah)|[2025-01-22_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-22_cheetah_a13)|
