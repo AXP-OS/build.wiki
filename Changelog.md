@@ -54,6 +54,7 @@ The following explains their meaning for AXP.OS:
 |`AXP.OS`|🎁 _Play Store_ updated to [v44.5.23-23_84452300](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/44.5.23-23_84452300)|
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.6.244735](https://github.com/microg/GmsCore/releases/tag/v0.3.6.244735)|
 |`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
+|`AXP.OS`|✨ added: Oneplus 6T - **SLIM** [fajita](fajita)|
 
 
 ### :warning: This update requires manual interaction
@@ -79,18 +80,18 @@ Besides the security focused [AOSmium](Browser) Browser provided by the AXP.OS p
 
 see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
 
-|Device|Manifest & Release date|
-|-|-|
-|Google Pixel 4a (sunfish)|[2025-01-24_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_sunfish_a13)|
-|Google Pixel 6a (bluejay)|[2025-01-24_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_bluejay_a13)|
-|Google Pixel 7a (lynx)|[2025-01-24_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_lynx_a13)|
-|Google Pixel 7 pro (cheetah)|[2025-01-23_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_cheetah_a13)|
-|LG G4 (h815)|[2025-01-WIP_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_g4_a11)|
-|OnePlus 6 (enchilada)|[2025-01-23_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_enchilada_a13)|
-|OnePlus 6T (fajita)|[2025-01-24_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_fajita_a13)|
-|OnePlus 7T pro (hotdog)|[2025-01-24_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_hotdog_a13)|
-|Samsung J5 Pro (j5y17lte)|[2025-01-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_j5y17lte_a10)|
-|Samsung S5 (klte)|[2025-01-24_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-24_klte_a11)|
+|Device|Manifest & Release date (Regular)|Manifest & Release date (Slim)|
+|-|-|-|
+|Google Pixel 4a (sunfish)|[2025-01-24_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_sunfish_a13)||
+|Google Pixel 6a (bluejay)|[2025-01-24_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_bluejay_a13)||
+|Google Pixel 7a (lynx)|[2025-01-24_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_lynx_a13)||
+|Google Pixel 7 pro (cheetah)|[2025-01-23_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_cheetah_a13)||
+|LG G4 (h815)|[2025-01-WIP_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_g4_a11)||
+|OnePlus 6 (enchilada)|[2025-01-23_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_enchilada_a13)||
+|OnePlus 6T (fajita)|[2025-01-24_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_fajita_a13)|[2025-01-25_fajita_a13_slim](https://github.com/AXP-OS/manifest/blob/2025-01-25_fajita_a13_slim)|
+|OnePlus 7T pro (hotdog)|[2025-01-24_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_hotdog_a13)||
+|Samsung J5 Pro (j5y17lte)|[2025-01-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_j5y17lte_a10)||
+|Samsung S5 (klte)|[2025-01-24_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-24_klte_a11)||
 
 
 ## 2024 - December
