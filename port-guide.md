@@ -61,7 +61,7 @@ Testing feedback required:
 ```
 
 ```
-## Tested AXP.OS core features
+## Tested AXP.OS (Regular) core features
 
 - [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
 - [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `dos.pXXX` inside the version string)
@@ -82,6 +82,22 @@ Testing feedback required:
 - [ ] `OEM unlock` option is **NOT** shown in developer options
 ```
 
+```
+## Tested AXP.OS (Slim) core features
+
+- [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
+- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `dos.pXXX` inside the version string)
+- [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
+- [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
+- [ ] microG install test (`microG Settings -> Selftest -> ensure all checkboxes are ticked`)
+- [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
+- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
+- [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki#installation-guides))
+- [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find molly, nailyk, threema, futo_org`)
+- [ ] AuroraStore App included
+- [ ] OTA update
+- [ ] `OEM unlock` option is **NOT** shown in developer options
+```
 
 # Requirements
 
