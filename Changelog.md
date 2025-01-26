@@ -82,7 +82,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |OnePlus 6T (fajita)|[2025-01-24_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_fajita_a13)|
 |OnePlus 7T pro (hotdog)|[2025-01-24_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_hotdog_a13)|
 |Samsung J5 Pro (j5y17lte)|[2025-01-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_j5y17lte_a10)|
-|Samsung S5 (klte)|[2025-01-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_klte_a11)|
+|Samsung S5 (klte)|[2025-01-24_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-24_klte_a11)|
 
 
 ## 2024 - December
