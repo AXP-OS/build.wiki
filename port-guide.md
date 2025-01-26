@@ -75,7 +75,7 @@ Testing feedback required:
 - [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
 - [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki#installation-guides))
 - [ ] Home Launcher Neo Launcher included
-- [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find molly, nailyk, threema, futo_org`)
+- [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`)
 - [ ] AuroraStore App included
 - [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki#installation-guides). Add the output in a comment)
 - [ ] OTA update
@@ -93,7 +93,7 @@ Testing feedback required:
 - [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
 - [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
 - [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki#installation-guides))
-- [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find molly, nailyk, threema, futo_org`)
+- [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`)
 - [ ] AuroraStore App included
 - [ ] OTA update
 - [ ] `OEM unlock` option is **NOT** shown in developer options
