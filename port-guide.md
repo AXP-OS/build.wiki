@@ -24,9 +24,9 @@ _Please note: Even if this does not happen often, it may turn out during this pr
 - [ ] **_OPTIONAL_** (_only required when a device is NOT(!) supported by DOS_):
     - [ ] enable [verity](https://github.com/AXP-OS/build/blob/a4536167f37731618f83045b9996cf9b4552520b/Scripts/Common/Enable_Verity.sh#L293)
     - [ ] if kernel defconfig can't be found: add it manually to [getDefconfig](https://github.com/AXP-OS/build/blob/a1508ef817cded844cb984131e0868b2cbc84801/Scripts/Common/Functions.sh#L873)
-    - [ ] if it does not _compile_: follow [generate & test kernel patches](https://github.com/AXP-OS/build/wiki/port-guide#generate--test-kernel-patches) and add exceptions to [Fix_CVE_Patchers.sh](https://github.com/AXP-OS/build/blob/axp/Scripts/Common/Fix_CVE_Patchers.sh)
+    - [ ] if it does not _compile_: follow [generate & test kernel patches](port-guide#generate--test-kernel-patches) and add exceptions to [Fix_CVE_Patchers.sh](https://github.com/AXP-OS/build/blob/axp/Scripts/Common/Fix_CVE_Patchers.sh)
     - [ ] if it does not _boot_: overwrite the device default CONFIG (e.g. like [this](https://github.com/sfX-android/automation_scripts/blob/d20f7dce494c72e956eb4e7efde2c0705cb969b3/roles/axp/common/templates/divested.vars.j5y17lte.j2#L13C8-L13C28))
-- [ ] test all AXP.OS [core features](https://github.com/AXP-OS/build/wiki/Features)
+- [ ] test all AXP.OS [core features](Features)
 - [ ] if applicable: test bootloader re-lock
 - [ ] add device to [the AXP.OS wiki](https://github.com/AXP-OS/build/wiki)
 - [ ] prepare DL+OTA server
@@ -64,20 +64,20 @@ Testing feedback required:
 ## Tested AXP.OS (Regular) core features
 
 - [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
-- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `dos.pXXX` inside the version string)
+- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `-pXXX` inside the version string)
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
-- [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
+- [ ] signature spoofing support (see Enable [Google Support](Setup#optional-activate-google-support))
 - [ ] microG included (`microG Settings -> Selftest -> ensure all checkboxes are ticked`)
 - [ ] current [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included
 - [ ] Enable WireGuard VPN Kernel module (`Wireguard App -> grant root -> enable kernel support in settings`)
-- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
-- [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki#installation-guides))
+- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](Frequently-Asked-Questions#esim-management))
+- [ ] locking the bootloader on supported devices (see the device [wiki page](installation-guides))
 - [ ] Home Launcher Neo Launcher included
 - [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`)
 - [ ] AuroraStore App included
-- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki#installation-guides). Add the output in a comment)
+- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](installation-guides). Add the output in a comment)
 - [ ] OTA update
 - [ ] `OEM unlock` option is **NOT** shown in developer options
 ```
@@ -86,13 +86,15 @@ Testing feedback required:
 ## Tested AXP.OS (Slim) core features
 
 - [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
-- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `dos.pXXX` inside the version string)
+- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `-pXXX` inside the version string)
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
+- [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
 - [ ] microG install test (`microG Settings -> Selftest -> ensure all checkboxes are ticked`)
-- [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
-- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://divestos.org/pages/faq#activateEUICC))
-- [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki#installation-guides))
+- [ ] signature spoofing support (see Enable [Google Support](Setup#optional-activate-google-support))
+- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](Frequently-Asked-Questions#esim-management))
+- [ ] locking the bootloader on supported devices (see the device [wiki page](installation-guides))
+- [ ] Home Launcher Neo Launcher included
 - [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`)
 - [ ] AuroraStore App included
 - [ ] OTA update
