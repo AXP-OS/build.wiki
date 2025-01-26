@@ -73,7 +73,7 @@ In order to remove the current outdated Divest F-Droid repositories you have to:
 
 If you have installed the Divest Browser **Mull** it is strongly advised you uninstall it **immediately** as it will not receive any updates and is deprecated.
 
-Besides the security focused [AOSmium](Browser) Browser by AXP.OS there are also other privacy focused [alternatives](https://github.com/pluja/awesome-privacy?tab=readme-ov-file#android--ios-1).
+Besides the security focused [AOSmium](Browser) Browser provided by the AXP.OS project there are also other privacy focused [alternatives](https://github.com/pluja/awesome-privacy?tab=readme-ov-file#android--ios-1).
 
 ### Patches / Reproducible builds
 
