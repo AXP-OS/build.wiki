@@ -56,7 +56,9 @@ The following explains their meaning for AXP.OS:
 |`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
 
 
-#### :warning: This update requires manual interaction
+### :warning: This update requires manual interaction
+
+#### F-Droid
 
 In order to remove the current outdated Divest F-Droid repositories you have to:
 1. long press the F-Droid icon
@@ -66,6 +68,12 @@ In order to remove the current outdated Divest F-Droid repositories you have to:
 1. open F-Droid and in `Settings` -> `Repositories` check if
    1. the Divest repos are **gone**
    1. the following repos must be there (all _disabled_): `Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`
+
+#### Mull Browser
+
+If you have installed the Divest Browser **Mull** it is strongly advised you uninstall it **immediately** as it will not receive any updates and is deprecated.
+
+Besides the security focused [AOSmium](Browser) Browser by AXP.OS there are also other privacy focused [alternatives](https://github.com/pluja/awesome-privacy?tab=readme-ov-file#android--ios-1).
 
 ### Patches / Reproducible builds
 
