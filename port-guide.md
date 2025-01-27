@@ -63,8 +63,9 @@ Testing feedback required:
 ```
 ## Tested AXP.OS (Regular) core features
 
-- [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
-- [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `-pXXX` inside the version string)
+- [ ] current ASB patch - System (`Android Settings -> Info/About Phone -> Android Version` must be current)
+- [ ] current ASB patch - Kernel (`Android Settings -> Info/About Phone -> Kernel version -> build date` must be current. Kernel version must have `-pXXX` inside the version string)
+- [ ] paste a screenshot of the Android version screen (must show `AXP.OS version, Android security update, Kernel version`)
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
@@ -89,6 +90,7 @@ Testing feedback required:
 
 - [ ] current ASB patch - System (`Android Settings -> Info/About -> Android Version` must be current)
 - [ ] current ASB patch - Kernel (`Android Settings -> Info/About -> Kernel version -> build date` must be current. Kernel version must have `-pXXX` inside the version string)
+- [ ] paste a screenshot of the Android version screen (must show `AXP.OS version, Android security update, Kernel version`)
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
