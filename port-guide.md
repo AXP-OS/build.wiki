@@ -90,8 +90,10 @@ Testing feedback required:
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
-- [ ] microG install test (`microG Settings -> Selftest -> ensure all checkboxes are ticked`)
-- [ ] signature spoofing support (see Enable [Google Support](Setup#optional-activate-google-support))
+- [ ] microG install test (microG is NOT included within Slim builds but its usage has been prepared):
+    - [ ] Install [microG](https://github.com/microg/GmsCore/wiki/Installation)
+    - [ ] signature spoofing support (see Enable [Google Support](Setup#optional-activate-google-support))
+    - [ ]`microG Settings -> Selftest -> ensure all checkboxes are ticked`
 - [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](Frequently-Asked-Questions#esim-management))
 - [ ] locking the bootloader on supported devices (see the device [wiki page](installation-guides))
 - [ ] Home Launcher Neo Launcher included
