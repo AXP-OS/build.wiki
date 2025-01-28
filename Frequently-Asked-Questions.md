@@ -7,7 +7,7 @@ AXP.OS is based on Divest OS and so you definitively should check out the FAQ an
 
 ## eSIM management
 
-While it is noted in the Divest OS FAQ, here a short notice how to enable this as well:
+eSIM Management is not enabled by default and available on supported devices only.
 
 on supported devices you can enable the virtual SIM (eSIM / eUICC) support via `Android Settings -> Security -> "Enable eUICC management"`.
 
