@@ -134,13 +134,14 @@ When sharing logs or longer texts it is recommended a so-called "paste service".
 
 Here are some examples (use your fav search engine to find more):
 
+* https://privatebin.at/
+* https://paste.binbash.rocks:8999/ | https://paste.axpos.org:8999/
 * https://hastebin.com/
 * https://controlc.com/
-* https://justpaste.me/
 * https://privatebin.net/
 * https://pastebin.com/
-* https://gist.github.com/ **(no size limit!)**
-* https://gitlab.com/dashboard/snippets **(no size limit!)**
+* https://gist.github.com/ (no size limit! req. login)
+* https://gitlab.com/dashboard/snippets (no size limit! req. login)
 
 There you will always have an option **how long** you want to store that paste:
 
