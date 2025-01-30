@@ -2,7 +2,7 @@
 
 Since the hard "over and out" cut ([source](https://divestos.org/pages/news#end)) of Divest OS it was unclear if and how AXP.OS will continue.
 
-State: `2025-01-21`
+State: `2025-01-30`
 
 ## Tasks
 
@@ -30,7 +30,7 @@ and it already has been [started to work](https://github.com/sfX-android/automat
 
 - [2] The **ASB patching** process has been adapted and [implemented](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/axp/common/tasks/main.yml#L38-L41) via Ansible.
 
-- [3] **Hypatia** has been [forked](https://github.com/AXP-OS/packages_apps_hypatia) already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been [automated](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/hypatiadb) to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though. In any case it is planned to make it available via F-Droid.
+- [3] **Hypatia** has been [forked](https://code.binbash.rocks/AXP.OS/packages_apps_LoveLaceAV) already, a server has been setup, ci/cd building of the apk works and half of the dozens of signature sources have been [automated](https://github.com/sfX-android/automation_scripts/tree/ansible/roles/hypatiadb) to fetch and convert for hypatia. Atm it is unclear how the project will be named and when it will been released officially though. In any case it is planned to make it available via F-Droid.
 
 - [4] **Webview** has been forked and is [available](Browser) already.
 
