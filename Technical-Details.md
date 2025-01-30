@@ -62,7 +62,8 @@ We currently support several Android versions. We try our best to ensure parity 
 
 ##### Included Apps[¶](#includedApps)
 
-*   see [FEATURES](Features#flavor-comparison)
+*   Etar: An improved calendar app. Replaces AOSP Calendar
+*   for the rest see [FEATURES](Features#flavor-comparison)
 
 ##### android_art
 
