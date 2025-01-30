@@ -2,8 +2,8 @@
 
 ## Most wanted
 
-- AXP.OS [features](Features)
-- AXP.OS [changelogs](Changelog)
+- AXP.OS [FEATURES](Features)
+- AXP.OS [CHANGELOG](Changelog)
 - **Stay informed!** <br/>It is **HIGHLY** recommended to join the following channel as important release information, issues, unexpected upgrade pre-cautions etc will be send here first:
    - AXP.OS release notifications: [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks) (_recommended_) or [Telegram](http://t.me/sfX_ci)
 
