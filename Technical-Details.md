@@ -62,11 +62,7 @@ We currently support several Android versions. We try our best to ensure parity 
 
 ##### Included Apps[¶](#includedApps)
 
-*   F-Droid An app catalog for FOSS apps
-*   Etar: An improved calendar app. Replaces AOSP Calendar
-*   Mull: A browser hardened against trackers by default. Replaces AOSP Browser/LineageOS Jelly
-*   Fossify Gallery: An improved gallery app. Replaces AOSP Gallery
-*   S: GrapheneOS Camera: A secure and user friendly camera app. Replaces Camera2/Snap.
+*   see [FEATURES](Features#flavor-comparison)
 
 ##### android_art
 
