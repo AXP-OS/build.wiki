@@ -3,7 +3,7 @@ Technical Details
 
 The whole document is a markdown replacement of the original made by: [Divested Mobile Group](https://web.archive.org/web/20241231213231/https://divestos.org/pages/technical_details), so all credits goes to them.
 
-AXP.OS used DivestOS as a base up to December 2024 (see [DivestEOL](DivestEOL)) but the following still reflects the current state for AXP.OS (as of January 2025).
+AXP.OS used DivestOS as a base up to December 2024 (see [Divest_EOL](Divest_EOL)) but the following still reflects the current state for AXP.OS (as of January 2025).
 
 In order to reduce the need for maintenance of this page, minor tweaks and fixes are not documented; please check the source code for complete details about all the changes made.
 
