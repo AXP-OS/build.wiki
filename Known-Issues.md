@@ -102,8 +102,6 @@ AXP.OS used DivestOS as a base up to December 2024 (see [Divest_EOL](Divest_EOL)
 
 ### Devices[¶](#devices)
 
-Devices listed as "Tested/Reported Working" on Downloads page will not be listed here if they are fully working as expected and do not have any quirks.
-
 #### apollo/thor[¶](#hdx-common)
 
 *   Encryption is not supported. \[upstream blobs\]
