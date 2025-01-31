@@ -57,6 +57,7 @@
 - [Setup](Setup)
 - [Backup & Restore](Backup-and-Restore)
 - [Upgrade](Upgrade)
+- [Post Install](post-install)
 
 ## Troubleshooting
 
