@@ -8,9 +8,18 @@ The recommended way to install AXP.OS when you come from any OS including STOCK 
 
 That being said there is one **exception** to this rule: If there is a factory image available (e.g. any Google Pixel device) it is recommended to flash via _**fastboot**_ (see the installation guide for your device!).
 
-- OnePlus 7T [(download)](https://leech.binbash.rocks:8008/axp/hotdogb/recovery/)
-- Samsung J5 2017 [(download)](https://leech.binbash.rocks:8008/axp/j5y17lte/recovery/)
-- Sony Xperia XZ2 Compact [(download)](https://leech.binbash.rocks:8008/axp/xz2c/recovery/)
+Official AXP.OS recovery images can be found in the subdirectory named `recovery/` of each device's download path.
+- Regular: https://leech.binbash.rocks:8008/axp/ ([tor](http://e3tx35xwvqoihx36tjmnzurjcghs6kjwrwnen55jg7ujqilbaicutpid.onion:8008/axp/))
+- Slim: https://leech.binbash.rocks:8008/axp-slim/ ([tor](http://e3tx35xwvqoihx36tjmnzurjcghs6kjwrwnen55jg7ujqilbaicutpid.onion:8008/axp-slim/))
+
+Flashing the recovery image depends on the device but is usually made in fastboot mode:
+```
+fastboot flash recovery AXP.OS-18.1-20250124-RECOVERY-klte.img
+```
+or if there is no dedicated recovery partition:
+```
+fastboot flash boot AXP.OS-18.1-20250124-BOOT-fajita.img
+```
 
 ## Custom recovery
 
