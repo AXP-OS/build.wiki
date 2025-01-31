@@ -8,34 +8,24 @@ The differences are described here: [Features](Features)
 
 ### Supported
 
-Switching between flavors requires a factory reset.
+Switching between flavors require a **factory reset**. This is the only way to ensure there are no left-overs and glitches.
 
+1. _When your device bootloader is locked:_ unlock it (as this will factory reset, skip the next step)
+1. boot into recovery and format data/factory reset
+1. grab the recovery/boot image (see the "_**Install / Upgrade**_" topic from AXP.OS device's guide) from the _other_ flavor<br/>(e.g. if you want to go `Slim -> Regular` then get the _Regular_ one)
+1. flash the _other_ flavor recovery/boot image in fastboot (e.g. `fastboot flash recovery AXP.OS-18.1-20250124-RECOVERY-klte.img`)
+1. boot into recovery and follow the _**Install / Upgrade**_" topic from AXP.OS device's guide, ensure you flash to BOTH slots!
+1. let it boot, verify everything is working as it should and verify its the wanted flavor in Android settings
+1. once you are happy and if you want to re-lock your bootloader: see the "_**Re-locking the bootloader**_" topic from AXP.OS device's guide
 
 ### Unsupported
 
-Switching between flavors without factory reset (i.e. keeping all user data and apps) is technically possible while totally unsupported. In order to achieve this you would need to use a different recovery (e.g. TWRP or the recovery of the flavor you want to install).
-When your device supports bootloader re-locking and you currently have your bootloader locked you HAVE TO unlock and so factory reset as flavors have different signing keys.
+Switching between flavors _without_ a factory reset (i.e. keeping all user data and apps) is technically possible while totally unsupported. In order to achieve this you would need to use a different recovery (i.e. the recovery image of the flavor you want to install).
+
+When your device supports bootloader re-locking and you currently have your bootloader locked you HAVE TO unlock and so factory reset as flavors have **different signing keys**.
 
 A non-exclusive list of things which can happen if you ignore all warnings:
 - soft brick
 - hard brick
 - unusual high battery drain
 - App FC's (Force Closes)
-
-### Bootloader unlocked
-
-When your bootloader is not locked:
-
-- boot a custom recovery (see the "_**Install / Upgrade**_" topic from AXP.OS device's guide)
-- or boot / flash the AXP.OS recovery of the flavor you _are about to install_ , then adb sideload the wanted flavor from there
-
-**In any case:**
-- Factory reset / Format data while in recovery before booting
-
-### Bootloader locked
-
-1. unlock the bootloader (if locked)
-1. flash the flavor's AVB key
-1. flash the flavor as written in [Bootloader-unlocked](AOS-Flavors#Bootloader-unlocked) above
-1. check if it boots and is the right version
-1. re-lock the bootloader (see the "_**Re-locking the bootloader**_" topic from AXP.OS device's guide)
