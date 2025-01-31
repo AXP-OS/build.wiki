@@ -1,15 +1,23 @@
-# First steps
+# _Regular_ flavor only
 
-## Exclude apps from updating
+### Setup Magisk
+
+1. see [First-time](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-app-not-installed) setup
+1. and [additional-setup](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-requires-additional-setup-on-start) message
+1. follow [this advice](https://github.com/AXP-OS/build/wiki/Bootloader-Lock#magisk) (if you locked your bootloader)
+1. when using apps detecting root (e.g. banking apps) follow this [guide](https://github.com/AXP-OS/build/wiki/hide-root)
+
+### Exclude apps from updating
 
 Some parts within AXP.OS are baked in and cannot / should not be touched at all. These are:
 
 - *Google Play* (disabling it is totally fine though, see [here](Setup#google-play-store))
 - *Google Play Services*
+- *Magisk*
 
-#### when your bootloader is locked
+### when your bootloader is locked
 
-additionally to the above do not touch these when your bootloader is [locked](https://github.com/AXP-OS/build/wiki/Bootloader-Lock):
+additionally to the above do not touch these when your bootloader is [locked](Bootloader-Lock):
 
 - *microG Services*
 - *microG Services Framework*
@@ -17,12 +25,7 @@ additionally to the above do not touch these when your bootloader is [locked](ht
 
 Ensure you set these on the ignore list for F-Droid and Aurora (see next topics).
 
-## Setup Magisk
-
-1. see [First-time](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-app-not-installed) setup
-1. and [additional-setup](https://github.com/sfX-android/android_vendor_extendrom/wiki/FAQ#magisk-requires-additional-setup-on-start) message
-1. follow [this advice](https://github.com/AXP-OS/build/wiki/Bootloader-Lock#magisk) (if you locked your bootloader)
-1. when using apps detecting root (e.g. banking apps) follow this [guide](https://github.com/AXP-OS/build/wiki/hide-root)
+# _Regular_ and _Slim_ flavor
 
 ## Setup Aurora
 
@@ -67,28 +70,23 @@ TL;DR
 
 A personal excerpt of recommended apps:
 
-1. Malware scanner - Hypatia ([F-Droid](https://f-droid.org/en/packages/us.spotco.malwarescanner/))
-   - for scheduling you can install the (non FOSS) App "[Automate](https://play.google.com/store/apps/details?id=com.llamalab.automate)" and add my flows: 
-   - [Database Updater](https://llamalab.com/automate/community/flows/49534)
-    - [Scan Scheduler](https://llamalab.com/automate/community/flows/49535)
 1. Keyboard - FlorisBoard ([F-Droid](https://f-droid.org/packages/dev.patrickgold.florisboard))
 1. Speech2Text - Say Board ([F-Droid](https://f-droid.org/packages/com.elishaazaria.sayboard/))
 1. SmartWatch etc - GadgetBridge ([F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/))
 
-For the rest checkout
-- https://divestos.org/pages/recommended_apps
-- https://github.com/pluja/awesome-privacy
-- https://github.com/tycrek/degoogle (not updated anymore since August 2024 but still a good one)
+For the rest checkout: [Recommended Apps](Frequently-Asked-Questions#recommendedApps)
 
-# Optional: Activate Google support
+## Optional: Activate Google support
 
-AXP.OS comes with [microG](https://microg.org/) included, as well with the Google Play store (internal name "Phonesky") but **both are not activated by default** (this exactly wanted that way, leaving the choice to the user).
+The _Regular_ flavor of AXP.OS comes with [microG](https://microg.org/) included, as well with the Google Play store (internal name "Phonesky") but **both are not activated by default** (this exactly wanted that way, leaving the choice to the user).
 
-In order to *activate* these you need to follow some simple steps.
+If you are using the _Slim_ flavor you can install MicroG on your own though. Just keep in mind that you **can NOT lock the bootloader** in this case!
+
+For both flavors you need to follow some simple steps in order to *activate* it in AXP.OS.
 
 The very first step: 
 
-## Global signature spoofing toggle
+### Global signature spoofing toggle
 
 AXP.OS comes with an [extendrom feature](https://github.com/sfX-android/android_vendor_extendrom/wiki/Signature-spoofing-support) which requires to globally switch signature spoofing on first. 
 
