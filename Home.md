@@ -4,7 +4,9 @@
 
 - The AXP.OS [FEATURES](Features)
 - The AXP.OS [CHANGELOG](Changelog)
-- The AXP.OS [Technical Details](Technical-Details)
+- The AXP.OS [FAQ](Frequently-Asked-Questions)
+- The AXP.OS [TECHNICAL DETAILS](Technical-Details)
+- and last but not least: the [KNOWN ISSUES](Known-Issues)
 - **Stay informed!** <br/>It is **HIGHLY** recommended to join the following channel as important release information, issues, unexpected upgrade pre-cautions etc will be send here first:
    - AXP.OS release notifications: [Matrix](https://matrix.to/#/#telegram_sfX_CI:binbash.rocks) (_recommended_) or [Telegram](http://t.me/sfX_ci)
 
@@ -55,11 +57,6 @@
 - [Setup](Setup)
 - [Backup & Restore](Backup-and-Restore)
 - [Upgrade](Upgrade)
-
-## Known Issues & FAQ
-
-- Known issues can be found: [here](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/)
-- The FAQ can be found: [here](Frequently-Asked-Questions)
 
 ## Troubleshooting
 
