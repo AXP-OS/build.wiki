@@ -15,7 +15,7 @@ AXP.OS used DivestOS as a base up to December 2024 (see [Divest_EOL](Divest_EOL)
 *   To use gmail.com with the F-Droid variant of FairEmail you must use an App Password.
 *   Silence will crash if first started without a SIM-card inserted. \[upstream\]
 *   SMT / Fossify Gallery will fail to render images on select older devices. Disable 'deep zooming' in its settings to workaround. \[hardware limitations\]
-*   Call of Duty Mobile (CODM) might crash \[hardened_malloc\]
+*   Games like "Call of Duty Mobile" (CODM) might crash \[hardened_malloc\]
 
 ### System[¶](#system)
 
