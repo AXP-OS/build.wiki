@@ -12,7 +12,7 @@ Switching between flavors require a **factory reset**. This is the only way to e
 
 1. _When your device bootloader is locked:_ unlock it (as this will factory reset, skip the next step)
 1. boot into recovery and format data/factory reset
-1. grab the recovery/boot image (see the "_**Install / Upgrade**_" topic from AXP.OS device's guide) from the _other_ flavor<br/>(e.g. if you want to go `Slim -> Regular` then get the _Regular_ one)
+1. grab the recovery/boot image from the _other_ flavor ([Recovery Images](https://github.com/AXP-OS/build/wiki/Recovery-images))<br/>(e.g. if you want to go `Slim -> Regular` then get the _Regular_ one)
 1. flash the _other_ flavor recovery/boot image in fastboot (e.g. `fastboot flash recovery AXP.OS-18.1-20250124-RECOVERY-klte.img`)
 1. boot into recovery and follow the _**Install / Upgrade**_" topic from AXP.OS device's guide, ensure you flash to BOTH slots!
 1. let it boot, verify everything is working as it should and verify its the wanted flavor in Android settings
