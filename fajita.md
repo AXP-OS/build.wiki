@@ -1,29 +1,24 @@
 # Installation guide: Oneplus 6T
 
-## Support level
+## Overview
 
-verified & tested: **by the AXP team**
+### Flavors
 
-Read here about the details/impacts: [click](support-levels)
-
-## Flavors
-
-The following [flavors](AOS‐Flavors) are available for this device.<br/>
-
-> [!IMPORTANT]
-> _there is no cross-flashing nor migrating between variants supported - for various reasons (including the worst case: bricking your device)._
+The following [flavors](AOS‐Flavors) are available for this device. If there is a flavor missing you can request it via a [FR request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/new/choose).
 
 - [x] Regular
 - [x] Slim
 
-If there is a flavor missing you can request it via a [FR request](https://code.binbash.rocks:8443/AXP.OS-public/issue-tracker/issues/new/choose).
-
 If you want to switch between flavors you have to follow [flavors](AOS‐Flavors).
+
+### Support level
+
+verified & tested: **by the [AXP team](support-levels#by-the-axp-team)**
 
 ### Known issues
 
-- DivestOS: [fajita](https://divestos.org/pages/broken#op6-common) | [general](https://divestos.org/pages/broken)
-- AXP.OS: [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
+- [Known-Issues](Known-Issues)
+- [Issue Tracker](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues?type=all&state=closed&labels=36)
 
 ## Firmware
 
@@ -68,7 +63,7 @@ BOOTLOADER full ID:
         DFA799F625681731
 ```
 
-#### SLIM build
+#### Slim build
 
 ```
 BOOTLOADER minimal ID
