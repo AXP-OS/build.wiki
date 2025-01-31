@@ -1,3 +1,7 @@
+### What's inside AXP.OS?
+
+See [Features](Features) and [Technical Details](Technical-Details)
+
 ### Known Issues
 
 See: [here](Known-Issues)
@@ -14,10 +18,6 @@ eSIM Management is not enabled by default and available on supported devices onl
 *   If you received a QR code, then tap the barcode scanner button in top right, and scan it.
 *   If you received only a server and activation code, input it into the respective fields, and tap the checkbox to continue.
 *   After a few moments your eSIM should be provisioned and start working.
-
-### What's inside AXP.OS?
-
-See [Features](Features) and [Technical Details](Technical-Details)
 
 ### Debug logs
 
