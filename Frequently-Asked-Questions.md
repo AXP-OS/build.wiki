@@ -45,7 +45,7 @@ It depends. Many apps will check for a custom OS and/or root and so might fail t
 
 If that happens there are 2 options you can try to make them work, read about them [here](hide-root)
 
-### can you recommend any apps?
+### can you recommend any apps?[¶](#recommendedApps)
 
 yes/no but here are some great lists containing FOSS alternative apps:
 
