@@ -35,9 +35,9 @@ You can also get access to even more apps by enabling the included 'IzzyOnDroid'
 *   Enabling 'Increasing ring volume' is very nice if you don't use it already.
 *   \[DivestOS currently ships without VoWiFi support\] You may consider disabling Wi-Fi calling to not let your carrier learn such information about IP addresses, access-points, and potentially more accurate location.
 
-### Update![¶](#updates)
+### Update[¶](#updates)
 
-There are monthly updates. You MUST read the News page and backup your device before each update.
+There are monthly updates. You MUST read the Changelog page and **backup** your device **before each update**.
 
 ### Recommended reading[¶](#reading)
 
@@ -47,8 +47,7 @@ There are monthly updates. You MUST read the News page and backup your device be
 *   [compromised network indicators and mitigations](https://media.defense.gov/2020/Sep/17/2002499615/-1/-1/0/COMPROMISED_PERSONAL_NETWORK_INDICATORS_AND_MITIGATIONS_20200914_FINAL.PDF.pdf)
 *   [social media best practices](https://media.defense.gov/2021/Sep/16/2002855950/-1/-1/0/CSI_KEEPING_SAFE_ON_SOCIAL_MEDIA_20210806.pdf)
 
-
-### Backup![¶](#backup)
+### Backup[¶](#backup)
 
 You are strongly recommended to backup your devices at least once a month or before system updates.
 
