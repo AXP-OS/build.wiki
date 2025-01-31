@@ -148,6 +148,6 @@ Now you're set and Push notifications and all other supported microG features sh
 
 Some apps require you to be installed by the google play store to work properly but no worries: you can simply deactivate the play store as soon as you are finished (depends on the app, e.g. if the app checks a license you might need to keep it enabled)!
 
-## Follow DOS's best practices
+## Post Install
 
-As you should know AXP.OS is based on DivestOS and they include some very good post install steps mentioned [here](post_install)
+Follow the post install steps mentioned [here](post-install)
