@@ -2,7 +2,7 @@
 
 AXP.OS comes with a restricted and limited recovery which ensures no one can tamper with your device (as far as possible - as the bootloader cannot be locked on every device).
 
-## AXP.OS recovery
+## Official AXP.OS recovery
 
 The recommended way to install AXP.OS when you come from any OS including STOCK and no TWRP image exists.
 
