@@ -65,7 +65,7 @@ Faraday bags for phones can be purchased for around $10. They are absolutely ess
 
 Plain baseball hats can be purchased for around $6 and provide a decent reduction in visibility of your face to cameras.
 
-### Contribute![¶](#contribute)
+### Contribute[¶](#contribute)
 
 Please consider contributing in the form of testing, promoting, bug reports, code review, merge requests, [translations](https://hosted.weblate.org/engage/divestos/), mirrors, device donations, and financially to ensure the project's longevity.
 
