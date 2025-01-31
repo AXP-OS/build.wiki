@@ -150,6 +150,4 @@ Some apps require you to be installed by the google play store to work properly 
 
 ## Follow DOS's best practices
 
-As you should know AXP.OS is based on DivestOS and they include some very good post install steps mentioned
-
-[here](https://divestos.org/pages/post_install)
+As you should know AXP.OS is based on DivestOS and they include some very good post install steps mentioned [here](post_install)
