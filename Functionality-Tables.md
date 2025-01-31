@@ -3,6 +3,10 @@ Functionality Tables
 
 This page documents what hardware and software features are expected to be non-functional on AXP.OS. See also the [known issues](Known-Issues) page if necessary.
 
+The whole document is a markdown replacement of the original made by: [Divested Computing Group](https://web.archive.org/web/20241231213231/https://divestos.org/pages/functionality_tables), so all credits goes to them.
+
+AXP.OS used DivestOS as a base up to December 2024 (see [Divest_EOL](Divest_EOL)) but the following still reflects the current state for AXP.OS (as of January 2025).
+
 ### Hardware Features[¶](#hardware)
 
 While some hardware might not require proprietary userspace blobs, the hardware itself is non-free and runs proprietary firmware.
