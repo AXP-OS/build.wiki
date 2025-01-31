@@ -10,13 +10,12 @@ AXP.OS used DivestOS as a base up to December 2024 (see [Divest_EOL](Divest_EOL)
 
 ### Apps[¶](#appIssues)
 
-#### Others[¶](#others)
-
 *   F-Droid will not suggest updates for Mull if the version on the official F-Droid repo is older than the DivestOS repo. Enable "Unstable updates" in its Settings for faster updates.
 *   F-Droid will reset its database on the second start in many cases. \[upstream\]
 *   To use gmail.com with the F-Droid variant of FairEmail you must use an App Password.
 *   Silence will crash if first started without a SIM-card inserted. \[upstream\]
 *   SMT / Fossify Gallery will fail to render images on select older devices. Disable 'deep zooming' in its settings to workaround. \[hardware limitations\]
+*   Call of Duty Mobile (CODM) might crash \[hardened_malloc\]
 
 ### System[¶](#system)
 
