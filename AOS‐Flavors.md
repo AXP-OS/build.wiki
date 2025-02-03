@@ -8,7 +8,9 @@ The differences are described here: [Features](Features)
 
 ### AXP.OS-Slim VS. DivestOS
 
-Most requested comparisons between the Slim flavor and DivestOS:
+**Most requested** comparisons between the _Slim_ flavor and _**DivestOS**_.
+
+The differences between the AXP.OS _Regular_ and _Slim_ flavor is described here: [Features](Features)
 
 #### MicroG implementation
 
