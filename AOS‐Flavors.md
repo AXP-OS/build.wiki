@@ -56,6 +56,8 @@ Switching between flavors require a **factory reset**. This is the only way to e
 
 Switching between flavors _without_ a factory reset (i.e. keeping all user data and apps) is technically possible while totally unsupported. In order to achieve this you would need to use a different recovery (i.e. the recovery image of the flavor you want to install).
 
+The same applies when switching from **DivestOS to AXP.OS** (regardless which flavor).
+
 When your device supports bootloader re-locking and you currently have your bootloader locked you HAVE TO unlock and so factory reset as flavors have **different signing keys**.
 
 A non-exclusive list of things which can happen if you ignore all warnings:
