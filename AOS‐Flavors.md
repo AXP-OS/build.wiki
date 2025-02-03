@@ -44,6 +44,8 @@ There is a issue pending which will adapt the current implementation to fit the 
 
 Switching between flavors require a **factory reset**. This is the only way to ensure there are no left-overs and glitches.
 
+The same applies when switching from **DivestOS to AXP.OS** (regardless which flavor).
+
 1. _When your device bootloader is locked:_ unlock it (as this will factory reset, skip the next step)
 1. boot into recovery and format data/factory reset
 1. grab the recovery/boot image from the _other_ flavor ([Recovery Images](https://github.com/AXP-OS/build/wiki/Recovery-images))<br/>(e.g. if you want to go `Slim -> Regular` then get the _Regular_ one)
