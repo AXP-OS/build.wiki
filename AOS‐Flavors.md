@@ -1,8 +1,38 @@
 # Flavors
 
-"_Flavors_" are different variants of AXP.OS which came up with the EOL of Divest which AXP.OS was based on up to the end of 2024.
+"_Flavors_" are different variants of AXP.OS which came up with the [EOL of Divest](Divest_EOL) which AXP.OS was based on up to the end of 2024.
+
+### AXP.OS - Regular VS. Slim
 
 The differences are described here: [Features](Features)
+
+### AXP.OS-Slim VS. DivestOS
+
+Most requested comparisons between the Slim flavor and DivestOS:
+
+#### MicroG implementation
+
+|Statement|DivestOS|AXP.OS-Slim|
+|-|-|-|
+|not a privileged system app or system app|**X**|**X**|
+|not pre-installed|**X**|**X**|
+|no special permissions|**X**|**X**|
+|user must install the apps themself|**X**|**X**|
+|no automatically granted permissions|**X**|**X**|
+|only available to the profile the user installed it to|**X**|**X**|
+|all abilities default disabled/opt-in|**X**|**X**|
+|has [warnings](https://divestos.org/misc/mg.txt) on enable and warnings on website|**X**|**X**|
+|can't access [location](https://discuss.privacyguides.net/t/divestos-unprivileged-microg-implementation/13287/33)|**X**|**X**|
+|signature spoofing gated behind a toggle|**X**|**X**|
+|spoofing bound to the official microG build certificates|**X**|**X**¹|
+|can only spoof the Google signature|**X**|**X**¹|
+|blocked SafetyNet [Droidguard](https://github.com/microg/GmsCore/issues/1971)|**X**|²|
+|gated with [version code and target SDK](https://github.com/Divested-Mobile/DivestOS-Build/blob/master/Patches/LineageOS-20.0/android_frameworks_base/0036-Unprivileged_microG_Handling.patch#L175-L176) checks|**X**|²|
+
+- ¹) _The **user** decides per permission setting if other signatures are allowed_
+- ²) _Can be implemented, if there is a demand / [request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/new) for this._
+
+There is a issue pending which will adapt the current implementation to fit the DivestOS one here.
 
 ## Switching between flavors
 
