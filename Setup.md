@@ -101,7 +101,7 @@ From now on all apps which requests signature spoofing will PROMPT you and you c
 
 This means the app must explicitly requests signature spoofing and you might need to do that step manually for apps which don't (like the Google Play store).
 
-### Google Play store
+### Google Play store (Regular flavor)
 
 If you do **not** want to use any google service simply **disable** the Google Play app and do not enable Signature spoofing support for Google Play. If you **want** to use it, read on.
 
@@ -114,15 +114,15 @@ There is also a quite new option within microG settings named "Play Store servic
 
 This might or might not work for your apps. So before enabling Google Play this might be worth a try?!
 
-#### Native Play Store
+#### Fake Store / Native Play Store
 
 If the above does not work for you or you do not trust its state of implementation (as said its quite new) you can use the native Play Store.
 
-AXP.OS comes with a patched Google Play store based on the great work of [Nanolx](https://gitlab.com/Nanolx/microg-phonesky-iap-support) but [greatly enhanced](https://github.com/AXP-OS/packages_apps_phonesky) to support more recent Android versions, latest Play store release and more bug-free (i.e. no crashes).
+The AXP.OS-_Regular_ flavor comes with a patched Google Play store based on the great work of [Nanolx](https://gitlab.com/Nanolx/microg-phonesky-iap-support) but [greatly enhanced](https://github.com/AXP-OS/packages_apps_phonesky) to support more recent Android versions, latest Play store release and more bug-free (i.e. no crashes).
 
 1. Ensure signature spoofing is enabled in developer options (see above)
 1. Find the Google Play store in the app drawer, long press it and open the (i) - "App info" screen
-1. open "Permissions" ->  "Spoof package signature" and switch from "Don't allow" to "Allow":
+1. open `Permissions ->  Spoof package signature` and switch from `Don't allow` to `Allow`:
 
 ![https://github.com/sfX-android/android_vendor_extendrom/raw/main/wiki/sigspoof/](https://github.com/sfX-android/android_vendor_extendrom/raw/main/wiki/sigspoof/07-app-permission-manual-enablement.png)
 
@@ -136,17 +136,23 @@ _You can disable/enable spoofing support or the app itself at any time later (if
 microG simulates and implements the existence of the Google framework required to use e.g. the Google Maps API or receiving Push notifications. If you want to use the Google Play store and/or use apps which need to communicate with the Google API's you have to configure microG as follows:
 
 1. Ensure signature spoofing is enabled in developer options (see above)
-1. open the microG settings app -> Self-Check:
-   - touch "System grants signature spoofing permission" -> you get a prompt to allow signature spoofing
-   - scroll down and find any entry with a missing check mark and touch it to enable it. at the end all must have a checkmark (Phonesky might be unchecked if you do not want to use the Google Play Store)
+1. open the `microG settings app -> Self-Check`:
+   - touch `System grants signature spoofing permission` -> you get a prompt to allow signature spoofing, if not see: ¹
+   - scroll down and touch the permissions of your choice to enable them
 1. Google Play requires this, otherwise it will not work properly:
-   - Google device registration
+   - `Google device registration->On`
 1. In order to make Push notifications work enable:
-   - Cloud Messaging
+   - `Cloud Messaging->On`
+   - Recommended: `Advanced->Confirm new apps` (ensure you set the Permission in Self-Check: `This app can appear on top of other apps->On`)
 
 Now you're set and Push notifications and all other supported microG features should work (take a look at the [FAQ](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions) for any issues).
 
 Some apps require you to be installed by the google play store to work properly but no worries: you can simply deactivate the play store as soon as you are finished (depends on the app, e.g. if the app checks a license you might need to keep it enabled)!
+
+- ¹) If you do not get a prompt (should happen for the _Slim_ flavor only):
+   1. Ensure signature spoofing is enabled in developer options (see above)
+   1. Find the _microG services app_ in the app drawer, long press it and open the `App info` screen
+   1. open `Permissions ->  Spoof package signature` and switch from `Don't allow` to `Allow`
 
 ## Post Install
 
