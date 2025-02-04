@@ -10,7 +10,7 @@ Read here about the details/impacts: [click](support-levels)
 
 - this device is a LowMem device ([description](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#what-changes-does-low_ram-mode-incur), [details](https://github.com/AXP-OS/build/blob/axp/Misc/Features/Low_RAM.txt))
 - no Wireguard kernel support (kernel is too old)
-- [Known Issues](Known-Issues#klte)
+- [Known Issues](Known-Issues#klte-and-maybe-hlte)
 - [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
 
 ## Firmware
