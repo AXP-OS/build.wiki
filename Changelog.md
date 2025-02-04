@@ -33,7 +33,7 @@ The following explains their meaning for AXP.OS:
 |`xz2c - Regular`|Tests running| Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 |`klte - Slim`|Tests running|Samsung Galaxy S5 (klte) - community [request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/48)|
 
-## [WIP] 2025 - January
+## 2025 - January
 
 > [!IMPORTANT]
 > - If you haven't read the Divest EOL statement, please do so: [here](https://github.com/AXP-OS/build/wiki/Changelog#divestos-eol-2024-12-23)
@@ -55,7 +55,7 @@ The following explains their meaning for AXP.OS:
 |`AXP.OS`|🎁 _microG_ updated to [v0.3.6.244735](https://github.com/microg/GmsCore/releases/tag/v0.3.6.244735)|
 |`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
 |`AXP.OS`|✨ added: Oneplus 6T - **SLIM** [fajita](fajita)|
-
+|`AXP.OS`|✨ added: Samsung S5 - **SLIM** [klte](klte)|
 
 ### :warning: This update requires manual interaction
 
@@ -86,54 +86,12 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |Google Pixel 6a (bluejay)|[2025-01-24_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_bluejay_a13)||
 |Google Pixel 7a (lynx)|[2025-01-24_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_lynx_a13)||
 |Google Pixel 7 pro (cheetah)|[2025-01-23_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_cheetah_a13)||
-|LG G4 (h815)|[2025-01-WIP_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-01-WIP_g4_a11)||
+|LG G4 (h815)|[2025-02-03_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-02-03_h815_a11)||
 |OnePlus 6 (enchilada)|[2025-01-23_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-01-23_enchilada_a13)||
 |OnePlus 6T (fajita)|[2025-01-24_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_fajita_a13)|[2025-01-25_fajita_a13_slim](https://github.com/AXP-OS/manifest/blob/2025-01-25_fajita_a13_slim)|
 |OnePlus 7T pro (hotdog)|[2025-01-24_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_hotdog_a13)||
 |Samsung J5 Pro (j5y17lte)|[2025-02-03_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-02-03_j5y17lte_a10)||
 |Samsung S5 (klte)|[2025-01-24_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-24_klte_a11)||
-
-
-## 2024 - December
-
-|Section|Comment|
-|-|-|
-|`ASB patch level`|🪩 [2024-12-05](https://divestos.org/pages/patch_counts)|
-|`DivestOS`|🪩 [Changelog](https://divestos.org/pages/news#2024-12)|
-|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.03](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.03)|
-|`AXP.OS`|🎁 _Play Store_ updated to [v43.7.20-23_84372000](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/43.7.20-23_84372000)|
-|`AXP.OS`|🎁 _microG_ updated to [v0.3.4.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.4.240913)|
-|`AXP.OS`|🎁🪩 _Magisk_ updated to [v28.1](https://github.com/topjohnwu/Magisk/releases/tag/v28.1)|
-
-:warning: **The following was added with builds starting from 2024-12-18** :warning: _(new builds for existing releases have been started on 2024-12-18)_
-
-|Section|Comment|
-|-|-|
-|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.17](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.17)|
-|`AXP.OS`|🪩 removed `OEM Unlock` toggle from [developer options](https://github.com/AXP-OS/build/wiki/Bootloader-Lock#oem-unlock-option) to avoid bricks by those wo do not read or understand the impacts (or both)|
-|`AXP.OS`|🎁 _microG_ updated to [v0.3.5.240913](https://github.com/microg/GmsCore/releases/tag/v0.3.5.240913)|
-|`AXP.OS`|🪩 [signature spoofing](https://github.com/sfX-android/android_vendor_extendrom/issues/48) fix|
-|`AXP.OS`|✨ added LG G4 - [H815](https://github.com/AXP-OS/build/wiki/g4)|
-
-> [!IMPORTANT]
-> - 💡 _MicroG_ has received a big change. You will be prompted to choose a location provider once while [positon](https://github.com/microg/GmsCore/issues/2636) is suggested by them. It can be changed at any time later of course.
-> - 💡 A change made by Google required to adapt the [Advanced Signature Spoofing](https://github.com/AXP-OS/build/wiki/Setup#global-signature-spoofing-toggle) patches coming with AXP.OS. All supported devices will receive that fix asap while it will take a while making the adaption itself. Due to the fact that AXP.OS does not use the LineageOS patches for signature spoofing we cannot just use the available ones.
-
-### Patches / Reproducible builds
-
-see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
-
-|Device|Manifest & Release date|
-|-|-|
-|Google Pixel 4a (sunfish)|[2024-12-10_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_sunfish_a13) / [2024-12-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2024-12-WIP_sunfish_a13)|
-|Google Pixel 6a (bluejay)|[2024-12-09_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_bluejay_a13) / [2024-12-18_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_bluejay_a13)|
-|Google Pixel 7a (lynx)|[2024-12-09_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_lynx_a13) / [2024-12-19_lynx_a13](https://github.com/AXP-OS/manifest/blob/2024-12-19_lynx_a13)|
-|Google Pixel 7 pro (cheetah)|[2024-12-09_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_cheetah_a13) / [2024-12-18_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_cheetah_a13)|
-|LG G4 (h815)|[2024-12-22_h815_a11 (released 2024-12-20)](https://github.com/AXP-OS/manifest/blob/2024-12-22_g4_a11)|
-|OnePlus 6T (fajita)|[2024-12-10_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-10_fajita_a13) / [2024-12-18_fajita_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_fajita_a13)|
-|OnePlus 7T pro (hotdog)|[2024-12-09_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-09_hotdog_a13) / [2024-12-18_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2024-12-18_hotdog_a13)|
-|Samsung J5 Pro (j5y17lte)|[2024-12-19_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2024-12-19_j5y17lte_a10)|
-|Samsung S5 (klte)|[2024-12-22_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-22_klte_a11) (Magisk v27.0) / [2024-12-23_klte_a11](https://github.com/AXP-OS/manifest/blob/2024-12-23_klte_a11) (Magisk v28.1)|
 
 ## 2024 - 2023
 
