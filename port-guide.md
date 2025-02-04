@@ -47,6 +47,76 @@ Ensure you have **a full backup** of all your data and proceed only if you are a
 If you would like to help getting this **stable** soon then report any issues found in the [support channel](https://github.com/AXP-OS/build/wiki#support).
 ~~~
 
+copy snippet for a new wiki page
+
+```
+# Installation guide: <FULLDEVICENAME>
+
+## Overview
+
+### Flavors
+
+The following [flavors](AOS‐Flavors) are available for this device. If there is a flavor missing you can request it via a [FR request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/new/choose).
+
+- [ ] Regular
+- [ ] Slim
+
+If you want to switch between flavors you have to follow [flavors](AOS‐Flavors).
+
+### Support level
+
+verified & tested: **by the [AXP team](support-levels#by-the-axp-team)**
+verified & tested: **by the [AXP community](support-levels#by-the-axp-community)**
+
+### Known issues
+
+- General [Known Issues](Known-Issues)
+    - Specific for [<CODENAME>](Known-Issues#<ANCHOR>)
+- Issue tracker [won't fix](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues?type=all&state=closed&labels=36)
+
+## Firmware
+
+AXP.OS for the <FULLDEVICENAME> includes the latest available bootloader and modem firmware so there is no need to do anything but flashing AXP.OS - at least if you carefully follow the Install guide in the next topic.
+
+## Install / Upgrade
+
+See: [Install (A/B)](Installation-on-A‐B-devices)
+See: [Install](Installation-on-Non-A‐B-devices)
+
+## Setup AXP.OS
+
+Follow [Setup](Setup)
+
+## Re-locking the bootloader
+
+Supported: **yes | no** 
+
+Follow [Bootloader-Lock](Bootloader-Lock) to lock your device.
+
+### Fingerprint information
+
+On boot you will see a fingerprint or "ID" which ensures the AVB signing key used is trusted.
+<br/>Some devices print a [minimal ID of 8 chars](https://source.android.com/docs/security/features/verifiedboot/boot-flow#locked-devices-with-custom-root-of-trust), while others print the whole digest. For more details and example pictures see [here](https://source.android.com/docs/security/features/verifiedboot/boot-flow).
+
+This fingerprint is unique for each device and flavor(!) but won't change during updates (at least not without a notice).
+
+Here are both ones for *<DEVICECODENAME>*.
+
+_**If you see a different ID during boot you should immediately request [support](home#support) and stop using the device!**_
+
+#### Regular build
+
+#### Slim build
+
+## XDA thread
+
+see [here](https://xdaforums.com/TBD)
+
+## Debugging
+
+`[DEVICE-BOOT-DEBUG-PATH]`: `/TBD` (see [Logs](Grab-Logs))
+```
+
 copy snippet for community testers
 
 ```
