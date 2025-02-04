@@ -189,7 +189,7 @@ Testing feedback required:
 ~~~
 [HEADING=1][CENTER][IMG]https://avatars.githubusercontent.com/u/139685517?s=200&v=4[/IMG][/CENTER][/HEADING]
 [HEADING=1][CENTER]AXP.OS (short for "Advanced XPerience OS")[/CENTER][/HEADING]
-[HEADING=1][CENTER]is a more private and more secure aftermarket mobile operating system based on [URL='https://divestos.org/']DivestOS[/URL].[/CENTER][/HEADING]
+[HEADING=1][CENTER]is a more private and more secure aftermarket mobile operating system.[/CENTER][/HEADING]
 [CENTER]
 So what the.. is [B][I]that[/I][/B] now?
 
