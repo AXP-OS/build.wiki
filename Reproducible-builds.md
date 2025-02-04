@@ -117,9 +117,10 @@ time .repo/manifests/build_lynx_a13_axp.sh
 
 # Final note
 
-as all this is quite new and has a tons of dependencies it might be not 100% finished at the time of writing and if you encounter any issues when creating a reproducible build let us know please!
+as all this is still quite new (finalized in November 2024) and has a tons of dependencies it might be not 100% finished at the time of writing and if you encounter any issues when creating a reproducible build let us know please!
 
-Current known issues:
+for builds before 2024-11:
+
 - **marked with `90%`**: missing [scripted DOS patches](https://github.com/sfX-android/automation_scripts/blob/1bc1c14868d7ac63562ac0fc7c16d3df434ffd6c/roles/axp/common/tasks/git_push.yml#L30-L34) `device/<vendor>/<model>` (reason: scripted changes were simply not covered before. newer releases will cover these)
 - **marked with `90%`**: missing `vendor/<vendor>/XXX` (reason: there was no proper handling before. newer releases will push to [axp.os-private](https://code.binbash.rocks:8443/AXP.OS))
 - **marked with `90%`**: all kernel+device repos will be redundantly re-pushed for every tag for every device (reason: there was no git push filter before. newer releases will push only their own kernel and device repos)
