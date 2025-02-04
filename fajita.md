@@ -17,8 +17,9 @@ verified & tested: **by the [AXP team](support-levels#by-the-axp-team)**
 
 ### Known issues
 
-- [Known-Issues](Known-Issues)
-- [Issue Tracker](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues?type=all&state=closed&labels=36)
+- General [Known Issues](Known-Issues)
+    - Specific for [fajita](Known-Issues#enchiladafajita)
+- Issue tracker [won't fix](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues?type=all&state=closed&labels=36)- [Issue Tracker](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues?type=all&state=closed&labels=36)
 
 ## Firmware
 
