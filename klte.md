@@ -8,12 +8,10 @@ Read here about the details/impacts: [click](support-levels)
 
 ### Known issues for this device
 
-- DivestOS:
-   - this device is a LowMem device ([changes](https://divestos.org/pages/faq#lowramChanges), [more](https://github.com/AXP-OS/build/blob/axp/Misc/Features/Low_RAM.txt))
-   - [here](https://divestos.org/pages/broken#klte)
-- AXP.OS:
-    - no Wireguard kernel support (kernel is too old)
-    - [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
+- this device is a LowMem device ([description](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#what-changes-does-low_ram-mode-incur), [details](https://github.com/AXP-OS/build/blob/axp/Misc/Features/Low_RAM.txt))
+- no Wireguard kernel support (kernel is too old)
+- [Known Issues](Known-Issues#klte)
+- [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
 
 ## Firmware
 
