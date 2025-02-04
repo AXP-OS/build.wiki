@@ -31,7 +31,6 @@ The following explains their meaning for AXP.OS:
 |`hotdogb - Regular`|**Testers needed**| Oneplus 7T (hotdogb) - community [request](https://github.com/AXP-OS/issue-tracker/issues/10)|
 |`oriole - Regular`|**Testers needed**| Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`xz2c - Regular`|Tests running| Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
-|`klte - Slim`|Tests running|Samsung Galaxy S5 (klte) - community [request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/48)|
 
 ## 2025 - January
 
