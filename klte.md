@@ -1,25 +1,35 @@
 # Installation guide: Samsung S5 (klte)
 
+## Overview
+
+### Flavors
+
+The following [flavors](AOS‐Flavors) are available for this device. If there is a flavor missing you can request it via a [FR request](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/new/choose).
+
+- [x] Regular
+- [x] Slim
+
+If you want to switch between flavors you have to follow [flavors](AOS‐Flavors).
+
 ## Support level
 
-verified & tested: **by the AXP community**
-
-Read here about the details/impacts: [click](support-levels)
+verified & tested: **by the [AXP community](support-levels#by-the-axp-community)**
 
 ### Known issues for this device
 
 - this device is a _LowMem_ device ([description](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#what-changes-does-low_ram-mode-incur), [details](https://github.com/AXP-OS/build/blob/axp/Misc/Features/Low_RAM.txt))
 - **no** Wireguard _kernel module_ support (kernel is too old) - does not affect the _userspace_ backend
-- [Known Issues](Known-Issues#klte-and-maybe-hlte)
-- [issue tracker](https://github.com/AXP-OS/issue-tracker/issues?q=is%3Aissue+label%3Awontfix)
+- General [Known Issues](Known-Issues)
+    - Specific for [klte](Known-Issues#klte-and-maybe-hlte)
+- Issue tracker [won't fix](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues?type=all&state=closed&labels=36)
 
 ## Firmware
 
 AXP.OS for the Samsung S5 does **not** include any firmware so you need to **manually upgrade** as described . Skipping this step might result in unexpected behavior and problems later on.
 
-Required firmware/bootloader: Android **6.0.1** (divestOS recommendation [here](https://www.androidfilehost.com/?w=files&flid=325192))
+Required firmware/bootloader: Android **6.0.1** (recommendation [here](https://www.androidfilehost.com/?w=files&flid=325192))
 
-- [firmware-guide](https://github.com/AXP-OS/build/wiki/Firmware#samsung---generic)
+- [firmware-guide](Firmware#samsung---generic)
 
 This step needs to be done only once.
 
@@ -56,4 +66,4 @@ see [here](https://xdaforums.com/t/rom-a11-official-microg-hardened-klte-axp-os-
 
 ## Debugging
 
-`[DEVICE-BOOT-DEBUG-PATH]`: `/cache` (see [Logs](https://github.com/AXP-OS/build/wiki/Grab-Logs))
+`[DEVICE-BOOT-DEBUG-PATH]`: `/cache` (see [Logs](Grab-Logs))
