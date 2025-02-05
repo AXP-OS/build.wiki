@@ -36,7 +36,7 @@ The following explains their meaning for AXP.OS:
 
 |Section|Comment|
 |-|-|
-|`ASB patch level`|🪩 [2025-02-01](https://source.android.com/docs/security/bulletin/2025-02-01?hl=en) (see above hint why its not **-05**)|
+|`ASB patch level`|🪩 [2025-02-01](https://source.android.com/docs/security/bulletin/2025-02-01?hl=en)|
 |`AXP.OS`|✨ added: Google Pixel 4a - **SLIM** [sunfish](sunfish)|
 
 ### Patches / Reproducible builds
