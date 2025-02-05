@@ -32,6 +32,31 @@ The following explains their meaning for AXP.OS:
 |`oriole - Regular`|**Testers needed**| Google Pixel 6 (oriole) - community [request](https://github.com/AXP-OS/issue-tracker/issues/12)|
 |`xz2c - Regular`|Tests running| Sony XZ2 compact (xz2c) - community [request](https://github.com/AXP-OS/issue-tracker/issues/13)|
 
+## [WIP] 2025 - February
+
+|Section|Comment|
+|-|-|
+|`ASB patch level`|🪩 [2025-01-01](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en) (see above hint why its not **-05**)|
+|`AXP.OS`|✨ added: Google Pixel 4a - **SLIM** [sunfish](sunfish)|
+
+### Patches / Reproducible builds
+
+see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details on reproducible builds
+
+|Device|Manifest & Release date (Regular)|Manifest & Release date (Slim)|
+|-|-|-|
+|Google Pixel 4a (sunfish)|[2025-WIP_sunfish_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_sunfish_a13)|[2025-02-04_sunfish_a13_slim](https://github.com/AXP-OS/manifest/blob/2025-02-04_sunfish_a13_slim)|
+|Google Pixel 6a (bluejay)|[2025-WIP_bluejay_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_bluejay_a13)||
+|Google Pixel 7a (lynx)|[2025-WIP_lynx_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_lynx_a13)||
+|Google Pixel 7 pro (cheetah)|[2025-WIP_cheetah_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_cheetah_a13)||
+|LG G4 (h815)|[2025-WIP_h815_a11](https://github.com/AXP-OS/manifest/blob/2025-WIP_h815_a11)||
+|OnePlus 6 (enchilada)|[2025-WIP_enchilada_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_enchilada_a13)||
+|OnePlus 6T (fajita)|[2025-WIP_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_fajita_a13)|[2025-WIP_fajita_a13_slim](https://github.com/AXP-OS/manifest/blob/2025-WIP_fajita_a13_slim)|
+|OnePlus 7T pro (hotdog)|[2025-WIP_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-WIP_hotdog_a13)||
+|Samsung J5 Pro (j5y17lte)|[2025-WIP_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-WIP_j5y17lte_a10)||
+|Samsung S5 (klte)|[2025-WIP_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-WIP_klte_a11)|[2025-WIP_klte_a11_slim](https://github.com/AXP-OS/manifest/blob/2025-WIP_klte_a11_slim)|
+
+
 ## 2025 - January
 
 > [!IMPORTANT]
@@ -90,7 +115,7 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 |OnePlus 6T (fajita)|[2025-01-24_fajita_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_fajita_a13)|[2025-01-25_fajita_a13_slim](https://github.com/AXP-OS/manifest/blob/2025-01-25_fajita_a13_slim)|
 |OnePlus 7T pro (hotdog)|[2025-01-24_hotdog_a13](https://github.com/AXP-OS/manifest/blob/2025-01-24_hotdog_a13)||
 |Samsung J5 Pro (j5y17lte)|[2025-02-03_j5y17lte_a10](https://github.com/AXP-OS/manifest/blob/2025-02-03_j5y17lte_a10)||
-|Samsung S5 (klte)|[2025-01-24_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-24_klte_a11)||
+|Samsung S5 (klte)|[2025-01-24_klte_a11](https://github.com/AXP-OS/manifest/blob/2025-01-24_klte_a11)|[2025-01-25_klte_a11_slim](https://github.com/AXP-OS/manifest/blob/2025-01-25_klte_a11_slim)|
 
 ## 2024 - 2023
 
