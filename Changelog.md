@@ -35,9 +35,9 @@ The following explains their meaning for AXP.OS:
 ## [WIP] 2025 - February
 
 |Section|Comment|
-|-|-|
-|`ASB patch level`|🪩 [2025-02-0?](https://source.android.com/docs/security/bulletin/2025-02-01?hl=en)|
-|`AXP.OS`|✨ added: Google Pixel 4a - **SLIM** [sunfish](sunfish)|
+|:-:|-|
+|🪩|ASB patch level: [2025-02-0?](https://source.android.com/docs/security/bulletin/2025-02-01?hl=en)|
+|✨| Google Pixel 4a - **SLIM** [sunfish](sunfish)|
 
 ### Patches / Reproducible builds
 
@@ -65,21 +65,21 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 > - Even though good progress has been made there is still an open issue regarding the Kernel patching process. Due to several open questions the builds will not receive any kernel related patches for January. The current plan is to have them implemented with the February releases.
 
 |Section|Comment|
-|-|-|
-|`ASB patch level`|🪩 [2025-01-01](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en) (see above hint why its not **-05**)|
-|`AXP.OS`|🪩 introducing AXP.OS [flavors](AOS‐Flavors), i.e. offering a "slim" variant of AXP.OS|
-|`AXP.OS`|🪩 replaced deprecated Divest blocklist with [Multi PRO by hagezi](https://github.com/hagezi/dns-blocklists?tab=readme-ov-file#ledger-multi-pro---extended-protection-recommended-)|
-|`AXP.OS`|🪩 introducing [AOSmium Browser](https://github.com/AXP-OS/build/wiki/Browser) - The AXP.OS Browser|
-|`AXP.OS`|🪩 replaced deprecated Mulch WebView with [AOSmium WebView](https://github.com/AXP-OS/build/wiki/Browser)|
-|`AXP.OS`|🪩 removed deprecated Divest F-Droid repositories|
-|`AXP.OS`|🪩 removed deprecated Divest Apps (_Support, Mull shim_)|
-|`AXP.OS`|🪩 added Cromite as an extra F-Droid repository|
-|`AXP.OS`|🎁 _OpenEUICC_ updated to [v2024.12.24](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.24)|
-|`AXP.OS`|🎁 _Play Store_ updated to [v44.5.23-23_84452300](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/44.5.23-23_84452300)|
-|`AXP.OS`|🎁 _microG_ updated to [v0.3.6.244735](https://github.com/microg/GmsCore/releases/tag/v0.3.6.244735)|
-|`AXP.OS`|✨ added: Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
-|`AXP.OS`|✨ added: Oneplus 6T - **SLIM** [fajita](fajita)|
-|`AXP.OS`|✨ added: Samsung S5 - **SLIM** [klte](klte)|
+|:-:|-|
+|🪩| ASB patch level: [2025-01-01](https://source.android.com/docs/security/bulletin/2025-01-01?hl=en) (see above hint why its not **-05**)|
+|🪩| introducing AXP.OS [flavors](AOS‐Flavors), i.e. offering a "slim" variant of AXP.OS|
+|🪩| replaced deprecated Divest blocklist with [Multi PRO by hagezi](https://github.com/hagezi/dns-blocklists?tab=readme-ov-file#ledger-multi-pro---extended-protection-recommended-)|
+|🪩| introducing [AOSmium Browser](https://github.com/AXP-OS/build/wiki/Browser) - The AXP.OS Browser|
+|🪩| replaced deprecated Mulch WebView with [AOSmium WebView](https://github.com/AXP-OS/build/wiki/Browser)|
+|🪩| removed deprecated Divest F-Droid repositories|
+|🪩| removed deprecated Divest Apps (_Support, Mull shim_)|
+|🪩| added Cromite as an extra F-Droid repository|
+|🎁| _OpenEUICC_ updated to [v2024.12.24](https://github.com/AXP-OS/packages_apps_OpenEUICC/releases/tag/2024.12.24)|
+|🎁| _Play Store_ updated to [v44.5.23-23_84452300](https://github.com/AXP-OS/packages_apps_phonesky/releases/tag/44.5.23-23_84452300)|
+|🎁| _microG_ updated to [v0.3.6.244735](https://github.com/microg/GmsCore/releases/tag/v0.3.6.244735)|
+|✨| Oneplus 6 - [enchilada](https://github.com/AXP-OS/build/wiki/enchilada)|
+|✨| Oneplus 6T - **SLIM** [fajita](fajita)|
+|✨| Samsung S5 - **SLIM** [klte](klte)|
 
 ### :warning: This update requires manual interaction
 
