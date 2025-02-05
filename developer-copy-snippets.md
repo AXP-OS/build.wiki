@@ -141,20 +141,20 @@ Testing feedback required:
 - [ ] SELinux enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] pre-rooted (`Magisk App -> "Magisk" must be shown as "installed"`)
-- [ ] signature spoofing support (see Enable [Google Support](Setup#optional-activate-google-support))
+- [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
 - [ ] microG included (`microG Settings -> Selftest -> ensure all checkboxes are ticked`)
 - [ ] current [Google Play Store](https://github.com/AXP-OS/microg-phonesky-iap-support/releases) included
 - [ ] Enable WireGuard VPN Kernel module (`Wireguard App -> grant root -> enable kernel support in settings`)
-- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](Frequently-Asked-Questions#esim-management))
+- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#esim-management))
 - [ ] Home Launcher Neo Launcher included
 - [ ] F-Droid included
     - [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`)
 - [ ] AuroraStore App included
 - [ ] AOSmium WebView installed (`Developer Options -> WebView implementation`)
-- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](installation-guides). Add the output in a comment)
+- [ ] boot debug log added (`adb shell ls -la [DEVICE-BOOT-DEBUG-PATH]/boot_debug` [DEVICE-BOOT-DEBUG-PATH] is defined in the [install guide](https://github.com/AXP-OS/build/wiki/installation-guides). Add the output in a comment)
 - [ ] OTA update
 - [ ] `OEM unlock` option is **NOT** shown in developer options
-- [ ] locking the bootloader on supported devices (see the device [wiki page](installation-guides))
+- [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki/installation-guides))
 ```
 
 ### New device: features - Slim
@@ -169,16 +169,16 @@ Testing feedback required:
 - [ ] Encryption enforced (`Android Settings -> Privacy -> Trust`)
 - [ ] microG install test (microG is NOT included within Slim builds but its usage has been prepared):
     - [ ] Install [microG](https://github.com/microg/GmsCore/wiki/Installation)
-    - [ ] signature spoofing support (see Enable [Google Support](Setup#optional-activate-google-support))
+    - [ ] signature spoofing support (see Enable [Google Support](https://github.com/AXP-OS/build/wiki/Setup#optional-activate-google-support))
     - [ ]`microG Settings -> Selftest -> ensure all checkboxes are ticked`
-- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](Frequently-Asked-Questions#esim-management))
+- [ ] OpenEUICC app included for devices supporting euicc ([Enable eSIM](https://github.com/AXP-OS/build/wiki/Frequently-Asked-Questions#esim-management))
 - [ ] F-Droid included
     - [ ] extended list of F-Droid repositories (`F-Droid App -> Repositories -> find Molly, Molly FOSS, nailyk, Threema, FUTO, Cromite, IzzyOnDroid`)
 - [ ] AuroraStore App included
 - [ ] AOSmium WebView installed (`Developer Options -> WebView implementation`)
 - [ ] OTA update
 - [ ] `OEM unlock` option is **NOT** shown in developer options
-- [ ] locking the bootloader on supported devices (see the device [wiki page](installation-guides))
+- [ ] locking the bootloader on supported devices (see the device [wiki page](https://github.com/AXP-OS/build/wiki/installation-guides))
 ```
 
 ### XDA post
