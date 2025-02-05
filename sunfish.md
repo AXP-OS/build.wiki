@@ -39,6 +39,10 @@ This fingerprint is unique for each device AXP.OS build for but won't change dur
 
 Here are both ones for *sunfish*:
 
+_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
+
+#### Regular
+
 ~~~
 BOOTLOADER minimal ID
         2357DB9E
@@ -50,7 +54,18 @@ BOOTLOADER full ID:
         0AB9A80BD8AA5906
 ~~~
 
-_**If you see a different ID during boot you should immediately request [support](https://github.com/AXP-OS/build/wiki#support) and stop using the device!**_
+#### Slim
+
+~~~
+BOOTLOADER minimal ID
+        B49112D3
+
+BOOTLOADER full ID:
+        B49112D3DD534A21
+        AD3FC088B8977377
+        4004899D7B181996
+        15E6F074099EA3E0
+~~~
 
 ## XDA thread
 
