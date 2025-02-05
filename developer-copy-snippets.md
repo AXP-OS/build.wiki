@@ -122,6 +122,10 @@ see [here](https://xdaforums.com/TBD)
 ### New device: community testers
 
 ```
+A test build has been released :tada: !
+Check it out here:
+- [download](https://leech.binbash.rocks:8008/axp-slim/enchilada/tests/)
+
 Testing feedback required:
 
 1. copy the following snippet
