@@ -11,7 +11,7 @@ If you are applying for a currently unsupported device or [AXP.OS flavor](https:
 - in progress: Android **14**
 
 At the moment **Android 9** is the oldest supported version and **Android 13** the newest supported version, regardless of the device age.<br/>
-If your device does not fit between these versions but matches all other requirements feel free to request anyways. Just expect a way longer [bring-up time](New-Device-Requirements#processing-requests) then. 
+If your device does not fit between these versions but matches all other requirements feel free to request anyways. Just expect a way longer [bring-up time](Device-Requirements#processing-requests) then. 
 
 Note: This might also take more of _your_ time when it comes to debugging issues during the process.
 
