@@ -21,7 +21,7 @@ Note: This might also take more of _your_ time when it comes to debugging issues
 
 The **only** way to request a new device or AXP.OS flavor is by the projects [issue tracker](https://code.binbash.rocks/AXP.OS-public/issue-tracker/issues/new/choose).<br/>Requests over Chat, Forum, Mail etc will be ignored.
 
-The request form must be properly filled with all required information and the user must be responsive to questions (either via the issue tracker or ideally using the official [support room](wiki#support))
+The request form must be properly filled with all required information and the user must be responsive to questions (either via the issue tracker or ideally using the official [support room](https://github.com/AXP-OS/build/wiki#support))
 
 ### LineageOS
 
