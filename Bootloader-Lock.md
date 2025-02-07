@@ -1,12 +1,56 @@
-# bootloader (re-)lock
+# Bootloader (re-)lock
 
-Yes you read correctly: some devices can lock their bootloader again! Why is that so amazing? The most important thing: security. When your bootloader is locked no one can install or modify without you noticing it. 
+Yes you read correctly: some devices can lock their bootloader again _(check your device's overview table "Relockable")_! 
 
-Let's say you loose your phone and your bootloader is _unlocked_. The person can boot into fastboot and flash a custom recovery of his choice and have full access to your data (if not having a pin set) but also can tamper e.g. your system partitions like installing malware. Yea for that the attacker needs physical access to your phone but there is malware around and this is REAL which uses bugs to install themselves even on your system partition. For this the attacker does NOT need physical access to your phone.
+... so why should you?
 
-On a _locked_ bootloader the device won't boot anymore as a modification like that will be detected immediately and avoid you getting hacked, credentials exposed and whatever the malware is doing.
+## Sensible?
 
-Anyways.. yea one can say both attack variants are not _THAT_ critical or at least affecting you as you are paying attention on what you do but .. there is a always a risk of undetectable malware like the good old drive-by downloads etc. so .. its all up to you if you want to have that extra barrier or not.. also keep in mind that if your phone gets stolen or lost it is much easier to hijack it of course.
+**The very first question is:**
+
+Are there _Low-Level recovery / "unbrick" tools_ for your device available? See [Known Low-Level recovery tools](#Known-Low-Level-recovery-tools).
+
+If your device has one (e.g. many if not all QualComm devices) then anything you can do is (almost) useless or "just" makes it a bit _harder_ for a **serious** attacker but will not avoid it completely.
+
+So what is the practical risk of such low-level recovery tools?
+
+If the attacker has physical access: every writable partition can be tampered with, even when your bootloader is **locked**!
+
+Will you notice it? Not if he is good. That means if he flashes in this mode malicious code and ensures the vbmeta (VerifiedBoot) gets updated as well even VerifiedBoot won't help you out here.
+
+Still locking the bootloader on such devices:
+1. will avoid quick `fastboot boot / flash` attacks
+1. will limit the attacking vector to a low-recovery tool (which often requires time to access and/or even shorten pins on the mainboard)
+1. will not help much if your phone gets lost or stolen
+1. will make it a little more difficult for hobby attackers
+
+In any case you are _strongly_ advised to use a **secure PIN/password** to prevent access to your data.
+
+You wonder why there are **no** Low-Level recovery tools available for Google Pixel devices? This might be one of the reasons - even though they have such tools internally for sure.
+
+## Going further
+
+All AXP.OS builds **force encrypt** your userdata partition so as long as:
+
+1. you set a **secure** PIN/password
+1. **and** the build enforces **[VerifiedBoot](https://source.android.com/docs/security/features/verifiedboot/verified-boot)** _(check your device's overview table: "VerfiedBoot")_
+1. **and** there are no [Known Low-Level recovery tools](#Known-Low-Level-recovery-tools) (e.g. EDL/QDL mode) available
+
+then you are already in _good_ safety.
+
+There are 2 scenarios why locking the bootloader **still** enhances your security:
+
+1. your phone gets lost or stolen
+1. you leave your phone unattended at a public spot
+
+Not **all** partitions are part of [VerifiedBoot](https://source.android.com/docs/security/features/verifiedboot/verified-boot). That means if an attacker has physical access to your device and its bootloader is unlocked he can flash in 10 seconds malicious code into such a partition and you won't even notice it. It also makes the device more exploitable especially in case 1 above when time does not matter (e.g. LG devices could be exploited by a complete unexciting and inconspicuous partition at that time). 
+
+Locking the bootloader ensures that this is no longer possible.
+
+If your device's build does **not** support [VerifiedBoot](https://source.android.com/docs/security/features/verifiedboot/verified-boot) it is highly recommended to lock your bootloader whenever possible.
+
+In any case you are _strongly_ advised to use a **secure PIN/password** to prevent access to your data for cases not covered by the above.
+
 
 # Checklist: is bootloader lock for you?!
 
@@ -136,6 +180,9 @@ While it is possible to disable OEM unlock in Android settings it is not recomme
 *) _some devices (e.g. OnePlus, LG, ..) have a so called _EDL/QDL mode_ which can unbrick a device no matter what. actually these are almost impossible to hard-brick. Google Pixels on the other site do **not** have such a mode and so will be for sure gone forever if that happens._
 
 _Examples for those tools:_
+
+### Known Low-Level recovery tools
+
 - bkerler [EDL tool](https://github.com/bkerler/edl)
 - Oneplus MSM tool (e.g. for: [fajita](https://xdaforums.com/t/op6t-latest-10-3-8-collection-of-unbrick-tools.3914746/) or [hotdog](https://xdaforums.com/t/op7tpro-oos-hd01aa-hd01ba-unbrick-tool-to-restore-your-device-to-oxygenos.4002909/))
 - LG QFIL tool (e.g. for: [H815](https://xdaforums.com/t/guide-proper-h815-unbrick-through-qfil-files-included.3709212/))
