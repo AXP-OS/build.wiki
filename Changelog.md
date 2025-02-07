@@ -115,4 +115,5 @@ see [here](https://github.com/AXP-OS/build/wiki/Reproducible-builds) for details
 
 ## 2024 - 2023
 
-Older changes are documented [here](Changelog_2024‐2023).
+Older changes are documented here:
+- [Changelog_2024‐2023](Changelog_2024‐2023)
